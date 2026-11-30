@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T17:31:04.703322+00:00",
+  "generatedAt": "2026-11-30T19:35:58.351860+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-11-29T15:26:13.859740+00:00",
+  "sourceGeneratedAt": "2026-11-30T19:35:49.541134+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -50,7 +50,7 @@
     "count": 579,
     "url": "https://api.congress.gov/v3/member/M001218/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:14:11.315193+00:00",
+   "dataUpdatedAt": "2026-11-30T18:37:13.875513+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -381,7 +381,7 @@
     "count": 64,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:15:16.060573+00:00",
+   "dataUpdatedAt": "2026-11-30T18:39:51.088817+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -558,7 +558,7 @@
     "count": 102,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:15:18.980544+00:00",
+   "dataUpdatedAt": "2026-11-30T18:39:51.664126+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -836,7 +836,7 @@
     "count": 126,
     "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:15:23.480360+00:00",
+   "dataUpdatedAt": "2026-11-30T18:39:52.759001+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -1035,7 +1035,7 @@
     "count": 396,
     "url": "https://api.congress.gov/v3/member/C001129/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:15:29.831401+00:00",
+   "dataUpdatedAt": "2026-11-30T18:40:13.884817+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1318,7 +1318,7 @@
     "count": 2058,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:15:32.346328+00:00",
+   "dataUpdatedAt": "2026-11-30T18:41:42.245510+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1647,7 +1647,7 @@
     "count": 563,
     "url": "https://api.congress.gov/v3/member/C001116/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:15:52.982327+00:00",
+   "dataUpdatedAt": "2026-11-30T18:47:46.735133+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1981,7 +1981,7 @@
     "count": 1391,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:15:56.819533+00:00",
+   "dataUpdatedAt": "2026-11-30T18:49:40.404870+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2311,7 +2311,7 @@
     "count": 1390,
     "url": "https://api.congress.gov/v3/member/A000372/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:16:27.829816+00:00",
+   "dataUpdatedAt": "2026-11-30T18:52:48.074233+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2645,7 +2645,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:16:51.386153+00:00",
+   "dataUpdatedAt": "2026-11-30T18:54:34.438884+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2944,7 +2944,7 @@
     "count": 1962,
     "url": "https://api.congress.gov/v3/member/C001103/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:17:22.555592+00:00",
+   "dataUpdatedAt": "2026-11-30T18:58:34.724246+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3278,7 +3278,7 @@
     "count": 1660,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:18:00.211466+00:00",
+   "dataUpdatedAt": "2026-11-30T19:04:44.982543+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -3610,7 +3610,7 @@
     "count": 6126,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:18:49.065608+00:00",
+   "dataUpdatedAt": "2026-11-30T19:09:32.827822+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3944,7 +3944,7 @@
     "count": 6381,
     "url": "https://api.congress.gov/v3/member/B000490/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:21:15.714075+00:00",
+   "dataUpdatedAt": "2026-11-30T19:18:14.059655+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -4128,7 +4128,7 @@
     "count": 1323,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:23:13.596501+00:00",
+   "dataUpdatedAt": "2026-11-30T19:27:13.093384+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4460,7 +4460,7 @@
     "count": 843,
     "url": "https://api.congress.gov/v3/member/O000174/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-29T15:23:28.634868+00:00",
+   "dataUpdatedAt": "2026-11-30T19:29:18.461410+00:00",
    "recentSponsored": [
     {
      "type": "S",
