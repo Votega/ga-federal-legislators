@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-30T19:35:58.351860+00:00",
+  "generatedAt": "2026-12-02T01:44:59.722045+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-11-30T19:35:49.541134+00:00",
+  "sourceGeneratedAt": "2026-12-02T01:44:54.387677+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -50,7 +50,7 @@
     "count": 579,
     "url": "https://api.congress.gov/v3/member/M001218/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:37:13.875513+00:00",
+   "dataUpdatedAt": "2026-12-02T01:30:07.053766+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -381,7 +381,7 @@
     "count": 64,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:39:51.088817+00:00",
+   "dataUpdatedAt": "2026-12-02T01:31:55.234055+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -558,7 +558,7 @@
     "count": 102,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:39:51.664126+00:00",
+   "dataUpdatedAt": "2026-12-02T01:31:58.006127+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -836,7 +836,7 @@
     "count": 126,
     "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:39:52.759001+00:00",
+   "dataUpdatedAt": "2026-12-02T01:32:03.089814+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -916,8 +916,8 @@
      "title": "Muhammad Ali American Boxing Revival Act of 2026",
      "introducedDate": "2025-07-23",
      "latestAction": {
-      "actionDate": "2026-11-20",
-      "text": "Message on Senate action sent to the House."
+      "actionDate": "2026-11-30",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
      },
      "policyArea": "Sports and Recreation",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
@@ -1035,7 +1035,7 @@
     "count": 396,
     "url": "https://api.congress.gov/v3/member/C001129/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:40:13.884817+00:00",
+   "dataUpdatedAt": "2026-12-02T01:32:11.358181+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1315,10 +1315,10 @@
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2058,
+    "count": 2063,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:41:42.245510+00:00",
+   "dataUpdatedAt": "2026-12-02T01:32:14.905059+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1329,7 +1329,7 @@
       "actionDate": "2026-11-17",
       "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
      },
-     "policyArea": "Health",
+     "policyArea": "Education",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11054"
     },
     {
@@ -1564,7 +1564,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 61,
-    "cosponsored": 522
+    "cosponsored": 527
    },
    "committees": [
     "House Committee on Financial Services"
@@ -1644,10 +1644,10 @@
     "url": "https://api.congress.gov/v3/member/C001116/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 563,
+    "count": 564,
     "url": "https://api.congress.gov/v3/member/C001116/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:47:46.735133+00:00",
+   "dataUpdatedAt": "2026-12-02T01:32:58.990757+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1893,7 +1893,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 33,
-    "cosponsored": 176
+    "cosponsored": 177
    },
    "committees": [
     "House Committee on Appropriations",
@@ -1981,7 +1981,7 @@
     "count": 1391,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:49:40.404870+00:00",
+   "dataUpdatedAt": "2026-12-02T01:33:25.509111+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2311,7 +2311,7 @@
     "count": 1390,
     "url": "https://api.congress.gov/v3/member/A000372/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:52:48.074233+00:00",
+   "dataUpdatedAt": "2026-12-02T01:33:48.298249+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2645,7 +2645,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:54:34.438884+00:00",
+   "dataUpdatedAt": "2026-12-02T01:34:04.546509+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2944,7 +2944,7 @@
     "count": 1962,
     "url": "https://api.congress.gov/v3/member/C001103/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T18:58:34.724246+00:00",
+   "dataUpdatedAt": "2026-12-02T01:34:23.389915+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3278,7 +3278,7 @@
     "count": 1660,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T19:04:44.982543+00:00",
+   "dataUpdatedAt": "2026-12-02T01:34:52.821074+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -3610,7 +3610,7 @@
     "count": 6126,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T19:09:32.827822+00:00",
+   "dataUpdatedAt": "2026-12-02T01:35:22.131766+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3944,7 +3944,7 @@
     "count": 6381,
     "url": "https://api.congress.gov/v3/member/B000490/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T19:18:14.059655+00:00",
+   "dataUpdatedAt": "2026-12-02T01:36:38.021157+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -4128,7 +4128,7 @@
     "count": 1323,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T19:27:13.093384+00:00",
+   "dataUpdatedAt": "2026-12-02T01:41:41.581395+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4136,8 +4136,8 @@
      "title": "A resolution designating November 29, 2026, as \"Drive Safer Sunday\".",
      "introducedDate": "2026-11-20",
      "latestAction": {
-      "actionDate": "2026-11-20",
-      "text": "Referred to the Committee on the Judiciary. (text: CR S5846)"
+      "actionDate": "2026-11-30",
+      "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)"
      },
      "policyArea": "Transportation and Public Works",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/974"
@@ -4457,10 +4457,10 @@
     "url": "https://api.congress.gov/v3/member/O000174/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 843,
+    "count": 847,
     "url": "https://api.congress.gov/v3/member/O000174/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-30T19:29:18.461410+00:00",
+   "dataUpdatedAt": "2026-12-02T01:41:54.574624+00:00",
    "recentSponsored": [
     {
      "type": "S",
@@ -4706,7 +4706,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 24,
-    "cosponsored": 244
+    "cosponsored": 248
    },
    "committees": [
     "Senate Committee on Appropriations",
