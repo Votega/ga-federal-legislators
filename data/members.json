@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-02T12:27:00.375202+00:00",
+  "generatedAt": "2026-12-03T06:39:43.347953+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-02T01:44:54.387677+00:00",
+  "sourceGeneratedAt": "2026-12-03T06:39:36.092035+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -47,10 +47,10 @@
     "url": "https://api.congress.gov/v3/member/M001218/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 579,
+    "count": 580,
     "url": "https://api.congress.gov/v3/member/M001218/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-02T01:30:07.053766+00:00",
+   "dataUpdatedAt": "2026-12-03T06:29:48.267614+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -73,7 +73,7 @@
       "actionDate": "2026-10-09",
       "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
      },
-     "policyArea": null,
+     "policyArea": "Taxation",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10784"
     },
     {
@@ -296,7 +296,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 24,
-    "cosponsored": 322
+    "cosponsored": 323
    },
    "committees": [
     "House Committee on Science, Space, and Technology",
@@ -555,10 +555,10 @@
     "url": "https://api.congress.gov/v3/member/F000485/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 102,
+    "count": 103,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-02T01:31:58.006127+00:00",
+   "dataUpdatedAt": "2026-12-03T06:30:19.650858+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -756,7 +756,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 16,
-    "cosponsored": 102
+    "cosponsored": 103
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -1315,10 +1315,10 @@
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2063,
+    "count": 2066,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-02T01:32:14.905059+00:00",
+   "dataUpdatedAt": "2026-12-03T06:30:26.109709+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1564,7 +1564,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 61,
-    "cosponsored": 527
+    "cosponsored": 530
    },
    "committees": [
     "House Committee on Financial Services"
@@ -2941,10 +2941,10 @@
     "url": "https://api.congress.gov/v3/member/C001103/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1962,
+    "count": 1963,
     "url": "https://api.congress.gov/v3/member/C001103/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-02T01:34:23.389915+00:00",
+   "dataUpdatedAt": "2026-12-03T06:32:48.164525+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3190,7 +3190,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 64,
-    "cosponsored": 421
+    "cosponsored": 422
    },
    "committees": [
     "House Committee on Energy and Commerce",
@@ -3607,10 +3607,10 @@
     "url": "https://api.congress.gov/v3/member/J000288/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6126,
+    "count": 6128,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-02T01:35:22.131766+00:00",
+   "dataUpdatedAt": "2026-12-03T06:33:38.558526+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3856,7 +3856,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 923
+    "cosponsored": 925
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -4125,10 +4125,10 @@
     "url": "https://api.congress.gov/v3/member/W000790/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1323,
+    "count": 1324,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-02T01:41:41.581395+00:00",
+   "dataUpdatedAt": "2026-12-03T06:36:55.689853+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4374,7 +4374,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 31,
-    "cosponsored": 378
+    "cosponsored": 379
    },
    "committees": [
     "Senate Committee on Agriculture, Nutrition, and Forestry",
