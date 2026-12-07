@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-06T17:44:21.867115+00:00",
+  "generatedAt": "2026-12-07T19:24:40.075590+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-05T15:34:22.560443+00:00",
+  "sourceGeneratedAt": "2026-12-07T19:24:32.367846+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -50,7 +50,7 @@
     "count": 64,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:20:16.057706+00:00",
+   "dataUpdatedAt": "2026-12-07T18:43:00.160622+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -85,7 +85,7 @@
       "actionDate": "2026-11-12",
       "text": "Referred to the House Committee on the Judiciary."
      },
-     "policyArea": null,
+     "policyArea": "Education",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11010"
     },
     {
