@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-07T19:24:40.075590+00:00",
+  "generatedAt": "2026-12-09T20:23:47.523677+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-07T19:24:32.367846+00:00",
+  "sourceGeneratedAt": "2026-12-09T20:23:39.873108+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -50,7 +50,7 @@
     "count": 64,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-07T18:43:00.160622+00:00",
+   "dataUpdatedAt": "2026-12-09T20:08:34.027398+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -61,7 +61,7 @@
       "actionDate": "2026-12-03",
       "text": "Referred to the House Committee on the Judiciary."
      },
-     "policyArea": null,
+     "policyArea": "Crime and Law Enforcement",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11202"
     },
     {
@@ -236,10 +236,10 @@
     "url": "https://api.congress.gov/v3/member/F000485/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 103,
+    "count": 104,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:20:20.003026+00:00",
+   "dataUpdatedAt": "2026-12-09T20:08:35.124341+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -437,7 +437,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 16,
-    "cosponsored": 103
+    "cosponsored": 104
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -1323,15 +1323,27 @@
    "firstName": "Nikema",
    "lastName": "Williams",
    "sponsoredLegislation": {
-    "count": 165,
+    "count": 166,
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2068,
+    "count": 2070,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:20:41.096297+00:00",
+   "dataUpdatedAt": "2026-12-09T20:08:50.412496+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11268",
+     "title": "To amend the Securities Exchange Act of 1934 to require disclosure of payments for settlements of disputes regarding sexual abuse and certain types of harassment and discrimination, and for other purposes.",
+     "introducedDate": "2026-12-08",
+     "latestAction": {
+      "actionDate": "2026-12-08",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11268"
+    },
     {
      "type": "HR",
      "number": "11054",
@@ -1559,24 +1571,12 @@
      },
      "policyArea": "Health",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8317"
-    },
-    {
-     "type": "HRES",
-     "number": "1163",
-     "title": "Supporting the recognition of a \"Day of Remembrance and Commitment to Maternal Health Equity\", honoring the life of Kira Johnson, and commending 4Kira4Moms for its unwavering dedication to improving maternal health in Atlanta, throughout Georgia, and across the United States, and for other purposes.",
-     "introducedDate": "2026-04-09",
-     "latestAction": {
-      "actionDate": "2026-04-09",
-      "text": "Referred to the House Committee on Energy and Commerce."
-     },
-     "policyArea": "Health",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1163"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 61,
-    "cosponsored": 532
+    "sponsored": 62,
+    "cosponsored": 534
    },
    "committees": [
     "House Committee on Financial Services"
@@ -1990,10 +1990,10 @@
     "url": "https://api.congress.gov/v3/member/M001208/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1391,
+    "count": 1392,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:21:34.110041+00:00",
+   "dataUpdatedAt": "2026-12-09T20:10:14.512624+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2239,7 +2239,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 336
+    "cosponsored": 337
    },
    "committees": [
     "House Committee on the Judiciary",
@@ -2953,10 +2953,10 @@
     "url": "https://api.congress.gov/v3/member/C001103/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1964,
+    "count": 1965,
     "url": "https://api.congress.gov/v3/member/C001103/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:22:54.942656+00:00",
+   "dataUpdatedAt": "2026-12-09T20:11:58.822213+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3202,7 +3202,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 64,
-    "cosponsored": 423
+    "cosponsored": 424
    },
    "committees": [
     "House Committee on Energy and Commerce",
@@ -3290,7 +3290,7 @@
     "count": 1660,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:23:40.795545+00:00",
+   "dataUpdatedAt": "2026-12-09T20:12:00.858952+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -3322,8 +3322,8 @@
      "title": "Ocmulgee Mounds National Park Redesignation Act",
      "introducedDate": "2026-06-24",
      "latestAction": {
-      "actionDate": "2026-11-18",
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+      "actionDate": "2026-12-08",
+      "text": "Placed on the Union Calendar, Calendar No. 810."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
@@ -4137,10 +4137,10 @@
     "url": "https://api.congress.gov/v3/member/W000790/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1325,
+    "count": 1326,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-04T14:40:04.129972+00:00",
+   "dataUpdatedAt": "2026-12-09T20:21:58.215845+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4386,7 +4386,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 31,
-    "cosponsored": 380
+    "cosponsored": 381
    },
    "committees": [
     "Senate Committee on Agriculture, Nutrition, and Forestry",
@@ -4469,15 +4469,15 @@
     "url": "https://api.congress.gov/v3/member/O000174/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 850,
+    "count": 851,
     "url": "https://api.congress.gov/v3/member/O000174/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-04T14:40:09.335856+00:00",
+   "dataUpdatedAt": "2026-12-09T20:22:46.157819+00:00",
    "recentSponsored": [
     {
      "type": "S",
      "number": "5857",
-     "title": "A bill to amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act to establish parity for submission and decision timelines for appeals of assistance decisions under such Act, and for other purposes.",
+     "title": "Post-Disaster Protection Act",
      "introducedDate": "2026-12-03",
      "latestAction": {
       "actionDate": "2026-12-03",
@@ -4718,7 +4718,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 25,
-    "cosponsored": 251
+    "cosponsored": 252
    },
    "committees": [
     "Senate Committee on Appropriations",
