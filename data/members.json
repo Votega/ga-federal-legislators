@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-09T20:23:47.523677+00:00",
+  "generatedAt": "2026-12-10T22:29:13.309862+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-09T20:23:39.873108+00:00",
+  "sourceGeneratedAt": "2026-12-10T22:29:04.873889+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -47,10 +47,10 @@
     "url": "https://api.congress.gov/v3/member/B001328/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 64,
+    "count": 65,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-09T20:08:34.027398+00:00",
+   "dataUpdatedAt": "2026-12-10T22:07:13.287601+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -164,7 +164,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 9,
-    "cosponsored": 64
+    "cosponsored": 65
    },
    "committees": [
     "House Committee on Financial Services"
@@ -236,10 +236,10 @@
     "url": "https://api.congress.gov/v3/member/F000485/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 104,
+    "count": 105,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-09T20:08:35.124341+00:00",
+   "dataUpdatedAt": "2026-12-10T22:07:14.225521+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -437,7 +437,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 16,
-    "cosponsored": 104
+    "cosponsored": 105
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -510,15 +510,27 @@
    "firstName": "Brian",
    "lastName": "Jack",
    "sponsoredLegislation": {
-    "count": 9,
+    "count": 10,
     "url": "https://api.congress.gov/v3/member/J000311/sponsored-legislation"
    },
    "cosponsoredLegislation": {
     "count": 128,
     "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:20:23.140203+00:00",
+   "dataUpdatedAt": "2026-12-10T22:07:16.771415+00:00",
    "recentSponsored": [
+    {
+     "type": "HRES",
+     "number": "1692",
+     "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Placed on the House Calendar, Calendar No. 102."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1692"
+    },
     {
      "type": "HRES",
      "number": "1377",
@@ -630,7 +642,7 @@
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 9,
+    "sponsored": 10,
     "cosponsored": 128
    },
    "committees": [
@@ -1323,15 +1335,63 @@
    "firstName": "Nikema",
    "lastName": "Williams",
    "sponsoredLegislation": {
-    "count": 166,
+    "count": 170,
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2070,
+    "count": 2071,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-09T20:08:50.412496+00:00",
+   "dataUpdatedAt": "2026-12-10T22:08:10.924796+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11290",
+     "title": "To tighten requirements for the temporary board procedures of the Export-Import Bank of the United States, to mandate that the Bank have a bipartisan board, and for other purposes.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11290"
+    },
+    {
+     "type": "HR",
+     "number": "11289",
+     "title": "To prohibit activities of the Export-Import Bank of the United States in Burma.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11289"
+    },
+    {
+     "type": "HR",
+     "number": "11288",
+     "title": "To initiate several reviews to minimize fraud risk among the projects and customers of the Export-Import Bank of the United States, and for other purposes.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11288"
+    },
+    {
+     "type": "HR",
+     "number": "11283",
+     "title": "To support small businesses by streamlining the application process at the Export-Import Bank of the United States, and for other purposes.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11283"
+    },
     {
      "type": "HR",
      "number": "11268",
@@ -1523,60 +1583,12 @@
      },
      "policyArea": "Health",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8716"
-    },
-    {
-     "type": "HJRES",
-     "number": "171",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Consumer Financial Protection relating to the withdrawal of the rule relating to \"Bulletin 2022-06: Unfair Returned Deposited Item Fee Assessment Practices\".",
-     "introducedDate": "2026-04-30",
-     "latestAction": {
-      "actionDate": "2026-04-30",
-      "text": "Referred to the House Committee on Financial Services."
-     },
-     "policyArea": "Finance and Financial Sector",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/171"
-    },
-    {
-     "type": "HR",
-     "number": "8459",
-     "title": "WISE Act",
-     "introducedDate": "2026-04-22",
-     "latestAction": {
-      "actionDate": "2026-04-22",
-      "text": "Referred to the House Committee on Transportation and Infrastructure."
-     },
-     "policyArea": "Environmental Protection",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8459"
-    },
-    {
-     "type": "HR",
-     "number": "8361",
-     "title": "Clean Slate through Rehabilitation Act",
-     "introducedDate": "2026-04-16",
-     "latestAction": {
-      "actionDate": "2026-04-16",
-      "text": "Referred to the House Committee on Education and Workforce."
-     },
-     "policyArea": "Education",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8361"
-    },
-    {
-     "type": "HR",
-     "number": "8317",
-     "title": "Tech to Save Moms Act",
-     "introducedDate": "2026-04-15",
-     "latestAction": {
-      "actionDate": "2026-04-15",
-      "text": "Referred to the House Committee on Energy and Commerce."
-     },
-     "policyArea": "Health",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8317"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 62,
-    "cosponsored": 534
+    "sponsored": 66,
+    "cosponsored": 535
    },
    "committees": [
     "House Committee on Financial Services"
@@ -1990,10 +2002,10 @@
     "url": "https://api.congress.gov/v3/member/M001208/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1392,
+    "count": 1393,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-09T20:10:14.512624+00:00",
+   "dataUpdatedAt": "2026-12-10T22:10:05.273065+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2239,7 +2251,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 337
+    "cosponsored": 338
    },
    "committees": [
     "House Committee on the Judiciary",
@@ -3283,15 +3295,27 @@
    "firstName": "Austin",
    "lastName": "Scott",
    "sponsoredLegislation": {
-    "count": 89,
+    "count": 90,
     "url": "https://api.congress.gov/v3/member/S001189/sponsored-legislation"
    },
    "cosponsoredLegislation": {
     "count": 1660,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-09T20:12:00.858952+00:00",
+   "dataUpdatedAt": "2026-12-10T22:13:15.402565+00:00",
    "recentSponsored": [
+    {
+     "type": "HRES",
+     "number": "1691",
+     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Placed on the House Calendar, Calendar No. 101."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1691"
+    },
     {
      "type": "HR",
      "number": "9933",
@@ -3322,8 +3346,8 @@
      "title": "Ocmulgee Mounds National Park Redesignation Act",
      "introducedDate": "2026-06-24",
      "latestAction": {
-      "actionDate": "2026-12-08",
-      "text": "Placed on the Union Calendar, Calendar No. 810."
+      "actionDate": "2026-12-09",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
@@ -3519,23 +3543,11 @@
      },
      "policyArea": "Congress",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/377"
-    },
-    {
-     "type": "HR",
-     "number": "2345",
-     "title": "Ocmulgee Mounds National Park and Preserve Establishment Act",
-     "introducedDate": "2025-03-25",
-     "latestAction": {
-      "actionDate": "2025-03-25",
-      "text": "Referred to the House Committee on Natural Resources."
-     },
-     "policyArea": "Public Lands and Natural Resources",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2345"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 22,
+    "sponsored": 23,
     "cosponsored": 153
    },
    "committees": [
@@ -3619,10 +3631,10 @@
     "url": "https://api.congress.gov/v3/member/J000288/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6130,
+    "count": 6131,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:24:24.064000+00:00",
+   "dataUpdatedAt": "2026-12-10T22:14:27.357005+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3868,7 +3880,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 927
+    "cosponsored": 928
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -3949,15 +3961,27 @@
    "firstName": "Sanford",
    "lastName": "Bishop",
    "sponsoredLegislation": {
-    "count": 145,
+    "count": 146,
     "url": "https://api.congress.gov/v3/member/B000490/sponsored-legislation"
    },
    "cosponsoredLegislation": {
     "count": 6381,
     "url": "https://api.congress.gov/v3/member/B000490/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:27:27.888282+00:00",
+   "dataUpdatedAt": "2026-12-10T22:18:50.462707+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11297",
+     "title": "To require the Federal Communications Commission to pause certain proposed rulemaking activities with respect to the E-Rate program, and for other purposes.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Energy and Commerce."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11297"
+    },
     {
      "type": "HRES",
      "number": "1546",
@@ -4057,7 +4081,7 @@
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 8,
+    "sponsored": 9,
     "cosponsored": 410
    },
    "committees": [
@@ -4140,7 +4164,7 @@
     "count": 1326,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-09T20:21:58.215845+00:00",
+   "dataUpdatedAt": "2026-12-10T22:26:54.886895+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4172,8 +4196,8 @@
      "title": "Renewing the Dream Act",
      "introducedDate": "2026-10-15",
      "latestAction": {
-      "actionDate": "2026-10-15",
-      "text": "Read twice and referred to the Committee on Energy and Natural Resources under authority of the order of the Senate of 09/30/2026."
+      "actionDate": "2026-12-09",
+      "text": "Committee on Energy and Natural Resources. Hearings held."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5690"
