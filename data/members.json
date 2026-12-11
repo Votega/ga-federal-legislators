@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-10T22:29:13.309862+00:00",
+  "generatedAt": "2026-12-11T23:20:47.882903+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-10T22:29:04.873889+00:00",
+  "sourceGeneratedAt": "2026-12-11T23:20:42.240470+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -43,15 +43,27 @@
    "firstName": "Everton",
    "lastName": "Blair",
    "sponsoredLegislation": {
-    "count": 9,
+    "count": 10,
     "url": "https://api.congress.gov/v3/member/B001328/sponsored-legislation"
    },
    "cosponsoredLegislation": {
     "count": 65,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:07:13.287601+00:00",
+   "dataUpdatedAt": "2026-12-11T22:59:09.469155+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11330",
+     "title": "To amend the National Flood Insurance Act of 1968 to require the collection and publication of property-level flood risk information, and for other purposes.",
+     "introducedDate": "2026-12-10",
+     "latestAction": {
+      "actionDate": "2026-12-10",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11330"
+    },
     {
      "type": "HR",
      "number": "11202",
@@ -73,7 +85,7 @@
       "actionDate": "2026-11-19",
       "text": "Referred to the House Committee on Energy and Commerce."
      },
-     "policyArea": null,
+     "policyArea": "Commerce",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11088"
     },
     {
@@ -163,7 +175,7 @@
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 9,
+    "sponsored": 10,
     "cosponsored": 65
    },
    "committees": [
@@ -517,7 +529,7 @@
     "count": 128,
     "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:07:16.771415+00:00",
+   "dataUpdatedAt": "2026-12-11T22:59:12.667337+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -525,8 +537,8 @@
      "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
      "introducedDate": "2026-12-09",
      "latestAction": {
-      "actionDate": "2026-12-09",
-      "text": "Placed on the House Calendar, Calendar No. 102."
+      "actionDate": "2026-12-10",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
      },
      "policyArea": "Congress",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1692"
@@ -609,8 +621,8 @@
      "title": "Muhammad Ali American Boxing Revival Act of 2026",
      "introducedDate": "2025-07-23",
      "latestAction": {
-      "actionDate": "2026-12-03",
-      "text": "Presented to President."
+      "actionDate": "2026-12-10",
+      "text": "Became Public Law No: 119-162."
      },
      "policyArea": "Sports and Recreation",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
@@ -1339,15 +1351,15 @@
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2071,
+    "count": 2073,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:08:10.924796+00:00",
+   "dataUpdatedAt": "2026-12-11T22:59:22.179199+00:00",
    "recentSponsored": [
     {
      "type": "HR",
      "number": "11290",
-     "title": "To tighten requirements for the temporary board procedures of the Export-Import Bank of the United States, to mandate that the Bank have a bipartisan board, and for other purposes.",
+     "title": "EXIM Temporary Board Improvements Act",
      "introducedDate": "2026-12-09",
      "latestAction": {
       "actionDate": "2026-12-09",
@@ -1359,7 +1371,7 @@
     {
      "type": "HR",
      "number": "11289",
-     "title": "To prohibit activities of the Export-Import Bank of the United States in Burma.",
+     "title": "No Burma in EXIM Act",
      "introducedDate": "2026-12-09",
      "latestAction": {
       "actionDate": "2026-12-09",
@@ -1371,7 +1383,7 @@
     {
      "type": "HR",
      "number": "11288",
-     "title": "To initiate several reviews to minimize fraud risk among the projects and customers of the Export-Import Bank of the United States, and for other purposes.",
+     "title": "EXIM Fraud Risk Management Act",
      "introducedDate": "2026-12-09",
      "latestAction": {
       "actionDate": "2026-12-09",
@@ -1383,7 +1395,7 @@
     {
      "type": "HR",
      "number": "11283",
-     "title": "To support small businesses by streamlining the application process at the Export-Import Bank of the United States, and for other purposes.",
+     "title": "EXIM Support For Small Business Act",
      "introducedDate": "2026-12-09",
      "latestAction": {
       "actionDate": "2026-12-09",
@@ -1588,7 +1600,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 66,
-    "cosponsored": 535
+    "cosponsored": 537
    },
    "committees": [
     "House Committee on Financial Services"
@@ -1668,10 +1680,10 @@
     "url": "https://api.congress.gov/v3/member/C001116/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 564,
+    "count": 565,
     "url": "https://api.congress.gov/v3/member/C001116/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:21:26.938658+00:00",
+   "dataUpdatedAt": "2026-12-11T22:59:29.797747+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1917,7 +1929,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 33,
-    "cosponsored": 177
+    "cosponsored": 178
    },
    "committees": [
     "House Committee on Appropriations",
@@ -2002,10 +2014,10 @@
     "url": "https://api.congress.gov/v3/member/M001208/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1393,
+    "count": 1394,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:10:05.273065+00:00",
+   "dataUpdatedAt": "2026-12-11T22:59:44.230353+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2251,7 +2263,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 338
+    "cosponsored": 339
    },
    "committees": [
     "House Committee on the Judiciary",
@@ -2669,7 +2681,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:22:50.621669+00:00",
+   "dataUpdatedAt": "2026-12-11T23:01:31.463045+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2749,8 +2761,8 @@
      "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
      "introducedDate": "2025-09-15",
      "latestAction": {
-      "actionDate": "2026-07-21",
-      "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs."
+      "actionDate": "2026-12-10",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6149)"
      },
      "policyArea": "Armed Forces and National Security",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5362"
@@ -3302,7 +3314,7 @@
     "count": 1660,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:13:15.402565+00:00",
+   "dataUpdatedAt": "2026-12-11T23:03:42.529717+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3310,8 +3322,8 @@
      "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
      "introducedDate": "2026-12-09",
      "latestAction": {
-      "actionDate": "2026-12-09",
-      "text": "Placed on the House Calendar, Calendar No. 101."
+      "actionDate": "2026-12-10",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
      },
      "policyArea": "Congress",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1691"
@@ -3346,8 +3358,8 @@
      "title": "Ocmulgee Mounds National Park Redesignation Act",
      "introducedDate": "2026-06-24",
      "latestAction": {
-      "actionDate": "2026-12-09",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
+      "actionDate": "2026-12-10",
+      "text": "Received in the Senate."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
@@ -3631,10 +3643,10 @@
     "url": "https://api.congress.gov/v3/member/J000288/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6131,
+    "count": 6132,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:14:27.357005+00:00",
+   "dataUpdatedAt": "2026-12-11T23:04:48.822187+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3880,7 +3892,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 928
+    "cosponsored": 929
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -4161,10 +4173,10 @@
     "url": "https://api.congress.gov/v3/member/W000790/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1326,
+    "count": 1329,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:26:54.886895+00:00",
+   "dataUpdatedAt": "2026-12-11T23:19:21.315449+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4268,8 +4280,8 @@
      "title": "HBCU Research Capacity Act",
      "introducedDate": "2026-03-24",
      "latestAction": {
-      "actionDate": "2026-03-24",
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+      "actionDate": "2026-12-10",
+      "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6152; text: CR S6152)"
      },
      "policyArea": "Education",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4167"
@@ -4410,7 +4422,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 31,
-    "cosponsored": 381
+    "cosponsored": 383
    },
    "committees": [
     "Senate Committee on Agriculture, Nutrition, and Forestry",
@@ -4493,10 +4505,10 @@
     "url": "https://api.congress.gov/v3/member/O000174/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 851,
+    "count": 852,
     "url": "https://api.congress.gov/v3/member/O000174/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-09T20:22:46.157819+00:00",
+   "dataUpdatedAt": "2026-12-11T23:19:50.870898+00:00",
    "recentSponsored": [
     {
      "type": "S",
@@ -4742,7 +4754,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 25,
-    "cosponsored": 252
+    "cosponsored": 253
    },
    "committees": [
     "Senate Committee on Appropriations",
