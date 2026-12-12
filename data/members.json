@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-11T23:20:47.882903+00:00",
+  "generatedAt": "2026-12-12T21:54:32.372174+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-11T23:20:42.240470+00:00",
+  "sourceGeneratedAt": "2026-12-12T21:54:27.026969+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -248,10 +248,10 @@
     "url": "https://api.congress.gov/v3/member/F000485/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 105,
+    "count": 109,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:07:14.225521+00:00",
+   "dataUpdatedAt": "2026-12-12T21:44:19.841080+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -449,7 +449,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 16,
-    "cosponsored": 105
+    "cosponsored": 109
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -737,10 +737,10 @@
     "url": "https://api.congress.gov/v3/member/M001218/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 580,
+    "count": 581,
     "url": "https://api.congress.gov/v3/member/M001218/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:20:32.960672+00:00",
+   "dataUpdatedAt": "2026-12-12T21:44:32.192850+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -986,7 +986,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 24,
-    "cosponsored": 323
+    "cosponsored": 324
    },
    "committees": [
     "House Committee on Science, Space, and Technology",
@@ -1354,7 +1354,7 @@
     "count": 2073,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T22:59:22.179199+00:00",
+   "dataUpdatedAt": "2026-12-12T21:44:52.127098+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1407,7 +1407,7 @@
     {
      "type": "HR",
      "number": "11268",
-     "title": "To amend the Securities Exchange Act of 1934 to require disclosure of payments for settlements of disputes regarding sexual abuse and certain types of harassment and discrimination, and for other purposes.",
+     "title": "Sunlight in Workplace Harassment Act",
      "introducedDate": "2026-12-08",
      "latestAction": {
       "actionDate": "2026-12-08",
@@ -2014,10 +2014,10 @@
     "url": "https://api.congress.gov/v3/member/M001208/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1394,
+    "count": 1395,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T22:59:44.230353+00:00",
+   "dataUpdatedAt": "2026-12-12T21:46:49.126383+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2263,7 +2263,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 339
+    "cosponsored": 340
    },
    "committees": [
     "House Committee on the Judiciary",
@@ -2681,7 +2681,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T23:01:31.463045+00:00",
+   "dataUpdatedAt": "2026-12-12T21:47:41.386366+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2761,8 +2761,8 @@
      "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
      "introducedDate": "2025-09-15",
      "latestAction": {
-      "actionDate": "2026-12-10",
-      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6149)"
+      "actionDate": "2026-12-11",
+      "text": "Message on Senate action sent to the House."
      },
      "policyArea": "Armed Forces and National Security",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5362"
@@ -3314,7 +3314,7 @@
     "count": 1660,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T23:03:42.529717+00:00",
+   "dataUpdatedAt": "2026-12-12T21:48:51.546441+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3358,8 +3358,8 @@
      "title": "Ocmulgee Mounds National Park Redesignation Act",
      "introducedDate": "2026-06-24",
      "latestAction": {
-      "actionDate": "2026-12-10",
-      "text": "Received in the Senate."
+      "actionDate": "2026-12-11",
+      "text": "Passed Senate without amendment by Unanimous Consent."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
@@ -4173,10 +4173,10 @@
     "url": "https://api.congress.gov/v3/member/W000790/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1329,
+    "count": 1332,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T23:19:21.315449+00:00",
+   "dataUpdatedAt": "2026-12-12T21:53:21.198632+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4280,8 +4280,8 @@
      "title": "HBCU Research Capacity Act",
      "introducedDate": "2026-03-24",
      "latestAction": {
-      "actionDate": "2026-12-10",
-      "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6152; text: CR S6152)"
+      "actionDate": "2026-12-11",
+      "text": "Held at the desk."
      },
      "policyArea": "Education",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4167"
@@ -4422,7 +4422,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 31,
-    "cosponsored": 383
+    "cosponsored": 385
    },
    "committees": [
     "Senate Committee on Agriculture, Nutrition, and Forestry",
