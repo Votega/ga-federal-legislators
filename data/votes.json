@@ -1,17 +1,17 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-06T17:44:19.321408+00:00",
+  "generatedAt": "2026-12-14T00:40:32.512839+00:00",
   "congress": 119,
   "sessionName": "119th Congress",
   "source": "Clerk of the House + Senate.gov roll-call XML",
   "scope": "every recorded roll call of the Congress, including failed measures, amendments, procedural motions and Senate nominations",
-  "totalVotes": 1653,
-  "houseVotes": 701,
-  "senateVotes": 952,
-  "billLessVotes": 485,
+  "totalVotes": 1682,
+  "houseVotes": 717,
+  "senateVotes": 965,
+  "billLessVotes": 491,
   "memberCount": 18,
   "updateMode": "incremental",
-  "rollCallsFetchedThisRun": 26,
+  "rollCallsFetchedThisRun": 29,
   "sittingDelegation": 16,
   "sittingMembersWithVotes": 16,
   "staleVoteRecords": 2
@@ -33337,6 +33337,461 @@
    "documentType": "S.Res.",
    "nomineeCount": null
   },
+  "S119_2_00294": {
+   "bill": "S.Res. 979",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/979",
+   "billType": "sres",
+   "billNumber": "979",
+   "title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+   "motionText": "On the Resolution",
+   "date": "2026-12-07",
+   "yea": 51,
+   "nay": 43,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 294,
+   "result": "Pass",
+   "resultText": "Resolution Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 41,
+     "other": 4
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "S.Res.",
+   "nomineeCount": null
+  },
+  "S119_2_00295": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Trevor Scott Pemberton, of Oklahoma, to be United States District Judge for the Northern District of Oklahoma",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-08",
+   "yea": 53,
+   "nay": 46,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 295,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 44,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 53,
+     "nay": 0,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00296": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Trevor Scott Pemberton, of Oklahoma, to be United States District Judge for the Northern District of Oklahoma",
+   "motionText": "On the Nomination",
+   "date": "2026-12-08",
+   "yea": 53,
+   "nay": 43,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 296,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 41,
+     "other": 4
+    },
+    "Republican": {
+     "yea": 53,
+     "nay": 0,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00297": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-08",
+   "yea": 53,
+   "nay": 44,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 297,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 42,
+     "other": 3
+    },
+    "Republican": {
+     "yea": 53,
+     "nay": 0,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00298": {
+   "bill": "S.J.Res. 221",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
+   "billType": "sjres",
+   "billNumber": "221",
+   "title": "A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.",
+   "motionText": "On the Motion to Proceed",
+   "date": "2026-12-08",
+   "yea": 49,
+   "nay": 50,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 298,
+   "result": "Fail",
+   "resultText": "Motion to Proceed Rejected",
+   "partyTally": {
+    "Democratic": {
+     "yea": 44,
+     "nay": 0,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 3,
+     "nay": 50,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 2,
+     "nay": 0,
+     "other": 0
+    }
+   },
+   "documentType": "S.J.Res.",
+   "nomineeCount": null
+  },
+  "S119_2_00299": {
+   "bill": "S.Con.Res. 40",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-concurrent-resolution/40",
+   "billType": "sconres",
+   "billNumber": "40",
+   "title": "A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.",
+   "motionText": "On the Motion to Proceed",
+   "date": "2026-12-09",
+   "yea": 40,
+   "nay": 58,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 299,
+   "result": "Fail",
+   "resultText": "Motion to Proceed Rejected",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 43,
+     "other": 2
+    },
+    "Republican": {
+     "yea": 40,
+     "nay": 13,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "S.Con.Res.",
+   "nomineeCount": null
+  },
+  "S119_2_00300": {
+   "bill": "H.R. 2913",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
+   "billType": "hr",
+   "billNumber": "2913",
+   "title": "A bill to authorize support for Ukraine, and for other purposes.",
+   "motionText": "On Cloture on the Motion to Proceed",
+   "date": "2026-12-09",
+   "yea": 45,
+   "nay": 50,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 300,
+   "result": "Fail",
+   "resultText": "Cloture on the Motion to Proceed Rejected",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 42,
+     "other": 3
+    },
+    "Republican": {
+     "yea": 45,
+     "nay": 6,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "H.R.",
+   "nomineeCount": null
+  },
+  "S119_2_00301": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",
+   "motionText": "On the Nomination",
+   "date": "2026-12-10",
+   "yea": 51,
+   "nay": 46,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 301,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 44,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00302": {
+   "bill": "S.Res. 932",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/932",
+   "billType": "sres",
+   "billNumber": "932",
+   "title": "A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
+   "motionText": "On the Motion to Discharge",
+   "date": "2026-12-10",
+   "yea": 46,
+   "nay": 50,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 302,
+   "result": "Fail",
+   "resultText": "Motion to Discharge Rejected",
+   "partyTally": {
+    "Democratic": {
+     "yea": 43,
+     "nay": 1,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 1,
+     "nay": 49,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 2,
+     "nay": 0,
+     "other": 0
+    }
+   },
+   "documentType": "S.Res.",
+   "nomineeCount": null
+  },
+  "S119_2_00303": {
+   "bill": "H.R. 1520",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+   "billType": "hr",
+   "billNumber": "1520",
+   "title": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-11",
+   "yea": 85,
+   "nay": 14,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 303,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 34,
+     "nay": 10,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 49,
+     "nay": 4,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 2,
+     "nay": 0,
+     "other": 0
+    }
+   },
+   "documentType": "H.R.",
+   "nomineeCount": null
+  },
+  "S119_2_00304": {
+   "bill": "H.R. 1520",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+   "billType": "hr",
+   "billNumber": "1520",
+   "title": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+   "motionText": "On the Motion",
+   "date": "2026-12-11",
+   "yea": 70,
+   "nay": 25,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 304,
+   "result": "Pass",
+   "resultText": "Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 36,
+     "nay": 8,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 33,
+     "nay": 17,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 1
+    }
+   },
+   "documentType": "H.R.",
+   "nomineeCount": null
+  },
+  "S119_2_00305": {
+   "bill": "H.R. 1520",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+   "billType": "hr",
+   "billNumber": "1520",
+   "title": "A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+   "motionText": "On the Motion",
+   "date": "2026-12-11",
+   "yea": 82,
+   "nay": 14,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 305,
+   "result": "Pass",
+   "resultText": "Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 34,
+     "nay": 10,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 47,
+     "nay": 4,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 1
+    }
+   },
+   "documentType": "H.R.",
+   "nomineeCount": null
+  },
+  "S119_2_00306": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-11",
+   "yea": 51,
+   "nay": 41,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 306,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 41,
+     "other": 4
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 0,
+     "other": 2
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
   "H2025_0001": {
    "bill": null,
    "billUrl": null,
@@ -56453,6 +56908,534 @@
      "other": 0
     }
    }
+  },
+  "H2026_0340": {
+   "bill": "S. 3897",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/3897",
+   "billType": "s",
+   "billNumber": "3897",
+   "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers’ Benefit Program Expansion Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-08",
+   "yea": 392,
+   "nay": 8,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 340,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 192,
+     "nay": 8,
+     "other": 18
+    },
+    "Democratic": {
+     "yea": 199,
+     "nay": 0,
+     "other": 14
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0341": {
+   "bill": "S. 4395",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4395",
+   "billType": "s",
+   "billNumber": "4395",
+   "title": "Terrorism Risk Insurance Program Reauthorization Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-08",
+   "yea": 379,
+   "nay": 23,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 341,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 178,
+     "nay": 23,
+     "other": 17
+    },
+    "Democratic": {
+     "yea": 200,
+     "nay": 0,
+     "other": 13
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0342": {
+   "bill": "S. 675",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/675",
+   "billType": "s",
+   "billNumber": "675",
+   "title": "Theodore Roosevelt Presidential Library Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-09",
+   "yea": 390,
+   "nay": 31,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 342,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 181,
+     "nay": 31,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 208,
+     "nay": 0,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0343": {
+   "bill": "H.Res. 1689",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1689",
+   "billType": "hres",
+   "billNumber": "1689",
+   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment",
+   "motionText": "On Motion to Suspend the Rules and Agree",
+   "date": "2026-12-09",
+   "yea": 344,
+   "nay": 74,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 343,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 183,
+     "nay": 24,
+     "other": 11
+    },
+    "Democratic": {
+     "yea": 160,
+     "nay": 50,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0344": {
+   "bill": "H.Res. 1690",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1690",
+   "billType": "hres",
+   "billNumber": "1690",
+   "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors",
+   "motionText": "On Motion to Table",
+   "date": "2026-12-09",
+   "yea": 232,
+   "nay": 149,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 344,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 213,
+     "nay": 0,
+     "other": 5
+    },
+    "Democratic": {
+     "yea": 18,
+     "nay": 149,
+     "other": 46
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0345": {
+   "bill": "H.R. 11236",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11236",
+   "billType": "hr",
+   "billNumber": "11236",
+   "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-09",
+   "yea": 242,
+   "nay": 177,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 345,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 155,
+     "nay": 54,
+     "other": 8
+    },
+    "Democratic": {
+     "yea": 86,
+     "nay": 123,
+     "other": 4
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0346": {
+   "bill": "H.R. 11235",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11235",
+   "billType": "hr",
+   "billNumber": "11235",
+   "title": "Stop Insider Trading Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-09",
+   "yea": 296,
+   "nay": 126,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 346,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 212,
+     "nay": 1,
+     "other": 5
+    },
+    "Democratic": {
+     "yea": 83,
+     "nay": 125,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0347": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": null,
+   "motionText": "On Motion to Adjourn",
+   "date": "2026-12-10",
+   "yea": 12,
+   "nay": 343,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 347,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 12,
+     "nay": 149,
+     "other": 57
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 193,
+     "other": 20
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0348": {
+   "bill": "H.Res. 1692",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1692",
+   "billType": "hres",
+   "billNumber": "1692",
+   "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "motionText": "On Ordering the Previous Question",
+   "date": "2026-12-10",
+   "yea": 212,
+   "nay": 211,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 348,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 209,
+     "nay": 3,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 2,
+     "nay": 208,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0349": {
+   "bill": "H.Res. 1692",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1692",
+   "billType": "hres",
+   "billNumber": "1692",
+   "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "motionText": "On Agreeing to the Resolution",
+   "date": "2026-12-10",
+   "yea": 205,
+   "nay": 220,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 349,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 202,
+     "nay": 12,
+     "other": 4
+    },
+    "Democratic": {
+     "yea": 2,
+     "nay": 208,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0350": {
+   "bill": "H.Res. 1691",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1691",
+   "billType": "hres",
+   "billNumber": "1691",
+   "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act",
+   "motionText": "On Ordering the Previous Question",
+   "date": "2026-12-10",
+   "yea": 212,
+   "nay": 210,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 350,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 211,
+     "nay": 1,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 209,
+     "other": 4
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0351": {
+   "bill": "H.Res. 1691",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1691",
+   "billType": "hres",
+   "billNumber": "1691",
+   "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for consideration of the bill (H.R. 11245) Foreign Intelligence Accountability Act",
+   "motionText": "On Agreeing to the Resolution",
+   "date": "2026-12-10",
+   "yea": 197,
+   "nay": 224,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 351,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 196,
+     "nay": 14,
+     "other": 8
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 210,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0352": {
+   "bill": "H.Res. 1693",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1693",
+   "billType": "hres",
+   "billNumber": "1693",
+   "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes",
+   "motionText": "On Ordering the Previous Question",
+   "date": "2026-12-10",
+   "yea": 409,
+   "nay": 8,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 352,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 201,
+     "nay": 8,
+     "other": 9
+    },
+    "Democratic": {
+     "yea": 207,
+     "nay": 0,
+     "other": 6
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0353": {
+   "bill": "H.Res. 1693",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1693",
+   "billType": "hres",
+   "billNumber": "1693",
+   "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes",
+   "motionText": "On Agreeing to the Resolution",
+   "date": "2026-12-10",
+   "yea": 404,
+   "nay": 17,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 353,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 195,
+     "nay": 17,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 208,
+     "nay": 0,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0354": {
+   "bill": "H.Con.Res. 126",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126",
+   "billType": "hconres",
+   "billNumber": "126",
+   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+   "motionText": "On Agreeing to the Resolution",
+   "date": "2026-12-10",
+   "yea": 213,
+   "nay": 208,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 354,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 4,
+     "nay": 207,
+     "other": 7
+    },
+    "Democratic": {
+     "yea": 209,
+     "nay": 0,
+     "other": 4
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0355": {
+   "bill": "H.R. 11270",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+   "billType": "hr",
+   "billNumber": "11270",
+   "title": "Farm, Food, and National Security Act",
+   "motionText": "On Passage",
+   "date": "2026-12-11",
+   "yea": 376,
+   "nay": 43,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 355,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 168,
+     "nay": 43,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 207,
+     "nay": 0,
+     "other": 6
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
   }
  },
  "memberVotes": {
@@ -60264,6 +61247,58 @@
    {
     "voteId": "S119_2_00293",
     "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00294",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00295",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00296",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00297",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00298",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00299",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00300",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00301",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00302",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00303",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00304",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00305",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00306",
+    "vote": "Nay"
    }
   ],
   "W000790": [
@@ -64074,6 +65109,58 @@
    {
     "voteId": "S119_2_00293",
     "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00294",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "S119_2_00295",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00296",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00297",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00298",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00299",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00300",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00301",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00302",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00303",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00304",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00305",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00306",
+    "vote": "Nay"
    }
   ],
   "A000372": [
@@ -66879,6 +67966,70 @@
    },
    {
     "voteId": "H2026_0339",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
     "vote": "Yea"
    }
   ],
@@ -69686,6 +70837,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Yea"
    }
   ],
   "C001103": [
@@ -72491,6 +73706,70 @@
    },
    {
     "voteId": "H2026_0339",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
     "vote": "Yea"
    }
   ],
@@ -75298,6 +76577,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Nay"
    }
   ],
   "C001129": [
@@ -78103,6 +79446,70 @@
    },
    {
     "voteId": "H2026_0339",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
     "vote": "Yea"
    }
   ],
@@ -82360,6 +83767,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Yea"
    }
   ],
   "J000288": [
@@ -85166,6 +86637,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Yea"
    }
   ],
   "L000583": [
@@ -87971,6 +89506,70 @@
    },
    {
     "voteId": "H2026_0339",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
     "vote": "Yea"
    }
   ],
@@ -90778,6 +92377,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Not Voting"
    }
   ],
   "M001218": [
@@ -93584,6 +95247,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Yea"
    }
   ],
   "S001189": [
@@ -96389,6 +98116,70 @@
    },
    {
     "voteId": "H2026_0339",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
     "vote": "Yea"
    }
   ],
@@ -101170,6 +102961,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Yea"
    }
   ],
   "F000485": [
@@ -102092,6 +103947,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Yea"
    }
   ],
   "B001328": [
@@ -102310,6 +104229,70 @@
    {
     "voteId": "H2026_0339",
     "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0340",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0341",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0342",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0343",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0344",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0345",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0346",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0347",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0348",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0349",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0350",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0351",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0352",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0353",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0354",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0355",
+    "vote": "Yea"
    }
   ]
  }
