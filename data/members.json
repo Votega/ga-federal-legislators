@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-15T01:10:15.154335+00:00",
+  "generatedAt": "2026-12-16T17:13:11.555077+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-15T01:10:08.427508+00:00",
+  "sourceGeneratedAt": "2026-12-16T17:13:06.362031+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -50,18 +50,18 @@
     "count": 65,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T22:59:09.469155+00:00",
+   "dataUpdatedAt": "2026-12-16T16:49:54.628102+00:00",
    "recentSponsored": [
     {
      "type": "HR",
      "number": "11330",
-     "title": "To amend the National Flood Insurance Act of 1968 to require the collection and publication of property-level flood risk information, and for other purposes.",
+     "title": "Flood Risk Information and Transparency Act",
      "introducedDate": "2026-12-10",
      "latestAction": {
       "actionDate": "2026-12-10",
       "text": "Referred to the House Committee on Financial Services."
      },
-     "policyArea": null,
+     "policyArea": "Finance and Financial Sector",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11330"
     },
     {
@@ -248,10 +248,10 @@
     "url": "https://api.congress.gov/v3/member/F000485/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 109,
+    "count": 111,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-12T21:44:19.841080+00:00",
+   "dataUpdatedAt": "2026-12-16T16:49:59.793292+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -449,7 +449,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 16,
-    "cosponsored": 109
+    "cosponsored": 111
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -522,15 +522,27 @@
    "firstName": "Brian",
    "lastName": "Jack",
    "sponsoredLegislation": {
-    "count": 10,
+    "count": 11,
     "url": "https://api.congress.gov/v3/member/J000311/sponsored-legislation"
    },
    "cosponsoredLegislation": {
     "count": 128,
     "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T22:59:12.667337+00:00",
+   "dataUpdatedAt": "2026-12-16T16:50:07.597824+00:00",
    "recentSponsored": [
+    {
+     "type": "HRES",
+     "number": "1698",
+     "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "introducedDate": "2026-12-14",
+     "latestAction": {
+      "actionDate": "2026-12-15",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
+    },
     {
      "type": "HRES",
      "number": "1692",
@@ -654,7 +666,7 @@
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 10,
+    "sponsored": 11,
     "cosponsored": 128
    },
    "committees": [
@@ -737,10 +749,10 @@
     "url": "https://api.congress.gov/v3/member/M001218/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 581,
+    "count": 582,
     "url": "https://api.congress.gov/v3/member/M001218/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-12T21:44:32.192850+00:00",
+   "dataUpdatedAt": "2026-12-16T16:50:16.483732+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -986,7 +998,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 24,
-    "cosponsored": 324
+    "cosponsored": 325
    },
    "committees": [
     "House Committee on Science, Space, and Technology",
@@ -1068,10 +1080,10 @@
     "url": "https://api.congress.gov/v3/member/C001129/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 396,
+    "count": 397,
     "url": "https://api.congress.gov/v3/member/C001129/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:20:37.396541+00:00",
+   "dataUpdatedAt": "2026-12-16T16:50:50.683396+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1269,7 +1281,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 16,
-    "cosponsored": 234
+    "cosponsored": 235
    },
    "committees": [
     "House Committee on Natural Resources",
@@ -1351,10 +1363,10 @@
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2073,
+    "count": 2074,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-15T00:52:17.076377+00:00",
+   "dataUpdatedAt": "2026-12-16T16:51:19.922393+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1600,7 +1612,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 66,
-    "cosponsored": 537
+    "cosponsored": 538
    },
    "committees": [
     "House Committee on Financial Services"
@@ -3307,15 +3319,39 @@
    "firstName": "Austin",
    "lastName": "Scott",
    "sponsoredLegislation": {
-    "count": 90,
+    "count": 92,
     "url": "https://api.congress.gov/v3/member/S001189/sponsored-legislation"
    },
    "cosponsoredLegislation": {
     "count": 1660,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-15T00:56:02.913196+00:00",
+   "dataUpdatedAt": "2026-12-16T16:56:01.513148+00:00",
    "recentSponsored": [
+    {
+     "type": "HRES",
+     "number": "1700",
+     "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "introducedDate": "2026-12-14",
+     "latestAction": {
+      "actionDate": "2026-12-14",
+      "text": "Placed on the House Calendar, Calendar No. 106."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1700"
+    },
+    {
+     "type": "HRES",
+     "number": "1699",
+     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+     "introducedDate": "2026-12-14",
+     "latestAction": {
+      "actionDate": "2026-12-15",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
+    },
     {
      "type": "HRES",
      "number": "1691",
@@ -3358,8 +3394,8 @@
      "title": "Ocmulgee Mounds National Park Redesignation Act",
      "introducedDate": "2026-06-24",
      "latestAction": {
-      "actionDate": "2026-12-11",
-      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6399-6400)"
+      "actionDate": "2026-12-14",
+      "text": "Message on Senate action sent to the House."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
@@ -3531,35 +3567,11 @@
      },
      "policyArea": "Congress",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/598"
-    },
-    {
-     "type": "HRES",
-     "number": "530",
-     "title": "Providing for consideration of the bill (H.R. 3944) making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes; providing for consideration of the bill (H.R. 275) to require the Secretary of Homeland Security to publish on a monthly basis the number of special interest aliens encountered attempting to unlawfully enter the United States, and for other purposes; providing for consideration of the bill (H.R. 875) to amend the Immigration and Nationality Act to provide that aliens who have been convicted of or who have committed an offense for driving while intoxicated or impaired are inadmissible and deportable; and providing for consideration of the resolution (H. Res. 516) condemning the violent June 2025 riots in Los Angeles, California.",
-     "introducedDate": "2025-06-23",
-     "latestAction": {
-      "actionDate": "2025-06-24",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/530"
-    },
-    {
-     "type": "HRES",
-     "number": "377",
-     "title": "Providing for consideration of the bill (H.R. 276) to rename the Gulf of Mexico as the ‘‘Gulf of America”, and providing for consideration of the bill (H.R. 881) to establish Department of Homeland Security funding restrictions on institutions of higher education that have a relationship with Confucius Institutes, and for other purposes.",
-     "introducedDate": "2025-05-05",
-     "latestAction": {
-      "actionDate": "2025-05-06",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/377"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 23,
+    "sponsored": 25,
     "cosponsored": 153
    },
    "committees": [
@@ -3643,10 +3655,10 @@
     "url": "https://api.congress.gov/v3/member/J000288/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6132,
+    "count": 6134,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T23:04:48.822187+00:00",
+   "dataUpdatedAt": "2026-12-16T16:56:28.450051+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3892,7 +3904,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 929
+    "cosponsored": 931
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
