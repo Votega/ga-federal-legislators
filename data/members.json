@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-16T17:13:11.555077+00:00",
+  "generatedAt": "2026-12-17T12:48:41.048997+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-16T17:13:06.362031+00:00",
+  "sourceGeneratedAt": "2026-12-17T12:48:34.039292+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -2359,7 +2359,7 @@
     "count": 1390,
     "url": "https://api.congress.gov/v3/member/A000372/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-05T15:22:05.585251+00:00",
+   "dataUpdatedAt": "2026-12-17T12:35:25.322055+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2487,8 +2487,8 @@
      "title": "Health Care for Energy Workers Act of 2025",
      "introducedDate": "2025-06-25",
      "latestAction": {
-      "actionDate": "2026-06-25",
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 32 - 0."
+      "actionDate": "2026-12-16",
+      "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-938, Part I."
      },
      "policyArea": "Labor and Employment",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4122"
@@ -3326,7 +3326,7 @@
     "count": 1660,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-16T16:56:01.513148+00:00",
+   "dataUpdatedAt": "2026-12-17T12:37:57.532670+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3572,7 +3572,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 25,
-    "cosponsored": 153
+    "cosponsored": 154
    },
    "committees": [
     "House Committee on Agriculture",
@@ -3658,7 +3658,7 @@
     "count": 6134,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-16T16:56:28.450051+00:00",
+   "dataUpdatedAt": "2026-12-17T12:39:04.753233+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3904,7 +3904,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 931
+    "cosponsored": 933
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -4185,10 +4185,10 @@
     "url": "https://api.congress.gov/v3/member/W000790/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1332,
+    "count": 1333,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-12T21:53:21.198632+00:00",
+   "dataUpdatedAt": "2026-12-17T12:47:35.316434+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4434,7 +4434,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 31,
-    "cosponsored": 385
+    "cosponsored": 386
    },
    "committees": [
     "Senate Committee on Agriculture, Nutrition, and Forestry",
@@ -4517,10 +4517,10 @@
     "url": "https://api.congress.gov/v3/member/O000174/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 852,
+    "count": 853,
     "url": "https://api.congress.gov/v3/member/O000174/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-15T01:09:24.355267+00:00",
+   "dataUpdatedAt": "2026-12-17T12:48:05.226311+00:00",
    "recentSponsored": [
     {
      "type": "S",
@@ -4766,7 +4766,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 25,
-    "cosponsored": 253
+    "cosponsored": 254
    },
    "committees": [
     "Senate Committee on Appropriations",
