@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-17T12:48:41.048997+00:00",
+  "generatedAt": "2026-12-18T12:26:59.082505+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-17T12:48:34.039292+00:00",
+  "sourceGeneratedAt": "2026-12-18T12:26:53.319179+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -43,15 +43,27 @@
    "firstName": "Everton",
    "lastName": "Blair",
    "sponsoredLegislation": {
-    "count": 10,
+    "count": 11,
     "url": "https://api.congress.gov/v3/member/B001328/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 65,
+    "count": 67,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-16T16:49:54.628102+00:00",
+   "dataUpdatedAt": "2026-12-18T12:13:14.324808+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11537",
+     "title": "To prohibit heads of Federal law enforcement agencies from acquiring or operating certain autonomous weapons, and for other purposes.",
+     "introducedDate": "2026-12-17",
+     "latestAction": {
+      "actionDate": "2026-12-17",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11537"
+    },
     {
      "type": "HR",
      "number": "11330",
@@ -175,8 +187,8 @@
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 10,
-    "cosponsored": 65
+    "sponsored": 11,
+    "cosponsored": 67
    },
    "committees": [
     "House Committee on Financial Services"
@@ -1363,10 +1375,10 @@
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2074,
+    "count": 2076,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-16T16:51:19.922393+00:00",
+   "dataUpdatedAt": "2026-12-18T12:14:12.626798+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1612,7 +1624,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 66,
-    "cosponsored": 538
+    "cosponsored": 540
    },
    "committees": [
     "House Committee on Financial Services"
@@ -2026,10 +2038,10 @@
     "url": "https://api.congress.gov/v3/member/M001208/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1395,
+    "count": 1396,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-12T21:46:49.126383+00:00",
+   "dataUpdatedAt": "2026-12-18T12:14:55.133933+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2275,7 +2287,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 340
+    "cosponsored": 341
    },
    "committees": [
     "House Committee on the Judiciary",
@@ -3323,10 +3335,10 @@
     "url": "https://api.congress.gov/v3/member/S001189/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1660,
+    "count": 1662,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-17T12:37:57.532670+00:00",
+   "dataUpdatedAt": "2026-12-18T12:16:47.307713+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3572,7 +3584,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 25,
-    "cosponsored": 154
+    "cosponsored": 155
    },
    "committees": [
     "House Committee on Agriculture",
@@ -3655,10 +3667,10 @@
     "url": "https://api.congress.gov/v3/member/J000288/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6134,
+    "count": 6139,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-17T12:39:04.753233+00:00",
+   "dataUpdatedAt": "2026-12-18T12:18:32.911881+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3904,7 +3916,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 933
+    "cosponsored": 936
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -3992,12 +4004,12 @@
     "count": 6381,
     "url": "https://api.congress.gov/v3/member/B000490/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-10T22:18:50.462707+00:00",
+   "dataUpdatedAt": "2026-12-18T12:18:57.602776+00:00",
    "recentSponsored": [
     {
      "type": "HR",
      "number": "11297",
-     "title": "To require the Federal Communications Commission to pause certain proposed rulemaking activities with respect to the E-Rate program, and for other purposes.",
+     "title": "E–Rate Program Protection Act",
      "introducedDate": "2026-12-09",
      "latestAction": {
       "actionDate": "2026-12-09",
