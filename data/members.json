@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-18T12:26:59.082505+00:00",
+  "generatedAt": "2026-12-19T12:00:13.171678+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-18T12:26:53.319179+00:00",
+  "sourceGeneratedAt": "2026-12-19T12:00:05.739690+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -541,7 +541,7 @@
     "count": 128,
     "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-16T16:50:07.597824+00:00",
+   "dataUpdatedAt": "2026-12-19T11:38:55.881386+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -552,7 +552,7 @@
       "actionDate": "2026-12-15",
       "text": "Motion to reconsider laid on the table Agreed to without objection."
      },
-     "policyArea": null,
+     "policyArea": "Congress",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
     },
     {
@@ -2705,7 +2705,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-12T21:47:41.386366+00:00",
+   "dataUpdatedAt": "2026-12-19T11:41:13.755267+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2785,8 +2785,8 @@
      "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
      "introducedDate": "2025-09-15",
      "latestAction": {
-      "actionDate": "2026-12-11",
-      "text": "Message on Senate action sent to the House."
+      "actionDate": "2026-12-18",
+      "text": "Presented to President."
      },
      "policyArea": "Armed Forces and National Security",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5362"
@@ -3338,7 +3338,7 @@
     "count": 1662,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-18T12:16:47.307713+00:00",
+   "dataUpdatedAt": "2026-12-19T11:43:55.059553+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3349,7 +3349,7 @@
       "actionDate": "2026-12-14",
       "text": "Placed on the House Calendar, Calendar No. 106."
      },
-     "policyArea": null,
+     "policyArea": "Congress",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1700"
     },
     {
@@ -3361,7 +3361,7 @@
       "actionDate": "2026-12-15",
       "text": "Motion to reconsider laid on the table Agreed to without objection."
      },
-     "policyArea": null,
+     "policyArea": "Congress",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
     },
     {
@@ -3406,8 +3406,8 @@
      "title": "Ocmulgee Mounds National Park Redesignation Act",
      "introducedDate": "2026-06-24",
      "latestAction": {
-      "actionDate": "2026-12-14",
-      "text": "Message on Senate action sent to the House."
+      "actionDate": "2026-12-18",
+      "text": "Presented to President."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
@@ -4200,7 +4200,7 @@
     "count": 1333,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-17T12:47:35.316434+00:00",
+   "dataUpdatedAt": "2026-12-19T11:58:24.740468+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4446,7 +4446,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 31,
-    "cosponsored": 386
+    "cosponsored": 387
    },
    "committees": [
     "Senate Committee on Agriculture, Nutrition, and Forestry",
@@ -4529,10 +4529,10 @@
     "url": "https://api.congress.gov/v3/member/O000174/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 853,
+    "count": 855,
     "url": "https://api.congress.gov/v3/member/O000174/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-17T12:48:05.226311+00:00",
+   "dataUpdatedAt": "2026-12-19T11:59:35.821431+00:00",
    "recentSponsored": [
     {
      "type": "S",
@@ -4778,7 +4778,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 25,
-    "cosponsored": 254
+    "cosponsored": 256
    },
    "committees": [
     "Senate Committee on Appropriations",
