@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-19T12:00:13.171678+00:00",
+  "generatedAt": "2026-12-20T12:04:13.879833+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-19T12:00:05.739690+00:00",
+  "sourceGeneratedAt": "2026-12-20T12:04:07.237290+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -4197,10 +4197,10 @@
     "url": "https://api.congress.gov/v3/member/W000790/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1333,
+    "count": 1334,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-19T11:58:24.740468+00:00",
+   "dataUpdatedAt": "2026-12-20T12:01:25.365115+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4446,7 +4446,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 31,
-    "cosponsored": 387
+    "cosponsored": 388
    },
    "committees": [
     "Senate Committee on Agriculture, Nutrition, and Forestry",
@@ -4529,10 +4529,10 @@
     "url": "https://api.congress.gov/v3/member/O000174/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 855,
+    "count": 856,
     "url": "https://api.congress.gov/v3/member/O000174/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-19T11:59:35.821431+00:00",
+   "dataUpdatedAt": "2026-12-20T12:03:14.426621+00:00",
    "recentSponsored": [
     {
      "type": "S",
@@ -4778,7 +4778,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 25,
-    "cosponsored": 256
+    "cosponsored": 257
    },
    "committees": [
     "Senate Committee on Appropriations",
