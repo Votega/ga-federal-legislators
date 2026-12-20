@@ -1,11 +1,11 @@
 bioguideId,name,party,chamber,district,voteId,date,bill,title,vote,congress
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00001,2025-01-09,S. 5,"A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00002,2025-01-13,S. 5,"A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00001,2025-01-09,S. 5,Laken Riley Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00002,2025-01-13,S. 5,Laken Riley Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00003,2025-01-15,S. 5,To expand the list of criminal offenses that subject inadmissible aliens to mandatory detention.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00004,2025-01-15,S. 5,To strike the section that authorizes State attorneys general to sue Federal immigration authorities for alleged violations relating to the detention of aliens.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00005,2025-01-17,S. 5,"A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00005,2025-01-17,S. 5,Laken Riley Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00006,2025-01-20,S. 5,"To include crimes resulting in death or serious bodily injury to the list of offenses that, if committed by an inadmissible alien, require mandatory detention.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00007,2025-01-20,S. 5,"A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00007,2025-01-20,S. 5,Laken Riley Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00008,2025-01-20,,"Marco Rubio, of Florida, to be Secretary of State",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00009,2025-01-21,,"John Ratcliffe, of Texas, to be Director of the Central Intelligence Agency",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00010,2025-01-21,,"Peter Hegseth, of Tennessee, to be Secretary of Defense",Nay,119
@@ -20,7 +20,7 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00018,2025-01-25,,"Scott Bessent
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00019,2025-01-27,,"Scott Bessent, of South Carolina, to be Secretary of the Treasury",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00020,2025-01-27,,"Sean Duffy, of Wisconsin, to be Secretary of Transportation",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00021,2025-01-28,,"Sean Duffy, of Wisconsin, to be Secretary of Transportation",Not Voting,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00022,2025-01-28,H.R. 23,"A bill to impose sanctions with respect to the International Criminal Court engaged in any effort to investigate, arrest, detain, or prosecute any protected person of the United States and its allies.",Not Voting,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00022,2025-01-28,H.R. 23,Illegitimate Court Counteraction Act,Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00023,2025-01-29,,"Lee Zeldin, of New York, to be Administrator of the Environmental Protection Agency",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00024,2025-01-29,,"Lee Zeldin, of New York, to be Administrator of the Environmental Protection Agency",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00025,2025-01-29,,"Douglas Burgum, of North Dakota, to be Secretary of the Interior",Not Voting,119
@@ -108,7 +108,7 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00106,2025-03-05,S.J.Res. 28,"A 
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00107,2025-03-06,,"Troy Edgar, of California, to be Deputy Secretary of Homeland Security",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00108,2025-03-06,,"Troy Edgar, of California, to be Deputy Secretary of Homeland Security",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00109,2025-03-06,,"Lori Chavez-DeRemer, of Oregon, to be Secretary of Labor",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00110,2025-03-06,S. 331,"A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00110,2025-03-06,S. 331,HALT Fentanyl Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00111,2025-03-10,,"Lori Chavez-DeRemer, of Oregon, to be Secretary of Labor",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00112,2025-03-11,,"Steven Bradbury, of Virginia, to be Deputy Secretary of Transportation",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00113,2025-03-11,,"Steven Bradbury, of Virginia, to be Deputy Secretary of Transportation",Nay,119
@@ -122,16 +122,16 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00120,2025-03-13,,"William Pulte
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00121,2025-03-13,,"William Pulte, of Florida, to be Director of the Federal Housing Finance Agency for a term of five years",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00122,2025-03-13,,"Jeffrey Kessler, of Virginia, to be Under Secretary of Commerce for Industry and Security",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00123,2025-03-13,,"Jeffrey Kessler, of Virginia, to be Under Secretary of Commerce for Industry and Security",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00124,2025-03-13,S. 331,"A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00124,2025-03-13,S. 331,HALT Fentanyl Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00125,2025-03-14,,"Stephen Feinberg, of New York, to be Deputy Secretary of Defense",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00126,2025-03-14,,"Stephen Feinberg, of New York, to be Deputy Secretary of Defense",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00127,2025-03-14,S. 331,"A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00128,2025-03-14,H.R. 1968,"A bill making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00127,2025-03-14,S. 331,HALT Fentanyl Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00128,2025-03-14,H.R. 1968,"Full-Year Continuing Appropriations and Extensions Act, 2025",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00129,2025-03-14,H.R. 1968,To except the application of certain rescissions.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00130,2025-03-14,H.R. 1968,To make veteran Federal employees who were involuntarily dismissed without cause eligible for reinstatement and to require reports from Executive agencies on the number of veteran employees fired from such agencies.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00131,2025-03-14,H.R. 1968,To prohibit the use of appropriated amounts by DOGE.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00132,2025-03-14,H.R. 1968,To reduce the amount appropriated for the United States Agency for International Development.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00133,2025-03-14,H.R. 1968,"A bill making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00133,2025-03-14,H.R. 1968,"Full-Year Continuing Appropriations and Extensions Act, 2025",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00134,2025-03-14,,"John Phelan, of Florida, to be Secretary of the Navy",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00135,2025-03-14,,"Christopher Landau, of Maryland, to be Deputy Secretary of State",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00136,2025-03-24,,"John Phelan, of Florida, to be Secretary of the Navy",Nay,119
@@ -238,7 +238,7 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00236,2025-05-06,H.J.Res. 60,"A 
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00237,2025-05-07,S.J.Res. 13,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of the Currency of the Department of the Treasury relating to the review of applications under the Bank Merger Act.",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00238,2025-05-08,S.J.Res. 7,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to ""Addressing the Homework Gap Through the E-Rate Program"".",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00239,2025-05-08,H.J.Res. 60,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to ""Glen Canyon National Recreation Area: Motor Vehicles"".",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00240,2025-05-08,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00240,2025-05-08,S. 1582,GENIUS Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00241,2025-05-12,,"Monica Crowley, of New York, to be Chief of Protocol, and to have the rank of Ambassador during her tenure of service",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00242,2025-05-12,,"Monica Crowley, of New York, to be Chief of Protocol, and to have the rank of Ambassador during her tenure of service",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00243,2025-05-12,,"Reed Rubinstein, of Maryland, to be Legal Adviser of the Department of State",Nay,119
@@ -260,8 +260,8 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00258,2025-05-15,,"Sean Donahue,
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00259,2025-05-15,S.Res. 195,A resolution requesting information on El Salvador's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00260,2025-05-19,,"Charles Kushner, of New York, to be Ambassador to the French Republic, and to serve concurrently and without additional compensation as Ambassador to the Principality of Monaco",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00261,2025-05-19,,"Charles Kushner, of New York, to be Ambassador to the French Republic, and to serve concurrently and without additional compensation as Ambassador to the Principality of Monaco",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00262,2025-05-19,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00263,2025-05-21,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00262,2025-05-19,S. 1582,GENIUS Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00263,2025-05-21,S. 1582,GENIUS Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00264,2025-05-21,S.J.Res. 55,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Highway Traffic Safety Administration relating to ""Federal Motor Vehicle Safety Standards; Fuel System Integrity of Hydrogen Vehicles; Compressed Hydrogen Storage System Integrity; Incorporation by Reference"".",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00265,2025-05-21,S.J.Res. 55,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Highway Traffic Safety Administration relating to ""Federal Motor Vehicle Safety Standards; Fuel System Integrity of Hydrogen Vehicles; Compressed Hydrogen Storage System Integrity; Incorporation by Reference"".",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00266,2025-05-21,S.J.Res. 55,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Highway Traffic Safety Administration relating to ""Federal Motor Vehicle Safety Standards; Fuel System Integrity of Hydrogen Vehicles; Compressed Hydrogen Storage System Integrity; Incorporation by Reference"".",Nay,119
@@ -303,20 +303,20 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00301,2025-06-10,,"Stephen Vaden
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00302,2025-06-10,,"Andrew Hughes, of Texas, to be Deputy Secretary of Housing and Urban Development",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00303,2025-06-10,,"Andrew Hughes, of Texas, to be Deputy Secretary of Housing and Urban Development",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00304,2025-06-11,,"William Long, of Missouri, to be Commissioner of Internal Revenue for the remainder of the term expiring November 12, 2027",Not Voting,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00305,2025-06-11,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Not Voting,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00305,2025-06-11,S. 1582,GENIUS Act,Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00306,2025-06-11,S.J.Res. 53,A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Qatar of certain defense articles and services.,Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00307,2025-06-11,S.J.Res. 54,A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of the United Arab Emirates of certain defense articles and services.,Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00308,2025-06-12,,"William Long, of Missouri, to be Commissioner of Internal Revenue for the remainder of the term expiring November 12, 2027",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00309,2025-06-12,S. 1582,To improve the bill.,Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00310,2025-06-12,S. 1582,In the nature of a substitute.,Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00311,2025-06-12,S. 1582,In the nature of a substitute.,Not Voting,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00312,2025-06-12,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Not Voting,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00312,2025-06-12,S. 1582,GENIUS Act,Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00313,2025-06-16,,"Gary Andres, of Virginia, to be an Assistant Secretary of Health and Human Services",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00314,2025-06-17,,"Olivia Trusty, of Maryland, to be a Member of the Federal Communications Commission for the remainder of the term expiring June 30, 2025",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00315,2025-06-17,,"Olivia Trusty, of Maryland, to be a Member of the Federal Communications Commission for a term of five years from July 1, 2025",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00316,2025-06-17,,"Gary Andres, of Virginia, to be an Assistant Secretary of Health and Human Services",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00317,2025-06-17,,"Olivia Trusty, of Maryland, to be a Member of the Federal Communications Commission for the remainder of the term expiring June 30, 2025",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00318,2025-06-17,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00318,2025-06-17,S. 1582,GENIUS Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00319,2025-06-18,,"Rodney Scott, of Oklahoma, to be Commissioner of U.S. Customs and Border Protection, Department of Homeland Security",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00320,2025-06-18,,"Olivia Trusty, of Maryland, to be a Member of the Federal Communications Commission for a term of five years from July 1, 2025",Not Voting,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00321,2025-06-18,,"Rodney Scott, of Oklahoma, to be Commissioner of U.S. Customs and Border Protection, Department of Homeland Security",Not Voting,119
@@ -389,19 +389,19 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00387,2025-07-15,,"Anthony Tata,
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00388,2025-07-15,,"Anthony Tata, of Florida, to be Under Secretary of Defense for Personnel and Readiness",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00389,2025-07-15,,"Joseph Edlow, of Maryland, to be Director of United States Citizenship and Immigration Services, Department of Homeland Security",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00390,2025-07-15,,"Joseph Edlow, of Maryland, to be Director of United States Citizenship and Immigration Services, Department of Homeland Security",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00391,2025-07-15,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00392,2025-07-15,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00391,2025-07-15,H.R. 4,Rescissions Act,Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00392,2025-07-15,H.R. 4,Rescissions Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00393,2025-07-16,H.R. 4,"To strike the recession of amounts made available for international disaster assistance, to ensure the United States can compete with China and maintain our long tradition of providing lifesaving aid.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00394,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00395,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00396,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00394,2025-07-16,H.R. 4,Rescissions Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00395,2025-07-16,H.R. 4,Rescissions Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00396,2025-07-16,H.R. 4,Rescissions Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00397,2025-07-16,H.R. 4,To strike the rescissions of funding for the Corporation for Public Broadcasting.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00398,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00399,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00398,2025-07-16,H.R. 4,Rescissions Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00399,2025-07-16,H.R. 4,Rescissions Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00400,2025-07-16,H.R. 4,To reduce the amount rescinded from Global Health programs to preserve funding for programs addressing diseases.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00401,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00401,2025-07-16,H.R. 4,Rescissions Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00402,2025-07-16,H.R. 4,"To strike the rescission of funds appropriated for Global Health programs, including family planning and reproductive health.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00403,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00403,2025-07-16,H.R. 4,Rescissions Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00404,2025-07-16,H.R. 4,To strike the rescission of funds appropriated for the Feed the Future Program to improve global food security and agricultural resiliency and support agriculture research that benefits United States agribusinesses and universities.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00405,2025-07-17,H.R. 4,In the nature of a substitute.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00406,2025-07-17,H.R. 4,To improve the bill.,Yea,119
@@ -409,7 +409,7 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00407,2025-07-17,H.R. 4,"To redu
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00408,2025-07-17,H.R. 4,To reduce the amount rescinded from International Organizations and Programs and to ensure that UNICEF receives all of the funding previously appropriated to it by Congress.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00409,2025-07-17,H.R. 4,"To strike the paragraph of the bill that rescinds $15,000,000 that had been appropriated for the United States Institute of Peace.",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00410,2025-07-17,H.R. 4,In the nature of a substitute.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00411,2025-07-17,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00411,2025-07-17,H.R. 4,Rescissions Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00412,2025-07-17,,"Joshua M. Divine, of Missouri, to be United States District Judge for the Eastern and Western Districts of Missouri",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00413,2025-07-17,,"Cristian M. Stevens, of Missouri, to be United States District Judge for the Eastern District of Missouri",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00414,2025-07-17,,"Aaron Lukas, of Arkansas, to be Principal Deputy Director of National Intelligence",Nay,119
@@ -420,13 +420,13 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00418,2025-07-21,,"Terrance Cole
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00419,2025-07-22,,"Terrance Cole, of Virginia, to be Administrator of Drug Enforcement",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00420,2025-07-22,,"Joshua M. Divine, of Missouri, to be United States District Judge for the Eastern and Western Districts of Missouri",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00421,2025-07-22,,"Cristian M. Stevens, of Missouri, to be United States District Judge for the Eastern District of Missouri",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00422,2025-07-22,H.R. 3944,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00423,2025-07-22,H.R. 3944,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00422,2025-07-22,H.R. 3944,"Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00423,2025-07-22,H.R. 3944,"Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00424,2025-07-22,,"Aaron Lukas, of Arkansas, to be Principal Deputy Director of National Intelligence",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00425,2025-07-22,,"Bradley Hansell, of Virginia, to be Under Secretary of Defense for Intelligence and Security",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00426,2025-07-23,,"Arielle Roth, of the District of Columbia, to be Assistant Secretary of Commerce for Communications and Information",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00427,2025-07-23,,"John Hurley, of California, to be Under Secretary for Terrorism and Financial Crimes",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00428,2025-07-23,H.R. 3944,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00428,2025-07-23,H.R. 3944,"Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00429,2025-07-23,,"Zachary M. Bluestone, of Missouri, to be United States District Judge for the Eastern District of Missouri",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00430,2025-07-23,,"Zachary M. Bluestone, of Missouri, to be United States District Judge for the Eastern District of Missouri",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00431,2025-07-23,,"Aaron Szabo, of Virginia, to be an Assistant Administrator of the Environmental Protection Agency",Nay,119
@@ -478,7 +478,7 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00476,2025-08-01,H.R. 3944,To re
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00477,2025-08-01,H.R. 3944,"To reduce funding for certain programs under the division making appropriations for Agriculture, Rural Development, Food and Drug Administration, and Related Agencies.",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00478,2025-08-01,H.R. 3944,To limit disclosures regarding earmarks.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00479,2025-08-01,H.R. 3944,In the nature of a substitute.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00480,2025-08-01,H.R. 3944,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00480,2025-08-01,H.R. 3944,"Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00481,2025-08-01,H.R. 3944,To improve the bill.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00482,2025-08-01,,"Luigi Rinaldi, of New York, to be Ambassador to the Oriental Republic of Uruguay",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00483,2025-08-01,,"David Woll, of Virginia, to be General Counsel of the Department of Housing and Urban Development",Nay,119
@@ -526,37 +526,37 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00524,2025-09-17,,"En bloc: 48 n
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00525,2025-09-17,,"En bloc: 48 nominations, including Peter Lamelas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00526,2025-09-18,,"En bloc: 48 nominations, including Jessica Kramer",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00527,2025-09-19,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00528,2025-09-19,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00528,2025-09-19,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00529,2025-09-19,,"Michael G. Waltz, of Florida, to be the Representative of the United States of America to the United Nations, with the Rank of Ambassador, and the Representative of the United States of America in the Security Council of the United Nations",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00530,2025-09-19,,"Michael G. Waltz, of Florida, to be the Representative of the United States of America to the United Nations, with the Rank of Ambassador, and the Representative of the United States of America in the Security Council of the United Nations",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00531,2025-09-29,,"Michael G. Waltz, of Florida, to be Representative of the United States of America to the Sessions of the General Assembly of the United Nations during his tenure of service as Representative of the United States of America to the United Nations",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00532,2025-09-29,,"Michael G. Waltz, of Florida, to be Representative of the United States of America to the Sessions of the General Assembly of the United Nations during his tenure of service as Representative of the United States of America to the United Nations",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00533,2025-09-29,S. 2806,A bill to provide for automatic continuing appropriations.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00534,2025-09-30,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00535,2025-09-30,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00535,2025-09-30,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00536,2025-10-01,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00537,2025-10-01,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00537,2025-10-01,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00538,2025-10-01,,"Hung Cao, of Virginia, to be Under Secretary of the Navy",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00539,2025-10-01,,"Hung Cao, of Virginia, to be Under Secretary of the Navy",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00540,2025-10-01,S.Res. 412,An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00541,2025-10-03,S.Res. 412,An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00542,2025-10-03,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00543,2025-10-03,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00543,2025-10-03,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00544,2025-10-06,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00545,2025-10-06,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00545,2025-10-06,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00546,2025-10-06,,"En bloc: 107 nominations, including Paul Atkins",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00547,2025-10-07,,"En bloc: 107 nominations, including Paul Atkins",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00548,2025-10-07,H.J.Res. 104,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment"".",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00549,2025-10-08,H.J.Res. 104,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment"".",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00550,2025-10-08,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00551,2025-10-08,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00551,2025-10-08,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00552,2025-10-08,,"Jennifer Lee Mascott, of Delaware, to be United States Circuit Judge for the Third Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00553,2025-10-08,H.J.Res. 105,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""North Dakota Field Office Record of Decision and Approved Resource Management Plan"".",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00554,2025-10-08,S.J.Res. 71,A joint resolution terminating the national emergency declared with respect to energy.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00555,2025-10-08,S.J.Res. 83,A joint resolution to direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00556,2025-10-08,H.J.Res. 105,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""North Dakota Field Office Record of Decision and Approved Resource Management Plan"".",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00557,2025-10-09,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00558,2025-10-09,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00558,2025-10-09,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00559,2025-10-09,H.J.Res. 106,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Central Yukon Record of Decision and Approved Resource Management Plan"".",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00560,2025-10-09,H.J.Res. 106,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Central Yukon Record of Decision and Approved Resource Management Plan"".",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00561,2025-10-09,,"Jennifer Lee Mascott, of Delaware, to be United States Circuit Judge for the Third Circuit",Nay,119
@@ -569,17 +569,17 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00567,2025-10-09,S. 2296,To limi
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00568,2025-10-09,S. 2296,To reduce the bloated Pentagon budget by 10 percent and instead expand veteran dental care at the Department of Veterans Affairs.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00569,2025-10-09,S. 2296,"To limit the use of Federal law enforcement officers for crowd control, and for other purposes.",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00570,2025-10-09,S. 2296,"An original bill to authorize appropriations for fiscal year 2026 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00571,2025-10-14,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00572,2025-10-15,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00573,2025-10-16,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00571,2025-10-14,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00572,2025-10-15,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00573,2025-10-16,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00574,2025-10-16,,"Harold D. Mooty III, of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00575,2025-10-16,H.R. 4016,"A bill making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00576,2025-10-20,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00575,2025-10-16,H.R. 4016,"Department of Defense Appropriations Act, 2026",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00576,2025-10-20,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00577,2025-10-21,,"Harold D. Mooty III, of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00578,2025-10-21,,"Anne-Leigh Gaylord Moe, of Florida, to be United States District Judge for the Middle District of Florida",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00579,2025-10-21,,"William W. Mercer, of Montana, to be United States District Judge for the District of Montana",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00580,2025-10-21,,"Anne-Leigh Gaylord Moe, of Florida, to be United States District Judge for the Middle District of Florida",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00581,2025-10-22,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00581,2025-10-22,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00582,2025-10-22,,"Bill Lewis, of Alabama, to be United States District Judge for the Middle District of Alabama",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00583,2025-10-22,,"Stephen Chad Meredith, of Kentucky, to be United States District Judge for the Eastern District of Kentucky",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00584,2025-10-22,,"William W. Mercer, of Montana, to be United States District Judge for the District of Montana",Nay,119
@@ -588,7 +588,7 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00586,2025-10-23,,"Stephen Chad 
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00587,2025-10-23,,"Rebecca L. Taibleson, of Wisconsin, to be United States Circuit Judge for the Seventh Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00588,2025-10-27,,"Rebecca L. Taibleson, of Wisconsin, to be United States Circuit Judge for the Seventh Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00589,2025-10-27,,"Bill Lewis, of Alabama, to be United States District Judge for the Middle District of Alabama",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00590,2025-10-28,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00590,2025-10-28,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00591,2025-10-28,,"Jordan Emery Pratt, of Florida, to be United States District Judge for the Middle District of Florida",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00592,2025-10-28,,"Jordan Emery Pratt, of Florida, to be United States District Judge for the Middle District of Florida",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00593,2025-10-28,,"Edmund G. LaCour, Jr., of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
@@ -601,22 +601,22 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00599,2025-10-30,S.J.Res. 80,"A 
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00600,2025-10-30,S.J.Res. 88,A joint resolution terminating the national emergency declared to impose global tariffs.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00601,2025-10-30,,"Joshua D. Dunlap, of Maine, to be United States Circuit Judge for the First Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00602,2025-11-03,,"Eric Chunyee Tung, of California, to be United States Circuit Judge for the Ninth Circuit",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00603,2025-11-04,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00603,2025-11-04,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00604,2025-11-04,,"Joshua D. Dunlap, of Maine, to be United States Circuit Judge for the First Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00605,2025-11-05,,"Eric Chunyee Tung, of California, to be United States Circuit Judge for the Ninth Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00606,2025-11-05,,"Caleb Orr, of Texas, to be an Assistant Secretary of State (Economic and Business Affairs)",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00607,2025-11-05,,"Caleb Orr, of Texas, to be an Assistant Secretary of State (Economic and Business Affairs)",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00608,2025-11-06,S.J.Res. 90,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against Venezuela that have not been authorized by Congress.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00609,2025-11-07,S. 3012,"A bill to appropriate funds for pay and allowances of excepted Federal employees for periods of work performed during a lapse in appropriations, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00610,2025-11-09,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00611,2025-11-10,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00610,2025-11-09,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00611,2025-11-10,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00612,2025-11-10,H.R. 5371,To improve the bill.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00613,2025-11-10,H.R. 5371,To improve the bill.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00614,2025-11-10,H.R. 5371,To strike a provision modifying the definition of hemp for purposes of the Agricultural Marketing Act of 1946.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00615,2025-11-10,H.R. 5371,In the nature of a substitute.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00616,2025-11-10,H.R. 5371,In the nature of a substitute.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00617,2025-11-10,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00618,2025-11-10,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00617,2025-11-10,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00618,2025-11-10,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00619,2025-11-18,,"Ho Nieh, of Alabama, to be a Member of the Nuclear Regulatory Commission for the remainder of the term expiring June 30, 2029",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00620,2025-11-19,,"Ho Nieh, of Alabama, to be a Member of the Nuclear Regulatory Commission for the remainder of the term expiring June 30, 2029",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_1_00621,2025-11-19,S.J.Res. 89,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment"".",Nay,119
@@ -664,20 +664,20 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00003,2026-01-06,,"Sara Bailey, 
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00004,2026-01-07,S.J.Res. 86,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to ""Air Plan Approval; South Dakota; Regional Haze Plan for the Second Implementation Period"".",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00005,2026-01-08,S.J.Res. 98,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against Venezuela that have not been authorized by Congress.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00006,2026-01-08,,"Alexander C. Van Hook, of Louisiana, to be United States District Judge for the Western District of Louisiana",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00007,2026-01-12,H.R. 6938,"A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00007,2026-01-12,H.R. 6938,"Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00008,2026-01-13,S.J.Res. 84,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services relating to ""Patient Protection and Affordable Care Act; Market Integrity and Affordability"".",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00009,2026-01-14,S.J.Res. 98,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against Venezuela that have not been authorized by Congress.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00010,2026-01-15,H.R. 6938,"A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00011,2026-01-15,H.R. 6938,"A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00010,2026-01-15,H.R. 6938,"Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00011,2026-01-15,H.R. 6938,"Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00012,2026-01-27,S. 3627,"A bill to require institutions of higher education to disseminate information on the rights of, and accommodations and resources for, pregnant students, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00013,2026-01-29,H.R. 7148,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00013,2026-01-29,H.R. 7148,"Consolidated Appropriations Act, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00014,2026-01-30,H.R. 7148,To eliminate funding for refugee and entrant assistance.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00015,2026-01-30,H.R. 7148,To strike all earmarks.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00016,2026-01-30,H.R. 7148,To strike the earmark for the Community and Training Center by the New Immigrant Community Empowerment.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00017,2026-01-30,H.R. 7148,To eliminate funding for the United States African Development Foundation.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00018,2026-01-30,H.R. 7148,To rescind certain amounts appropriated for U.S. Immigration and Customs Enforcement and certain changes to Medicaid.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00019,2026-01-30,H.R. 7148,To prevent the deferral or rescission of appropriations within 90 days of their expiration.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00020,2026-01-30,H.R. 7148,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00020,2026-01-30,H.R. 7148,"Consolidated Appropriations Act, 2026",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00021,2026-02-02,,"David Clay Fowlkes, of Arkansas, to be United States District Judge for the Western District of Arkansas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00022,2026-02-03,,"David Clay Fowlkes, of Arkansas, to be United States District Judge for the Western District of Arkansas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00023,2026-02-03,,"Nicholas Jon Ganjei, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
@@ -701,31 +701,31 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00040,2026-02-25,,"John DeLeeuw,
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00041,2026-02-25,,"John DeLeeuw, of Texas, to be a Member of the National Transportation Safety Board for the remainder of the term expiring December 31, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00042,2026-02-26,,"Ryan McCormack, of Virginia, to be Under Secretary of Transportation for Policy",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00043,2026-02-26,,"Ryan McCormack, of Virginia, to be Under Secretary of Transportation for Policy",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00044,2026-03-02,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00045,2026-03-04,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00044,2026-03-02,H.R. 6644,Housing for the 21st Century Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00045,2026-03-04,H.R. 6644,Housing for the 21st Century Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00046,2026-03-04,S.J.Res. 104,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00047,2026-03-05,H.R. 7147,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00048,2026-03-09,,"Lt. Gen. Joshua M. Rudd, in the Army, to be General",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00049,2026-03-10,,"Lt. Gen. Joshua M. Rudd, in the Army, to be General",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00050,2026-03-10,H.R. 6644,In the nature of a substitute.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00051,2026-03-11,H.R. 6644,In the nature of a substitute.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00052,2026-03-11,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00053,2026-03-12,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00052,2026-03-11,H.R. 6644,Housing for the 21st Century Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00053,2026-03-12,H.R. 6644,Housing for the 21st Century Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00054,2026-03-12,H.R. 7147,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00055,2026-03-17,,"Anna St. John, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00056,2026-03-17,,"Anna St. John, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00057,2026-03-17,S. 1383,"A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00057,2026-03-17,S. 1383,Veterans Accessibility Advisory Committee Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00058,2026-03-18,S.J.Res. 118,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00059,2026-03-20,H.R. 7147,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00060,2026-03-21,S. 1383,To protect women and girls in athletics.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00061,2026-03-21,S. 1383,"A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00061,2026-03-21,S. 1383,Veterans Accessibility Advisory Committee Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00062,2026-03-22,,"Markwayne Mullin, of Oklahoma, to be Secretary of Homeland Security",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00063,2026-03-23,,"Markwayne Mullin, of Oklahoma, to be Secretary of Homeland Security",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00064,2026-03-23,,"Colin McDonald, of California, to be an Assistant Attorney General",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00065,2026-03-24,,"Colin McDonald, of California, to be an Assistant Attorney General",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00066,2026-03-24,,2 nominations in the Coast Guard beginning with James M. Hurtt and ending with Kelli A. Knight,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00067,2026-03-24,S. 1383,"A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00068,2026-03-24,S. 1383,"A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00067,2026-03-24,S. 1383,Veterans Accessibility Advisory Committee Act,Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00068,2026-03-24,S. 1383,Veterans Accessibility Advisory Committee Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00069,2026-03-24,S.J.Res. 116,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00070,2026-03-25,S.J.Res. 107,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to ""Beginning of Construction Requirements for Purposes of the Termination of Clean Electricity Production Credits and Clean Electricity Investment Credits for Applicable Wind and Solar Facilities"".",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00071,2026-03-25,H.R. 7147,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
@@ -793,24 +793,24 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00132,2026-06-02,,"Kathleen S. L
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00133,2026-06-02,,"Jeffrey M. Kuhlman, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00134,2026-06-02,,"Jeffrey M. Kuhlman, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00135,2026-06-03,S.J.Res. 188,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to ""National Emission Standards for Hazardous Air Pollutants: Coal- and Oil-Fired Electric Utility Steam Generating Units: Final Repeal"".",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00136,2026-06-03,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00137,2026-06-04,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00136,2026-06-03,S. 2,Secure America Act,Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00137,2026-06-04,S. 2,Secure America Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00138,2026-06-04,S. 2,To reallocate funds that would have been used for the Anti-Weaponization Fund to fraud enforcement.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00139,2026-06-04,S. 2,"To provide a clarification relating to, and to prohibit the use of funds for, the White House Ballroom.",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00140,2026-06-04,S. 2,To provide funding for the HOME Investment Partnerships program.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00141,2026-06-04,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00141,2026-06-04,S. 2,Secure America Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00142,2026-06-04,S. 2,"To help build 7,000,000 new homes.",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00143,2026-06-04,S. 2,To prohibit an individual from acting as Director of National Intelligence if such individual is simultaneously serving as the head of any other Federal department or agency.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00144,2026-06-04,S. 2,"To ensure only citizens are registered to vote in elections for Federal office, and to require voters to provide photo identification, and for other purposes.",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00145,2026-06-04,S. 2,To prohibit the distribution of Federal funds to individuals convicted of certain crimes.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00146,2026-06-04,S. 2,To make appropriations for the conduct of inspections of the Delaney Hall Detention Facility.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00147,2026-06-04,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00147,2026-06-04,S. 2,Secure America Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00148,2026-06-04,S. 2,To place reasonable limits on contributions to Super PACs which make independent expenditures.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00149,2026-06-04,S. 2,To redirect funding for U.S. Immigration and Customs Enforcement to the Child Care and Development Block Grant program.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00150,2026-06-04,S. 2,To support the work performed by the Immigration Detention Ombudsman.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00151,2026-06-05,S. 2,"To ensure only citizens are registered to vote in elections for Federal office, and to require voters to provide photo identification.",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00152,2026-06-05,S. 2,"To repurpose funds previously appropriated for U.S. Immigration and Customs Enforcement for the timely processing of DACA applications and related employment authorization documents and to prohibit the use of funds to arrest, detain, deport, or remove DACA recipients.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00153,2026-06-05,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00153,2026-06-05,S. 2,Secure America Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00154,2026-06-05,S. 2,To transfer amounts for youth mentoring programs of the Department of Justice.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00155,2026-06-05,S. 2,To rescind unobligated balances under the One Big Beautiful Bill Act.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00156,2026-06-05,S. 2,To make funds available for the timely adjudication of DACA renewal applications.,Yea,119
@@ -820,8 +820,8 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00159,2026-06-05,S. 2,"To provid
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00160,2026-06-05,S. 2,To appropriate amounts for local law enforcement hiring programs.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00161,2026-06-05,S. 2,To prohibit the use of funds to provide payments to certain individuals.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00162,2026-06-05,S. 2,"To provide for limitations on judgments, awards, and compromise settlements under section 1304 of title 31, United States Code.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00163,2026-06-05,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00164,2026-06-05,S. 1318,"A bill to direct the American Battle Monuments Commission to establish a program to identify American-Jewish servicemembers buried in United States military cemeteries overseas under markers that incorrectly represent their religion and heritage, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00163,2026-06-05,S. 2,Secure America Act,Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00164,2026-06-05,S. 1318,Fallen Servicemembers Religious Heritage Restoration Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00165,2026-06-08,,"Anthony W. Mattivi, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00166,2026-06-09,,"Anthony W. Mattivi, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00167,2026-06-10,,"Anthony J. Powell, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
@@ -832,14 +832,14 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00171,2026-06-11,,"Justin D. Smi
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00172,2026-06-15,,"Justin D. Smith, of Missouri, to be United States Circuit Judge for the Eighth Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00173,2026-06-16,S.J.Res. 190,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Executive Office for Immigration Review relating to ""Appellate Procedures for the Board of Immigration Appeals"".",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00174,2026-06-16,S.J.Res. 172,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00175,2026-06-16,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00175,2026-06-16,H.R. 6644,Housing for the 21st Century Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00176,2026-06-17,,"Michelle Steel, of California, to be Ambassador to the Republic of Korea",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00177,2026-06-17,,"Michelle Steel, of California, to be Ambassador to the Republic of Korea",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00178,2026-06-17,,"George Holding, of North Carolina, to be United States Director of the European Bank for Reconstruction and Development",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00179,2026-06-17,S.Res. 616,A resolution requesting information on Honduras's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00180,2026-06-18,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00180,2026-06-18,H.R. 6644,Housing for the 21st Century Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00181,2026-06-18,,"George Holding, of North Carolina, to be United States Director of the European Bank for Reconstruction and Development",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00182,2026-06-22,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00182,2026-06-22,H.R. 6644,Housing for the 21st Century Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00183,2026-06-23,,"Darrell Owens, of Pennsylvania, to be U.S. Representative to the Organization for Security and Cooperation in Europe, with the rank of Ambassador",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00184,2026-06-23,H.Con.Res. 86,"A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00185,2026-06-24,,"John George Edward Marck, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
@@ -875,7 +875,7 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00214,2026-07-29,S.Res. 817,An e
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00215,2026-07-30,S.J.Res. 199,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Health and Human Services relating to ""Restoring Flexibility in the Child Care and Development Fund (CCDF)"".",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00216,2026-07-30,S.J.Res. 181,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00217,2026-07-30,S.Res. 817,An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00218,2026-08-03,H.R. 6500,"A bill to extend duty-free treatment provided with respect to imports from certain countries in Africa under the African Growth and Opportunity Act, to extend customs user fees, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00218,2026-08-03,H.R. 6500,AGOA Extension Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00219,2026-08-05,,"Erica Schwartz, of Florida, to be Director of the Centers for Disease Control and Prevention",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00220,2026-08-05,,"Erica Schwartz, of Florida, to be Director of the Centers for Disease Control and Prevention",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00221,2026-08-05,,"En bloc: 74 nominations, including John Breslow",Nay,119
@@ -885,37 +885,37 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00224,2026-08-07,H.R. 5334,"A bi
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00225,2026-08-07,,"En bloc: 74 nominations, including John Breslow",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00226,2026-08-07,H.R. 6500,In the nature of a substitute.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00227,2026-08-08,H.R. 6500,To strike section 2019.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00228,2026-08-08,H.R. 6500,"A bill to extend duty-free treatment provided with respect to imports from certain countries in Africa under the African Growth and Opportunity Act, to extend customs user fees, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00228,2026-08-08,H.R. 6500,AGOA Extension Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00229,2026-08-08,,"Todd Blanche, of Florida, to be Attorney General",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00230,2026-08-08,,"Todd Blanche, of Florida, to be Attorney General",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00231,2026-08-08,S. 5271,A bill to amend the Help America Vote Act of 2002 to require voters to provide photo identification.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00232,2026-09-14,,"Matthew R. Byrne, of Ohio, to be United States District Judge for the Southern District of Ohio",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00233,2026-09-15,,"Matthew R. Byrne, of Ohio, to be United States District Judge for the Southern District of Ohio",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00234,2026-09-15,H.R. 3633,"A bill to provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00235,2026-09-15,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00236,2026-09-17,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00234,2026-09-15,H.R. 3633,CLARITY Act,Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00235,2026-09-15,S. 4668,Protect College Sports Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00236,2026-09-17,S. 4668,Protect College Sports Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00237,2026-09-17,,"Kasdin Miller Mitchell, of Texas, to be United States District Judge for the Northern District of Texas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00238,2026-09-17,,"Kasdin Miller Mitchell, of Texas, to be United States District Judge for the Northern District of Texas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00239,2026-09-22,,"Angela Veronica Colmenero, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00240,2026-09-22,S. 4668,In the nature of a substitute.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00241,2026-09-23,,"Angela Veronica Colmenero, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00242,2026-09-24,S. 4668,In the nature of a substitute.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00243,2026-09-24,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00243,2026-09-24,S. 4668,Protect College Sports Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00244,2026-09-24,H.Con.Res. 89,"A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00245,2026-09-28,S. 4668,To modify the provision relating to the relationship of this Act to existing law.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00246,2026-09-28,S. 4668,To improve the bill.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00247,2026-09-28,S. 4668,To limit price increases for college athletics tickets.,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00248,2026-09-28,S. 4668,To increase the limitation on funding for post-eligibility insurance and catastrophic injury for student athletes.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00249,2026-09-28,S. 4668,To establish certain standards with respect to coaches of varsity sports teams.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00250,2026-09-28,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00250,2026-09-28,S. 4668,Protect College Sports Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00251,2026-09-29,S.J.Res. 197,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services of the Department of Health and Human Services relating to ""Patient Protection and Affordable Care Act, HHS Notice of Benefit and Payment Parameters for 2027; and Basic Health Program"".",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00252,2026-09-29,S.Res. 852,A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00253,2026-09-30,H.R. 7008,"A bill to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes.",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00254,2026-09-30,H.R. 9340,"A bill to amend the Public Utility Regulatory Policies Act of 1978 to establish a Federal standard relating to the recovery of the full, incremental costs of upgrades that serve large-load customers, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00253,2026-09-30,H.R. 7008,Stop Insider Trading Act,Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00254,2026-09-30,H.R. 9340,Ratepayer Protection Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00255,2026-09-30,,"Keith Sonderling, of Florida, to be Secretary of Labor",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00256,2026-09-30,,"Keith Sonderling, of Florida, to be Secretary of Labor",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00257,2026-11-09,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00258,2026-11-10,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00257,2026-11-09,H.R. 2347,Survivor Justice Tax Prevention Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00258,2026-11-10,H.R. 2347,Survivor Justice Tax Prevention Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00259,2026-11-12,,"Gregory Carl Cook, of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00260,2026-11-12,,"Gregory Carl Cook, of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00261,2026-11-12,,"Daniel Desmond Domenico, of Colorado, to be United States Circuit Judge for the Tenth Circuit",Nay,119
@@ -923,11 +923,11 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00262,2026-11-12,,"Anna St. John
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00263,2026-11-16,,"Daniel Desmond Domenico, of Colorado, to be United States Circuit Judge for the Tenth Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00264,2026-11-16,H.R. 2347,In the nature of a substitute.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00265,2026-11-17,,"Anna St. John, of Louisiana, to be United States Circuit Judge for the Fifth Circuit",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00266,2026-11-18,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00266,2026-11-18,H.R. 2347,Survivor Justice Tax Prevention Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00267,2026-11-18,H.R. 2347,In the nature of a substitute.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00268,2026-11-18,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00268,2026-11-18,H.R. 2347,Survivor Justice Tax Prevention Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00269,2026-11-19,H.Con.Res. 93,"A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00270,2026-11-19,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00270,2026-11-19,H.R. 2347,Survivor Justice Tax Prevention Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00271,2026-11-19,,"Richard Wesley Bennett, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00272,2026-11-20,,"Richard Wesley Bennett, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00273,2026-11-20,,"Courtney Leigh Coker, of Texas, to be United States District Judge for the Northern District of Texas",Nay,119
@@ -957,14 +957,14 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00296,2026-12-08,,"Trevor Scott 
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00297,2026-12-08,,"Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00298,2026-12-08,S.J.Res. 221,A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00299,2026-12-09,S.Con.Res. 40,A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.,Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00300,2026-12-09,H.R. 2913,"A bill to authorize support for Ukraine, and for other purposes.",Nay,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00300,2026-12-09,H.R. 2913,Ukraine Support Act,Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00301,2026-12-10,,"Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00302,2026-12-10,S.Res. 932,A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00303,2026-12-11,H.R. 1520,A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00304,2026-12-11,H.R. 1520,A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00305,2026-12-11,H.R. 1520,A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00306,2026-12-11,,"James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00307,2026-12-14,H.R. 11270,"A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00307,2026-12-14,H.R. 11270,"Farm, Food, and National Security Act",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00308,2026-12-15,,"James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00309,2026-12-16,,"Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00310,2026-12-16,,"Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",Nay,119
@@ -972,9 +972,9 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00311,2026-12-16,,"Samuel D. Adk
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00312,2026-12-16,,"Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00313,2026-12-16,,"William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00314,2026-12-16,,"William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00315,2026-12-17,H.R. 11270,"A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00316,2026-12-17,H.R. 185,A bill to advance responsible policies.,Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00317,2026-12-18,H.R. 11270,"A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00315,2026-12-17,H.R. 11270,"Farm, Food, and National Security Act",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00316,2026-12-17,H.R. 185,Epstein Files Transparency Act II,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00317,2026-12-18,H.R. 11270,"Farm, Food, and National Security Act",Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00318,2026-12-18,,"Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00319,2026-12-18,,"Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00320,2026-12-18,,"Eric James Hamilton, of Nebraska, to be United States District Judge for the District of Nebraska",Nay,119
@@ -989,8 +989,8 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00328,2026-12-18,,"En bloc: 103 
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00329,2026-12-19,,"James P. Sullivan, of Texas, to be United States District Judge for the Western District of Texas",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00330,2026-12-19,,"Brian S. Meyers, of North Carolina, to be United States District Judge for the Eastern District of North Carolina",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00331,2026-12-20,,"En bloc: 103 nominations, including Sean Kaufman",Nay,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00332,2026-12-20,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Yea,119
-O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00333,2026-12-20,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00332,2026-12-20,S. 4668,Protect College Sports Act,Yea,119
+O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00333,2026-12-20,S. 4668,Protect College Sports Act,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00334,2026-12-20,,"Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner for the term of seven years from September 26, 2026",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00335,2026-12-20,,"Gary Lawkowski, of Virginia, to be General Counsel of the Office of the Director of National Intelligence",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00336,2026-12-20,,"Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission for a term of seven years from October 27, 2026",Nay,119
@@ -998,13 +998,13 @@ O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00337,2026-12-20,,"Nathaniel Mor
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00338,2026-12-20,,"Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit",Nay,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00339,2026-12-20,S. 1353,A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.,Yea,119
 O000174,"Ossoff, Jon",Democratic,Senate,,S119_2_00340,2026-12-20,S. 4784,"An original bill to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00001,2025-01-09,S. 5,"A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00002,2025-01-13,S. 5,"A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00001,2025-01-09,S. 5,Laken Riley Act,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00002,2025-01-13,S. 5,Laken Riley Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00003,2025-01-15,S. 5,To expand the list of criminal offenses that subject inadmissible aliens to mandatory detention.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00004,2025-01-15,S. 5,To strike the section that authorizes State attorneys general to sue Federal immigration authorities for alleged violations relating to the detention of aliens.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00005,2025-01-17,S. 5,"A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00005,2025-01-17,S. 5,Laken Riley Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00006,2025-01-20,S. 5,"To include crimes resulting in death or serious bodily injury to the list of offenses that, if committed by an inadmissible alien, require mandatory detention.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00007,2025-01-20,S. 5,"A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00007,2025-01-20,S. 5,Laken Riley Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00008,2025-01-20,,"Marco Rubio, of Florida, to be Secretary of State",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00009,2025-01-21,,"John Ratcliffe, of Texas, to be Director of the Central Intelligence Agency",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00010,2025-01-21,,"Peter Hegseth, of Tennessee, to be Secretary of Defense",Nay,119
@@ -1019,7 +1019,7 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00018,2025-01-25,,"Scott
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00019,2025-01-27,,"Scott Bessent, of South Carolina, to be Secretary of the Treasury",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00020,2025-01-27,,"Sean Duffy, of Wisconsin, to be Secretary of Transportation",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00021,2025-01-28,,"Sean Duffy, of Wisconsin, to be Secretary of Transportation",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00022,2025-01-28,H.R. 23,"A bill to impose sanctions with respect to the International Criminal Court engaged in any effort to investigate, arrest, detain, or prosecute any protected person of the United States and its allies.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00022,2025-01-28,H.R. 23,Illegitimate Court Counteraction Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00023,2025-01-29,,"Lee Zeldin, of New York, to be Administrator of the Environmental Protection Agency",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00024,2025-01-29,,"Lee Zeldin, of New York, to be Administrator of the Environmental Protection Agency",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00025,2025-01-29,,"Douglas Burgum, of North Dakota, to be Secretary of the Interior",Yea,119
@@ -1107,7 +1107,7 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00106,2025-03-05,S.J.Res
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00107,2025-03-06,,"Troy Edgar, of California, to be Deputy Secretary of Homeland Security",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00108,2025-03-06,,"Troy Edgar, of California, to be Deputy Secretary of Homeland Security",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00109,2025-03-06,,"Lori Chavez-DeRemer, of Oregon, to be Secretary of Labor",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00110,2025-03-06,S. 331,"A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00110,2025-03-06,S. 331,HALT Fentanyl Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00111,2025-03-10,,"Lori Chavez-DeRemer, of Oregon, to be Secretary of Labor",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00112,2025-03-11,,"Steven Bradbury, of Virginia, to be Deputy Secretary of Transportation",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00113,2025-03-11,,"Steven Bradbury, of Virginia, to be Deputy Secretary of Transportation",Nay,119
@@ -1121,16 +1121,16 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00120,2025-03-13,,"Willi
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00121,2025-03-13,,"William Pulte, of Florida, to be Director of the Federal Housing Finance Agency for a term of five years",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00122,2025-03-13,,"Jeffrey Kessler, of Virginia, to be Under Secretary of Commerce for Industry and Security",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00123,2025-03-13,,"Jeffrey Kessler, of Virginia, to be Under Secretary of Commerce for Industry and Security",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00124,2025-03-13,S. 331,"A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00124,2025-03-13,S. 331,HALT Fentanyl Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00125,2025-03-14,,"Stephen Feinberg, of New York, to be Deputy Secretary of Defense",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00126,2025-03-14,,"Stephen Feinberg, of New York, to be Deputy Secretary of Defense",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00127,2025-03-14,S. 331,"A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00128,2025-03-14,H.R. 1968,"A bill making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00127,2025-03-14,S. 331,HALT Fentanyl Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00128,2025-03-14,H.R. 1968,"Full-Year Continuing Appropriations and Extensions Act, 2025",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00129,2025-03-14,H.R. 1968,To except the application of certain rescissions.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00130,2025-03-14,H.R. 1968,To make veteran Federal employees who were involuntarily dismissed without cause eligible for reinstatement and to require reports from Executive agencies on the number of veteran employees fired from such agencies.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00131,2025-03-14,H.R. 1968,To prohibit the use of appropriated amounts by DOGE.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00132,2025-03-14,H.R. 1968,To reduce the amount appropriated for the United States Agency for International Development.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00133,2025-03-14,H.R. 1968,"A bill making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00133,2025-03-14,H.R. 1968,"Full-Year Continuing Appropriations and Extensions Act, 2025",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00134,2025-03-14,,"John Phelan, of Florida, to be Secretary of the Navy",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00135,2025-03-14,,"Christopher Landau, of Maryland, to be Deputy Secretary of State",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00136,2025-03-24,,"John Phelan, of Florida, to be Secretary of the Navy",Nay,119
@@ -1237,7 +1237,7 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00236,2025-05-06,H.J.Res
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00237,2025-05-07,S.J.Res. 13,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of the Comptroller of the Currency of the Department of the Treasury relating to the review of applications under the Bank Merger Act.",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00238,2025-05-08,S.J.Res. 7,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to ""Addressing the Homework Gap Through the E-Rate Program"".",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00239,2025-05-08,H.J.Res. 60,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Park Service relating to ""Glen Canyon National Recreation Area: Motor Vehicles"".",Not Voting,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00240,2025-05-08,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00240,2025-05-08,S. 1582,GENIUS Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00241,2025-05-12,,"Monica Crowley, of New York, to be Chief of Protocol, and to have the rank of Ambassador during her tenure of service",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00242,2025-05-12,,"Monica Crowley, of New York, to be Chief of Protocol, and to have the rank of Ambassador during her tenure of service",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00243,2025-05-12,,"Reed Rubinstein, of Maryland, to be Legal Adviser of the Department of State",Nay,119
@@ -1259,8 +1259,8 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00258,2025-05-15,,"Sean 
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00259,2025-05-15,S.Res. 195,A resolution requesting information on El Salvador's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00260,2025-05-19,,"Charles Kushner, of New York, to be Ambassador to the French Republic, and to serve concurrently and without additional compensation as Ambassador to the Principality of Monaco",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00261,2025-05-19,,"Charles Kushner, of New York, to be Ambassador to the French Republic, and to serve concurrently and without additional compensation as Ambassador to the Principality of Monaco",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00262,2025-05-19,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00263,2025-05-21,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00262,2025-05-19,S. 1582,GENIUS Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00263,2025-05-21,S. 1582,GENIUS Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00264,2025-05-21,S.J.Res. 55,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Highway Traffic Safety Administration relating to ""Federal Motor Vehicle Safety Standards; Fuel System Integrity of Hydrogen Vehicles; Compressed Hydrogen Storage System Integrity; Incorporation by Reference"".",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00265,2025-05-21,S.J.Res. 55,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Highway Traffic Safety Administration relating to ""Federal Motor Vehicle Safety Standards; Fuel System Integrity of Hydrogen Vehicles; Compressed Hydrogen Storage System Integrity; Incorporation by Reference"".",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00266,2025-05-21,S.J.Res. 55,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Highway Traffic Safety Administration relating to ""Federal Motor Vehicle Safety Standards; Fuel System Integrity of Hydrogen Vehicles; Compressed Hydrogen Storage System Integrity; Incorporation by Reference"".",Nay,119
@@ -1302,20 +1302,20 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00301,2025-06-10,,"Steph
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00302,2025-06-10,,"Andrew Hughes, of Texas, to be Deputy Secretary of Housing and Urban Development",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00303,2025-06-10,,"Andrew Hughes, of Texas, to be Deputy Secretary of Housing and Urban Development",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00304,2025-06-11,,"William Long, of Missouri, to be Commissioner of Internal Revenue for the remainder of the term expiring November 12, 2027",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00305,2025-06-11,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00305,2025-06-11,S. 1582,GENIUS Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00306,2025-06-11,S.J.Res. 53,A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Qatar of certain defense articles and services.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00307,2025-06-11,S.J.Res. 54,A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of the United Arab Emirates of certain defense articles and services.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00308,2025-06-12,,"William Long, of Missouri, to be Commissioner of Internal Revenue for the remainder of the term expiring November 12, 2027",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00309,2025-06-12,S. 1582,To improve the bill.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00310,2025-06-12,S. 1582,In the nature of a substitute.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00311,2025-06-12,S. 1582,In the nature of a substitute.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00312,2025-06-12,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00312,2025-06-12,S. 1582,GENIUS Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00313,2025-06-16,,"Gary Andres, of Virginia, to be an Assistant Secretary of Health and Human Services",Not Voting,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00314,2025-06-17,,"Olivia Trusty, of Maryland, to be a Member of the Federal Communications Commission for the remainder of the term expiring June 30, 2025",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00315,2025-06-17,,"Olivia Trusty, of Maryland, to be a Member of the Federal Communications Commission for a term of five years from July 1, 2025",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00316,2025-06-17,,"Gary Andres, of Virginia, to be an Assistant Secretary of Health and Human Services",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00317,2025-06-17,,"Olivia Trusty, of Maryland, to be a Member of the Federal Communications Commission for the remainder of the term expiring June 30, 2025",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00318,2025-06-17,S. 1582,"A bill to provide for the regulation of payment stablecoins, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00318,2025-06-17,S. 1582,GENIUS Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00319,2025-06-18,,"Rodney Scott, of Oklahoma, to be Commissioner of U.S. Customs and Border Protection, Department of Homeland Security",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00320,2025-06-18,,"Olivia Trusty, of Maryland, to be a Member of the Federal Communications Commission for a term of five years from July 1, 2025",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00321,2025-06-18,,"Rodney Scott, of Oklahoma, to be Commissioner of U.S. Customs and Border Protection, Department of Homeland Security",Nay,119
@@ -1388,19 +1388,19 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00387,2025-07-15,,"Antho
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00388,2025-07-15,,"Anthony Tata, of Florida, to be Under Secretary of Defense for Personnel and Readiness",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00389,2025-07-15,,"Joseph Edlow, of Maryland, to be Director of United States Citizenship and Immigration Services, Department of Homeland Security",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00390,2025-07-15,,"Joseph Edlow, of Maryland, to be Director of United States Citizenship and Immigration Services, Department of Homeland Security",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00391,2025-07-15,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00392,2025-07-15,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00391,2025-07-15,H.R. 4,Rescissions Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00392,2025-07-15,H.R. 4,Rescissions Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00393,2025-07-16,H.R. 4,"To strike the recession of amounts made available for international disaster assistance, to ensure the United States can compete with China and maintain our long tradition of providing lifesaving aid.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00394,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00395,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00396,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00394,2025-07-16,H.R. 4,Rescissions Act,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00395,2025-07-16,H.R. 4,Rescissions Act,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00396,2025-07-16,H.R. 4,Rescissions Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00397,2025-07-16,H.R. 4,To strike the rescissions of funding for the Corporation for Public Broadcasting.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00398,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00399,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00398,2025-07-16,H.R. 4,Rescissions Act,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00399,2025-07-16,H.R. 4,Rescissions Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00400,2025-07-16,H.R. 4,To reduce the amount rescinded from Global Health programs to preserve funding for programs addressing diseases.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00401,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00401,2025-07-16,H.R. 4,Rescissions Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00402,2025-07-16,H.R. 4,"To strike the rescission of funds appropriated for Global Health programs, including family planning and reproductive health.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00403,2025-07-16,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00403,2025-07-16,H.R. 4,Rescissions Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00404,2025-07-16,H.R. 4,To strike the rescission of funds appropriated for the Feed the Future Program to improve global food security and agricultural resiliency and support agriculture research that benefits United States agribusinesses and universities.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00405,2025-07-17,H.R. 4,In the nature of a substitute.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00406,2025-07-17,H.R. 4,To improve the bill.,Yea,119
@@ -1408,7 +1408,7 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00407,2025-07-17,H.R. 4,
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00408,2025-07-17,H.R. 4,To reduce the amount rescinded from International Organizations and Programs and to ensure that UNICEF receives all of the funding previously appropriated to it by Congress.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00409,2025-07-17,H.R. 4,"To strike the paragraph of the bill that rescinds $15,000,000 that had been appropriated for the United States Institute of Peace.",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00410,2025-07-17,H.R. 4,In the nature of a substitute.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00411,2025-07-17,H.R. 4,"A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00411,2025-07-17,H.R. 4,Rescissions Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00412,2025-07-17,,"Joshua M. Divine, of Missouri, to be United States District Judge for the Eastern and Western Districts of Missouri",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00413,2025-07-17,,"Cristian M. Stevens, of Missouri, to be United States District Judge for the Eastern District of Missouri",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00414,2025-07-17,,"Aaron Lukas, of Arkansas, to be Principal Deputy Director of National Intelligence",Nay,119
@@ -1419,13 +1419,13 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00418,2025-07-21,,"Terra
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00419,2025-07-22,,"Terrance Cole, of Virginia, to be Administrator of Drug Enforcement",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00420,2025-07-22,,"Joshua M. Divine, of Missouri, to be United States District Judge for the Eastern and Western Districts of Missouri",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00421,2025-07-22,,"Cristian M. Stevens, of Missouri, to be United States District Judge for the Eastern District of Missouri",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00422,2025-07-22,H.R. 3944,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00423,2025-07-22,H.R. 3944,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00422,2025-07-22,H.R. 3944,"Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00423,2025-07-22,H.R. 3944,"Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00424,2025-07-22,,"Aaron Lukas, of Arkansas, to be Principal Deputy Director of National Intelligence",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00425,2025-07-22,,"Bradley Hansell, of Virginia, to be Under Secretary of Defense for Intelligence and Security",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00426,2025-07-23,,"Arielle Roth, of the District of Columbia, to be Assistant Secretary of Commerce for Communications and Information",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00427,2025-07-23,,"John Hurley, of California, to be Under Secretary for Terrorism and Financial Crimes",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00428,2025-07-23,H.R. 3944,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00428,2025-07-23,H.R. 3944,"Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00429,2025-07-23,,"Zachary M. Bluestone, of Missouri, to be United States District Judge for the Eastern District of Missouri",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00430,2025-07-23,,"Zachary M. Bluestone, of Missouri, to be United States District Judge for the Eastern District of Missouri",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00431,2025-07-23,,"Aaron Szabo, of Virginia, to be an Assistant Administrator of the Environmental Protection Agency",Nay,119
@@ -1477,7 +1477,7 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00476,2025-08-01,H.R. 39
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00477,2025-08-01,H.R. 3944,"To reduce funding for certain programs under the division making appropriations for Agriculture, Rural Development, Food and Drug Administration, and Related Agencies.",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00478,2025-08-01,H.R. 3944,To limit disclosures regarding earmarks.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00479,2025-08-01,H.R. 3944,In the nature of a substitute.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00480,2025-08-01,H.R. 3944,"A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00480,2025-08-01,H.R. 3944,"Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00481,2025-08-01,H.R. 3944,To improve the bill.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00482,2025-08-01,,"Luigi Rinaldi, of New York, to be Ambassador to the Oriental Republic of Uruguay",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00483,2025-08-01,,"David Woll, of Virginia, to be General Counsel of the Department of Housing and Urban Development",Nay,119
@@ -1525,37 +1525,37 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00524,2025-09-17,,"En bl
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00525,2025-09-17,,"En bloc: 48 nominations, including Peter Lamelas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00526,2025-09-18,,"En bloc: 48 nominations, including Jessica Kramer",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00527,2025-09-19,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00528,2025-09-19,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00528,2025-09-19,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00529,2025-09-19,,"Michael G. Waltz, of Florida, to be the Representative of the United States of America to the United Nations, with the Rank of Ambassador, and the Representative of the United States of America in the Security Council of the United Nations",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00530,2025-09-19,,"Michael G. Waltz, of Florida, to be the Representative of the United States of America to the United Nations, with the Rank of Ambassador, and the Representative of the United States of America in the Security Council of the United Nations",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00531,2025-09-29,,"Michael G. Waltz, of Florida, to be Representative of the United States of America to the Sessions of the General Assembly of the United Nations during his tenure of service as Representative of the United States of America to the United Nations",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00532,2025-09-29,,"Michael G. Waltz, of Florida, to be Representative of the United States of America to the Sessions of the General Assembly of the United Nations during his tenure of service as Representative of the United States of America to the United Nations",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00533,2025-09-29,S. 2806,A bill to provide for automatic continuing appropriations.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00534,2025-09-30,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00535,2025-09-30,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00535,2025-09-30,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00536,2025-10-01,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00537,2025-10-01,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00537,2025-10-01,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00538,2025-10-01,,"Hung Cao, of Virginia, to be Under Secretary of the Navy",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00539,2025-10-01,,"Hung Cao, of Virginia, to be Under Secretary of the Navy",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00540,2025-10-01,S.Res. 412,An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00541,2025-10-03,S.Res. 412,An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00542,2025-10-03,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00543,2025-10-03,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00543,2025-10-03,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00544,2025-10-06,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00545,2025-10-06,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00545,2025-10-06,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00546,2025-10-06,,"En bloc: 107 nominations, including Paul Atkins",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00547,2025-10-07,,"En bloc: 107 nominations, including Paul Atkins",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00548,2025-10-07,H.J.Res. 104,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment"".",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00549,2025-10-08,H.J.Res. 104,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment"".",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00550,2025-10-08,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00551,2025-10-08,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00551,2025-10-08,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00552,2025-10-08,,"Jennifer Lee Mascott, of Delaware, to be United States Circuit Judge for the Third Circuit",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00553,2025-10-08,H.J.Res. 105,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""North Dakota Field Office Record of Decision and Approved Resource Management Plan"".",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00554,2025-10-08,S.J.Res. 71,A joint resolution terminating the national emergency declared with respect to energy.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00555,2025-10-08,S.J.Res. 83,A joint resolution to direct the removal of United States Armed Forces from hostilities that have not been authorized by Congress.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00556,2025-10-08,H.J.Res. 105,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""North Dakota Field Office Record of Decision and Approved Resource Management Plan"".",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00557,2025-10-09,S. 2882,"A bill making continuing appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00558,2025-10-09,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00558,2025-10-09,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00559,2025-10-09,H.J.Res. 106,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Central Yukon Record of Decision and Approved Resource Management Plan"".",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00560,2025-10-09,H.J.Res. 106,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Central Yukon Record of Decision and Approved Resource Management Plan"".",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00561,2025-10-09,,"Jennifer Lee Mascott, of Delaware, to be United States Circuit Judge for the Third Circuit",Nay,119
@@ -1568,17 +1568,17 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00567,2025-10-09,S. 2296
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00568,2025-10-09,S. 2296,To reduce the bloated Pentagon budget by 10 percent and instead expand veteran dental care at the Department of Veterans Affairs.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00569,2025-10-09,S. 2296,"To limit the use of Federal law enforcement officers for crowd control, and for other purposes.",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00570,2025-10-09,S. 2296,"An original bill to authorize appropriations for fiscal year 2026 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00571,2025-10-14,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00572,2025-10-15,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00573,2025-10-16,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00571,2025-10-14,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00572,2025-10-15,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00573,2025-10-16,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00574,2025-10-16,,"Harold D. Mooty III, of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00575,2025-10-16,H.R. 4016,"A bill making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00576,2025-10-20,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00575,2025-10-16,H.R. 4016,"Department of Defense Appropriations Act, 2026",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00576,2025-10-20,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00577,2025-10-21,,"Harold D. Mooty III, of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00578,2025-10-21,,"Anne-Leigh Gaylord Moe, of Florida, to be United States District Judge for the Middle District of Florida",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00579,2025-10-21,,"William W. Mercer, of Montana, to be United States District Judge for the District of Montana",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00580,2025-10-21,,"Anne-Leigh Gaylord Moe, of Florida, to be United States District Judge for the Middle District of Florida",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00581,2025-10-22,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00581,2025-10-22,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00582,2025-10-22,,"Bill Lewis, of Alabama, to be United States District Judge for the Middle District of Alabama",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00583,2025-10-22,,"Stephen Chad Meredith, of Kentucky, to be United States District Judge for the Eastern District of Kentucky",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00584,2025-10-22,,"William W. Mercer, of Montana, to be United States District Judge for the District of Montana",Nay,119
@@ -1587,7 +1587,7 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00586,2025-10-23,,"Steph
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00587,2025-10-23,,"Rebecca L. Taibleson, of Wisconsin, to be United States Circuit Judge for the Seventh Circuit",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00588,2025-10-27,,"Rebecca L. Taibleson, of Wisconsin, to be United States Circuit Judge for the Seventh Circuit",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00589,2025-10-27,,"Bill Lewis, of Alabama, to be United States District Judge for the Middle District of Alabama",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00590,2025-10-28,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00590,2025-10-28,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00591,2025-10-28,,"Jordan Emery Pratt, of Florida, to be United States District Judge for the Middle District of Florida",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00592,2025-10-28,,"Jordan Emery Pratt, of Florida, to be United States District Judge for the Middle District of Florida",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00593,2025-10-28,,"Edmund G. LaCour, Jr., of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
@@ -1600,22 +1600,22 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00599,2025-10-30,S.J.Res
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00600,2025-10-30,S.J.Res. 88,A joint resolution terminating the national emergency declared to impose global tariffs.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00601,2025-10-30,,"Joshua D. Dunlap, of Maine, to be United States Circuit Judge for the First Circuit",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00602,2025-11-03,,"Eric Chunyee Tung, of California, to be United States Circuit Judge for the Ninth Circuit",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00603,2025-11-04,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00603,2025-11-04,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00604,2025-11-04,,"Joshua D. Dunlap, of Maine, to be United States Circuit Judge for the First Circuit",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00605,2025-11-05,,"Eric Chunyee Tung, of California, to be United States Circuit Judge for the Ninth Circuit",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00606,2025-11-05,,"Caleb Orr, of Texas, to be an Assistant Secretary of State (Economic and Business Affairs)",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00607,2025-11-05,,"Caleb Orr, of Texas, to be an Assistant Secretary of State (Economic and Business Affairs)",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00608,2025-11-06,S.J.Res. 90,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against Venezuela that have not been authorized by Congress.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00609,2025-11-07,S. 3012,"A bill to appropriate funds for pay and allowances of excepted Federal employees for periods of work performed during a lapse in appropriations, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00610,2025-11-09,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00611,2025-11-10,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00610,2025-11-09,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00611,2025-11-10,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00612,2025-11-10,H.R. 5371,To improve the bill.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00613,2025-11-10,H.R. 5371,To improve the bill.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00614,2025-11-10,H.R. 5371,To strike a provision modifying the definition of hemp for purposes of the Agricultural Marketing Act of 1946.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00615,2025-11-10,H.R. 5371,In the nature of a substitute.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00616,2025-11-10,H.R. 5371,In the nature of a substitute.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00617,2025-11-10,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00618,2025-11-10,H.R. 5371,"A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00617,2025-11-10,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00618,2025-11-10,H.R. 5371,"Continuing Appropriations and Extensions Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00619,2025-11-18,,"Ho Nieh, of Alabama, to be a Member of the Nuclear Regulatory Commission for the remainder of the term expiring June 30, 2029",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00620,2025-11-19,,"Ho Nieh, of Alabama, to be a Member of the Nuclear Regulatory Commission for the remainder of the term expiring June 30, 2029",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_1_00621,2025-11-19,S.J.Res. 89,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to ""Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment"".",Nay,119
@@ -1663,20 +1663,20 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00003,2026-01-06,,"Sara 
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00004,2026-01-07,S.J.Res. 86,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to ""Air Plan Approval; South Dakota; Regional Haze Plan for the Second Implementation Period"".",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00005,2026-01-08,S.J.Res. 98,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against Venezuela that have not been authorized by Congress.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00006,2026-01-08,,"Alexander C. Van Hook, of Louisiana, to be United States District Judge for the Western District of Louisiana",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00007,2026-01-12,H.R. 6938,"A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Not Voting,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00007,2026-01-12,H.R. 6938,"Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",Not Voting,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00008,2026-01-13,S.J.Res. 84,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services relating to ""Patient Protection and Affordable Care Act; Market Integrity and Affordability"".",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00009,2026-01-14,S.J.Res. 98,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against Venezuela that have not been authorized by Congress.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00010,2026-01-15,H.R. 6938,"A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00011,2026-01-15,H.R. 6938,"A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00010,2026-01-15,H.R. 6938,"Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00011,2026-01-15,H.R. 6938,"Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00012,2026-01-27,S. 3627,"A bill to require institutions of higher education to disseminate information on the rights of, and accommodations and resources for, pregnant students, and for other purposes.",Not Voting,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00013,2026-01-29,H.R. 7148,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00013,2026-01-29,H.R. 7148,"Consolidated Appropriations Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00014,2026-01-30,H.R. 7148,To eliminate funding for refugee and entrant assistance.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00015,2026-01-30,H.R. 7148,To strike all earmarks.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00016,2026-01-30,H.R. 7148,To strike the earmark for the Community and Training Center by the New Immigrant Community Empowerment.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00017,2026-01-30,H.R. 7148,To eliminate funding for the United States African Development Foundation.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00018,2026-01-30,H.R. 7148,To rescind certain amounts appropriated for U.S. Immigration and Customs Enforcement and certain changes to Medicaid.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00019,2026-01-30,H.R. 7148,To prevent the deferral or rescission of appropriations within 90 days of their expiration.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00020,2026-01-30,H.R. 7148,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00020,2026-01-30,H.R. 7148,"Consolidated Appropriations Act, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00021,2026-02-02,,"David Clay Fowlkes, of Arkansas, to be United States District Judge for the Western District of Arkansas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00022,2026-02-03,,"David Clay Fowlkes, of Arkansas, to be United States District Judge for the Western District of Arkansas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00023,2026-02-03,,"Nicholas Jon Ganjei, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
@@ -1700,31 +1700,31 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00040,2026-02-25,,"John 
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00041,2026-02-25,,"John DeLeeuw, of Texas, to be a Member of the National Transportation Safety Board for the remainder of the term expiring December 31, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00042,2026-02-26,,"Ryan McCormack, of Virginia, to be Under Secretary of Transportation for Policy",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00043,2026-02-26,,"Ryan McCormack, of Virginia, to be Under Secretary of Transportation for Policy",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00044,2026-03-02,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Not Voting,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00045,2026-03-04,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00044,2026-03-02,H.R. 6644,Housing for the 21st Century Act,Not Voting,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00045,2026-03-04,H.R. 6644,Housing for the 21st Century Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00046,2026-03-04,S.J.Res. 104,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00047,2026-03-05,H.R. 7147,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00048,2026-03-09,,"Lt. Gen. Joshua M. Rudd, in the Army, to be General",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00049,2026-03-10,,"Lt. Gen. Joshua M. Rudd, in the Army, to be General",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00050,2026-03-10,H.R. 6644,In the nature of a substitute.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00051,2026-03-11,H.R. 6644,In the nature of a substitute.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00052,2026-03-11,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00053,2026-03-12,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00052,2026-03-11,H.R. 6644,Housing for the 21st Century Act,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00053,2026-03-12,H.R. 6644,Housing for the 21st Century Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00054,2026-03-12,H.R. 7147,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00055,2026-03-17,,"Anna St. John, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00056,2026-03-17,,"Anna St. John, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00057,2026-03-17,S. 1383,"A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00057,2026-03-17,S. 1383,Veterans Accessibility Advisory Committee Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00058,2026-03-18,S.J.Res. 118,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00059,2026-03-20,H.R. 7147,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00060,2026-03-21,S. 1383,To protect women and girls in athletics.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00061,2026-03-21,S. 1383,"A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00061,2026-03-21,S. 1383,Veterans Accessibility Advisory Committee Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00062,2026-03-22,,"Markwayne Mullin, of Oklahoma, to be Secretary of Homeland Security",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00063,2026-03-23,,"Markwayne Mullin, of Oklahoma, to be Secretary of Homeland Security",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00064,2026-03-23,,"Colin McDonald, of California, to be an Assistant Attorney General",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00065,2026-03-24,,"Colin McDonald, of California, to be an Assistant Attorney General",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00066,2026-03-24,,2 nominations in the Coast Guard beginning with James M. Hurtt and ending with Kelli A. Knight,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00067,2026-03-24,S. 1383,"A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00068,2026-03-24,S. 1383,"A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00067,2026-03-24,S. 1383,Veterans Accessibility Advisory Committee Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00068,2026-03-24,S. 1383,Veterans Accessibility Advisory Committee Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00069,2026-03-24,S.J.Res. 116,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00070,2026-03-25,S.J.Res. 107,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to ""Beginning of Construction Requirements for Purposes of the Termination of Clean Electricity Production Credits and Clean Electricity Investment Credits for Applicable Wind and Solar Facilities"".",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00071,2026-03-25,H.R. 7147,"A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",Nay,119
@@ -1792,24 +1792,24 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00132,2026-06-02,,"Kathl
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00133,2026-06-02,,"Jeffrey M. Kuhlman, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00134,2026-06-02,,"Jeffrey M. Kuhlman, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00135,2026-06-03,S.J.Res. 188,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to ""National Emission Standards for Hazardous Air Pollutants: Coal- and Oil-Fired Electric Utility Steam Generating Units: Final Repeal"".",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00136,2026-06-03,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00137,2026-06-04,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00136,2026-06-03,S. 2,Secure America Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00137,2026-06-04,S. 2,Secure America Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00138,2026-06-04,S. 2,To reallocate funds that would have been used for the Anti-Weaponization Fund to fraud enforcement.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00139,2026-06-04,S. 2,"To provide a clarification relating to, and to prohibit the use of funds for, the White House Ballroom.",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00140,2026-06-04,S. 2,To provide funding for the HOME Investment Partnerships program.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00141,2026-06-04,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00141,2026-06-04,S. 2,Secure America Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00142,2026-06-04,S. 2,"To help build 7,000,000 new homes.",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00143,2026-06-04,S. 2,To prohibit an individual from acting as Director of National Intelligence if such individual is simultaneously serving as the head of any other Federal department or agency.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00144,2026-06-04,S. 2,"To ensure only citizens are registered to vote in elections for Federal office, and to require voters to provide photo identification, and for other purposes.",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00145,2026-06-04,S. 2,To prohibit the distribution of Federal funds to individuals convicted of certain crimes.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00146,2026-06-04,S. 2,To make appropriations for the conduct of inspections of the Delaney Hall Detention Facility.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00147,2026-06-04,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00147,2026-06-04,S. 2,Secure America Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00148,2026-06-04,S. 2,To place reasonable limits on contributions to Super PACs which make independent expenditures.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00149,2026-06-04,S. 2,To redirect funding for U.S. Immigration and Customs Enforcement to the Child Care and Development Block Grant program.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00150,2026-06-04,S. 2,To support the work performed by the Immigration Detention Ombudsman.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00151,2026-06-05,S. 2,"To ensure only citizens are registered to vote in elections for Federal office, and to require voters to provide photo identification.",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00152,2026-06-05,S. 2,"To repurpose funds previously appropriated for U.S. Immigration and Customs Enforcement for the timely processing of DACA applications and related employment authorization documents and to prohibit the use of funds to arrest, detain, deport, or remove DACA recipients.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00153,2026-06-05,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00153,2026-06-05,S. 2,Secure America Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00154,2026-06-05,S. 2,To transfer amounts for youth mentoring programs of the Department of Justice.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00155,2026-06-05,S. 2,To rescind unobligated balances under the One Big Beautiful Bill Act.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00156,2026-06-05,S. 2,To make funds available for the timely adjudication of DACA renewal applications.,Yea,119
@@ -1819,8 +1819,8 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00159,2026-06-05,S. 2,"T
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00160,2026-06-05,S. 2,To appropriate amounts for local law enforcement hiring programs.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00161,2026-06-05,S. 2,To prohibit the use of funds to provide payments to certain individuals.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00162,2026-06-05,S. 2,"To provide for limitations on judgments, awards, and compromise settlements under section 1304 of title 31, United States Code.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00163,2026-06-05,S. 2,An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00164,2026-06-05,S. 1318,"A bill to direct the American Battle Monuments Commission to establish a program to identify American-Jewish servicemembers buried in United States military cemeteries overseas under markers that incorrectly represent their religion and heritage, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00163,2026-06-05,S. 2,Secure America Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00164,2026-06-05,S. 1318,Fallen Servicemembers Religious Heritage Restoration Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00165,2026-06-08,,"Anthony W. Mattivi, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00166,2026-06-09,,"Anthony W. Mattivi, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00167,2026-06-10,,"Anthony J. Powell, of Kansas, to be United States District Judge for the District of Kansas",Nay,119
@@ -1831,14 +1831,14 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00171,2026-06-11,,"Justi
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00172,2026-06-15,,"Justin D. Smith, of Missouri, to be United States Circuit Judge for the Eighth Circuit",Not Voting,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00173,2026-06-16,S.J.Res. 190,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Executive Office for Immigration Review relating to ""Appellate Procedures for the Board of Immigration Appeals"".",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00174,2026-06-16,S.J.Res. 172,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00175,2026-06-16,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00175,2026-06-16,H.R. 6644,Housing for the 21st Century Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00176,2026-06-17,,"Michelle Steel, of California, to be Ambassador to the Republic of Korea",Not Voting,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00177,2026-06-17,,"Michelle Steel, of California, to be Ambassador to the Republic of Korea",Not Voting,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00178,2026-06-17,,"George Holding, of North Carolina, to be United States Director of the European Bank for Reconstruction and Development",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00179,2026-06-17,S.Res. 616,A resolution requesting information on Honduras's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00180,2026-06-18,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00180,2026-06-18,H.R. 6644,Housing for the 21st Century Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00181,2026-06-18,,"George Holding, of North Carolina, to be United States Director of the European Bank for Reconstruction and Development",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00182,2026-06-22,H.R. 6644,"A bill a bill to increase the supply of housing in America, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00182,2026-06-22,H.R. 6644,Housing for the 21st Century Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00183,2026-06-23,,"Darrell Owens, of Pennsylvania, to be U.S. Representative to the Organization for Security and Cooperation in Europe, with the rank of Ambassador",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00184,2026-06-23,H.Con.Res. 86,"A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00185,2026-06-24,,"John George Edward Marck, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
@@ -1874,7 +1874,7 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00214,2026-07-29,S.Res. 
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00215,2026-07-30,S.J.Res. 199,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Health and Human Services relating to ""Restoring Flexibility in the Child Care and Development Fund (CCDF)"".",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00216,2026-07-30,S.J.Res. 181,A joint resolution to direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00217,2026-07-30,S.Res. 817,An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00218,2026-08-03,H.R. 6500,"A bill to extend duty-free treatment provided with respect to imports from certain countries in Africa under the African Growth and Opportunity Act, to extend customs user fees, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00218,2026-08-03,H.R. 6500,AGOA Extension Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00219,2026-08-05,,"Erica Schwartz, of Florida, to be Director of the Centers for Disease Control and Prevention",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00220,2026-08-05,,"Erica Schwartz, of Florida, to be Director of the Centers for Disease Control and Prevention",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00221,2026-08-05,,"En bloc: 74 nominations, including John Breslow",Not Voting,119
@@ -1884,37 +1884,37 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00224,2026-08-07,H.R. 53
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00225,2026-08-07,,"En bloc: 74 nominations, including John Breslow",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00226,2026-08-07,H.R. 6500,In the nature of a substitute.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00227,2026-08-08,H.R. 6500,To strike section 2019.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00228,2026-08-08,H.R. 6500,"A bill to extend duty-free treatment provided with respect to imports from certain countries in Africa under the African Growth and Opportunity Act, to extend customs user fees, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00228,2026-08-08,H.R. 6500,AGOA Extension Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00229,2026-08-08,,"Todd Blanche, of Florida, to be Attorney General",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00230,2026-08-08,,"Todd Blanche, of Florida, to be Attorney General",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00231,2026-08-08,S. 5271,A bill to amend the Help America Vote Act of 2002 to require voters to provide photo identification.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00232,2026-09-14,,"Matthew R. Byrne, of Ohio, to be United States District Judge for the Southern District of Ohio",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00233,2026-09-15,,"Matthew R. Byrne, of Ohio, to be United States District Judge for the Southern District of Ohio",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00234,2026-09-15,H.R. 3633,"A bill to provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00235,2026-09-15,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00236,2026-09-17,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00234,2026-09-15,H.R. 3633,CLARITY Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00235,2026-09-15,S. 4668,Protect College Sports Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00236,2026-09-17,S. 4668,Protect College Sports Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00237,2026-09-17,,"Kasdin Miller Mitchell, of Texas, to be United States District Judge for the Northern District of Texas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00238,2026-09-17,,"Kasdin Miller Mitchell, of Texas, to be United States District Judge for the Northern District of Texas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00239,2026-09-22,,"Angela Veronica Colmenero, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00240,2026-09-22,S. 4668,In the nature of a substitute.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00241,2026-09-23,,"Angela Veronica Colmenero, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00242,2026-09-24,S. 4668,In the nature of a substitute.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00243,2026-09-24,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00243,2026-09-24,S. 4668,Protect College Sports Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00244,2026-09-24,H.Con.Res. 89,"A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00245,2026-09-28,S. 4668,To modify the provision relating to the relationship of this Act to existing law.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00246,2026-09-28,S. 4668,To improve the bill.,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00247,2026-09-28,S. 4668,To limit price increases for college athletics tickets.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00248,2026-09-28,S. 4668,To increase the limitation on funding for post-eligibility insurance and catastrophic injury for student athletes.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00249,2026-09-28,S. 4668,To establish certain standards with respect to coaches of varsity sports teams.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00250,2026-09-28,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00250,2026-09-28,S. 4668,Protect College Sports Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00251,2026-09-29,S.J.Res. 197,"A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services of the Department of Health and Human Services relating to ""Patient Protection and Affordable Care Act, HHS Notice of Benefit and Payment Parameters for 2027; and Basic Health Program"".",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00252,2026-09-29,S.Res. 852,A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00253,2026-09-30,H.R. 7008,"A bill to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes.",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00254,2026-09-30,H.R. 9340,"A bill to amend the Public Utility Regulatory Policies Act of 1978 to establish a Federal standard relating to the recovery of the full, incremental costs of upgrades that serve large-load customers, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00253,2026-09-30,H.R. 7008,Stop Insider Trading Act,Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00254,2026-09-30,H.R. 9340,Ratepayer Protection Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00255,2026-09-30,,"Keith Sonderling, of Florida, to be Secretary of Labor",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00256,2026-09-30,,"Keith Sonderling, of Florida, to be Secretary of Labor",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00257,2026-11-09,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00258,2026-11-10,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00257,2026-11-09,H.R. 2347,Survivor Justice Tax Prevention Act,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00258,2026-11-10,H.R. 2347,Survivor Justice Tax Prevention Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00259,2026-11-12,,"Gregory Carl Cook, of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00260,2026-11-12,,"Gregory Carl Cook, of Alabama, to be United States District Judge for the Northern District of Alabama",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00261,2026-11-12,,"Daniel Desmond Domenico, of Colorado, to be United States Circuit Judge for the Tenth Circuit",Nay,119
@@ -1922,11 +1922,11 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00262,2026-11-12,,"Anna 
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00263,2026-11-16,,"Daniel Desmond Domenico, of Colorado, to be United States Circuit Judge for the Tenth Circuit",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00264,2026-11-16,H.R. 2347,In the nature of a substitute.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00265,2026-11-17,,"Anna St. John, of Louisiana, to be United States Circuit Judge for the Fifth Circuit",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00266,2026-11-18,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00266,2026-11-18,H.R. 2347,Survivor Justice Tax Prevention Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00267,2026-11-18,H.R. 2347,In the nature of a substitute.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00268,2026-11-18,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00268,2026-11-18,H.R. 2347,Survivor Justice Tax Prevention Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00269,2026-11-19,H.Con.Res. 93,"A concurrent resolution directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00270,2026-11-19,H.R. 2347,"A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00270,2026-11-19,H.R. 2347,Survivor Justice Tax Prevention Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00271,2026-11-19,,"Richard Wesley Bennett, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00272,2026-11-20,,"Richard Wesley Bennett, of Texas, to be United States District Judge for the Southern District of Texas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00273,2026-11-20,,"Courtney Leigh Coker, of Texas, to be United States District Judge for the Northern District of Texas",Nay,119
@@ -1956,14 +1956,14 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00296,2026-12-08,,"Trevo
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00297,2026-12-08,,"Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00298,2026-12-08,S.J.Res. 221,A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00299,2026-12-09,S.Con.Res. 40,A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.,Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00300,2026-12-09,H.R. 2913,"A bill to authorize support for Ukraine, and for other purposes.",Nay,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00300,2026-12-09,H.R. 2913,Ukraine Support Act,Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00301,2026-12-10,,"Zachary Paul West, of Oklahoma, to be United States District Judge for the Eastern District of Oklahoma",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00302,2026-12-10,S.Res. 932,A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00303,2026-12-11,H.R. 1520,A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00304,2026-12-11,H.R. 1520,A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00305,2026-12-11,H.R. 1520,A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00306,2026-12-11,,"James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00307,2026-12-14,H.R. 11270,"A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00307,2026-12-14,H.R. 11270,"Farm, Food, and National Security Act",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00308,2026-12-15,,"James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00309,2026-12-16,,"Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00310,2026-12-16,,"Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",Nay,119
@@ -1971,9 +1971,9 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00311,2026-12-16,,"Samue
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00312,2026-12-16,,"Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00313,2026-12-16,,"William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00314,2026-12-16,,"William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00315,2026-12-17,H.R. 11270,"A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00316,2026-12-17,H.R. 185,A bill to advance responsible policies.,Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00317,2026-12-18,H.R. 11270,"A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00315,2026-12-17,H.R. 11270,"Farm, Food, and National Security Act",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00316,2026-12-17,H.R. 185,Epstein Files Transparency Act II,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00317,2026-12-18,H.R. 11270,"Farm, Food, and National Security Act",Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00318,2026-12-18,,"Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00319,2026-12-18,,"Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00320,2026-12-18,,"Eric James Hamilton, of Nebraska, to be United States District Judge for the District of Nebraska",Nay,119
@@ -1988,8 +1988,8 @@ W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00328,2026-12-18,,"En bl
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00329,2026-12-19,,"James P. Sullivan, of Texas, to be United States District Judge for the Western District of Texas",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00330,2026-12-19,,"Brian S. Meyers, of North Carolina, to be United States District Judge for the Eastern District of North Carolina",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00331,2026-12-20,,"En bloc: 103 nominations, including Sean Kaufman",Nay,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00332,2026-12-20,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Yea,119
-W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00333,2026-12-20,S. 4668,"A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00332,2026-12-20,S. 4668,Protect College Sports Act,Yea,119
+W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00333,2026-12-20,S. 4668,Protect College Sports Act,Yea,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00334,2026-12-20,,"Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner for the term of seven years from September 26, 2026",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00335,2026-12-20,,"Gary Lawkowski, of Virginia, to be General Counsel of the Office of the Director of National Intelligence",Nay,119
 W000790,"Warnock, Raphael G.",Democratic,Senate,,S119_2_00336,2026-12-20,,"Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission for a term of seven years from October 27, 2026",Nay,119
