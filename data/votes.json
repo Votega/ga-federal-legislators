@@ -22,7 +22,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5",
    "billType": "s",
    "billNumber": "5",
-   "title": "A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",
+   "title": "Laken Riley Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-01-09",
    "yea": 84,
@@ -50,14 +50,15 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes."
   },
   "S119_1_00002": {
    "bill": "S. 5",
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5",
    "billType": "s",
    "billNumber": "5",
-   "title": "A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",
+   "title": "Laken Riley Act",
    "motionText": "On the Motion to Proceed",
    "date": "2025-01-13",
    "yea": 82,
@@ -85,7 +86,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes."
   },
   "S119_1_00003": {
    "bill": "S. 5",
@@ -162,7 +164,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5",
    "billType": "s",
    "billNumber": "5",
-   "title": "A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",
+   "title": "Laken Riley Act",
    "motionText": "On the Cloture Motion",
    "date": "2025-01-17",
    "yea": 61,
@@ -190,7 +192,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes."
   },
   "S119_1_00006": {
    "bill": "S. 5",
@@ -232,7 +235,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5",
    "billType": "s",
    "billNumber": "5",
-   "title": "A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes.",
+   "title": "Laken Riley Act",
    "motionText": "On Passage of the Bill",
    "date": "2025-01-20",
    "yea": 64,
@@ -260,7 +263,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to require the Secretary of Homeland Security to take into custody aliens who have been charged in the United States with theft, and for other purposes."
   },
   "S119_1_00008": {
    "bill": null,
@@ -757,7 +761,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/23",
    "billType": "hr",
    "billNumber": "23",
-   "title": "A bill to impose sanctions with respect to the International Criminal Court engaged in any effort to investigate, arrest, detain, or prosecute any protected person of the United States and its allies.",
+   "title": "Illegitimate Court Counteraction Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-01-28",
    "yea": 54,
@@ -785,7 +789,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to impose sanctions with respect to the International Criminal Court engaged in any effort to investigate, arrest, detain, or prosecute any protected person of the United States and its allies."
   },
   "S119_1_00023": {
    "bill": null,
@@ -3837,7 +3842,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/331",
    "billType": "s",
    "billNumber": "331",
-   "title": "A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",
+   "title": "HALT Fentanyl Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-03-06",
    "yea": 82,
@@ -3865,7 +3870,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes."
   },
   "S119_1_00111": {
    "bill": null,
@@ -4327,7 +4333,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/331",
    "billType": "s",
    "billNumber": "331",
-   "title": "A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",
+   "title": "HALT Fentanyl Act",
    "motionText": "On the Cloture Motion",
    "date": "2025-03-13",
    "yea": 84,
@@ -4355,7 +4361,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes."
   },
   "S119_1_00125": {
    "bill": null,
@@ -4432,7 +4439,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/331",
    "billType": "s",
    "billNumber": "331",
-   "title": "A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",
+   "title": "HALT Fentanyl Act",
    "motionText": "On Passage of the Bill",
    "date": "2025-03-14",
    "yea": 84,
@@ -4460,14 +4467,15 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes."
   },
   "S119_1_00128": {
    "bill": "H.R. 1968",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1968",
    "billType": "hr",
    "billNumber": "1968",
-   "title": "A bill making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes.",
+   "title": "Full-Year Continuing Appropriations and Extensions Act, 2025",
    "motionText": "On the Cloture Motion",
    "date": "2025-03-14",
    "yea": 62,
@@ -4495,7 +4503,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes."
   },
   "S119_1_00129": {
    "bill": "H.R. 1968",
@@ -4642,7 +4651,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1968",
    "billType": "hr",
    "billNumber": "1968",
-   "title": "A bill making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes.",
+   "title": "Full-Year Continuing Appropriations and Extensions Act, 2025",
    "motionText": "On Passage of the Bill",
    "date": "2025-03-14",
    "yea": 54,
@@ -4670,7 +4679,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes."
   },
   "S119_1_00134": {
    "bill": null,
@@ -8387,7 +8397,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1582",
    "billType": "s",
    "billNumber": "1582",
-   "title": "A bill to provide for the regulation of payment stablecoins, and for other purposes.",
+   "title": "GENIUS Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-05-08",
    "yea": 48,
@@ -8415,7 +8425,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the regulation of payment stablecoins, and for other purposes."
   },
   "S119_1_00241": {
    "bill": null,
@@ -9157,7 +9168,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1582",
    "billType": "s",
    "billNumber": "1582",
-   "title": "A bill to provide for the regulation of payment stablecoins, and for other purposes.",
+   "title": "GENIUS Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-05-19",
    "yea": 66,
@@ -9185,14 +9196,15 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the regulation of payment stablecoins, and for other purposes."
   },
   "S119_1_00263": {
    "bill": "S. 1582",
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1582",
    "billType": "s",
    "billNumber": "1582",
-   "title": "A bill to provide for the regulation of payment stablecoins, and for other purposes.",
+   "title": "GENIUS Act",
    "motionText": "On the Motion to Proceed",
    "date": "2025-05-21",
    "yea": 69,
@@ -9220,7 +9232,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the regulation of payment stablecoins, and for other purposes."
   },
   "S119_1_00264": {
    "bill": "S.J.Res. 55",
@@ -10662,7 +10675,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1582",
    "billType": "s",
    "billNumber": "1582",
-   "title": "A bill to provide for the regulation of payment stablecoins, and for other purposes.",
+   "title": "GENIUS Act",
    "motionText": "On the Cloture Motion",
    "date": "2025-06-11",
    "yea": 68,
@@ -10690,7 +10703,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the regulation of payment stablecoins, and for other purposes."
   },
   "S119_1_00306": {
    "bill": "S.J.Res. 53",
@@ -10907,7 +10921,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1582",
    "billType": "s",
    "billNumber": "1582",
-   "title": "A bill to provide for the regulation of payment stablecoins, and for other purposes.",
+   "title": "GENIUS Act",
    "motionText": "On the Cloture Motion",
    "date": "2025-06-12",
    "yea": 67,
@@ -10935,7 +10949,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the regulation of payment stablecoins, and for other purposes."
   },
   "S119_1_00313": {
    "bill": null,
@@ -11117,7 +11132,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1582",
    "billType": "s",
    "billNumber": "1582",
-   "title": "A bill to provide for the regulation of payment stablecoins, and for other purposes.",
+   "title": "GENIUS Act",
    "motionText": "On Passage of the Bill",
    "date": "2025-06-17",
    "yea": 68,
@@ -11145,7 +11160,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the regulation of payment stablecoins, and for other purposes."
   },
   "S119_1_00319": {
    "bill": null,
@@ -13672,7 +13688,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Discharge",
    "date": "2025-07-15",
    "yea": 50,
@@ -13700,14 +13716,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00392": {
    "bill": "H.R. 4",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Proceed",
    "date": "2025-07-15",
    "yea": 50,
@@ -13735,7 +13752,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00393": {
    "bill": "H.R. 4",
@@ -13777,7 +13795,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Recommit",
    "date": "2025-07-16",
    "yea": 48,
@@ -13805,14 +13823,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00395": {
    "bill": "H.R. 4",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Recommit",
    "date": "2025-07-16",
    "yea": 48,
@@ -13840,14 +13859,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00396": {
    "bill": "H.R. 4",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Recommit",
    "date": "2025-07-16",
    "yea": 48,
@@ -13875,7 +13895,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00397": {
    "bill": "H.R. 4",
@@ -13917,7 +13938,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Recommit",
    "date": "2025-07-16",
    "yea": 48,
@@ -13945,14 +13966,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00399": {
    "bill": "H.R. 4",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Recommit",
    "date": "2025-07-16",
    "yea": 47,
@@ -13980,7 +14002,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00400": {
    "bill": "H.R. 4",
@@ -14022,7 +14045,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Recommit",
    "date": "2025-07-16",
    "yea": 47,
@@ -14050,7 +14073,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00402": {
    "bill": "H.R. 4",
@@ -14092,7 +14116,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On the Motion to Recommit",
    "date": "2025-07-16",
    "yea": 48,
@@ -14120,7 +14144,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00404": {
    "bill": "H.R. 4",
@@ -14372,7 +14397,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4",
    "billType": "hr",
    "billNumber": "4",
-   "title": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974.",
+   "title": "Rescissions Act",
    "motionText": "On Passage of the Bill",
    "date": "2025-07-17",
    "yea": 51,
@@ -14400,7 +14425,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to rescind certain budget authority proposed to be rescinded in special messages transmitted to the Congress by the President on June 3, 2025, in accordance with section 1012(a) of the Congressional Budget and Impoundment Control Act of 1974."
   },
   "S119_1_00412": {
    "bill": null,
@@ -14757,7 +14783,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3944",
    "billType": "hr",
    "billNumber": "3944",
-   "title": "A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",
    "motionText": "On the Motion to Proceed",
    "date": "2025-07-22",
    "yea": 50,
@@ -14785,14 +14811,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_1_00423": {
    "bill": "H.R. 3944",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3944",
    "billType": "hr",
    "billNumber": "3944",
-   "title": "A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-07-22",
    "yea": 91,
@@ -14820,7 +14847,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_1_00424": {
    "bill": null,
@@ -14967,7 +14995,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3944",
    "billType": "hr",
    "billNumber": "3944",
-   "title": "A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",
    "motionText": "On the Motion to Proceed",
    "date": "2025-07-23",
    "yea": 90,
@@ -14995,7 +15023,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_1_00429": {
    "bill": null,
@@ -16787,7 +16816,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3944",
    "billType": "hr",
    "billNumber": "3944",
-   "title": "A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2026",
    "motionText": "On Passage of the Bill",
    "date": "2025-08-01",
    "yea": 87,
@@ -16815,7 +16844,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_1_00481": {
    "bill": "H.R. 3944",
@@ -18467,7 +18497,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Passage of the Bill",
    "date": "2025-09-19",
    "yea": 44,
@@ -18495,7 +18525,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00529": {
    "bill": null,
@@ -18712,7 +18743,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Passage of the Bill",
    "date": "2025-09-30",
    "yea": 55,
@@ -18740,7 +18771,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00536": {
    "bill": "S. 2882",
@@ -18782,7 +18814,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-01",
    "yea": 55,
@@ -18810,7 +18842,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00538": {
    "bill": null,
@@ -18992,7 +19025,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-03",
    "yea": 54,
@@ -19020,7 +19053,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00544": {
    "bill": "S. 2882",
@@ -19062,7 +19096,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-06",
    "yea": 52,
@@ -19090,7 +19124,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00546": {
    "bill": null,
@@ -19272,7 +19307,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-08",
    "yea": 54,
@@ -19300,7 +19335,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00552": {
    "bill": null,
@@ -19517,7 +19553,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-09",
    "yea": 54,
@@ -19545,7 +19581,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00559": {
    "bill": "H.J.Res. 106",
@@ -19972,7 +20009,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-14",
    "yea": 49,
@@ -20000,14 +20037,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00572": {
    "bill": "H.R. 5371",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-15",
    "yea": 51,
@@ -20035,14 +20073,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00573": {
    "bill": "H.R. 5371",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-16",
    "yea": 51,
@@ -20070,7 +20109,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00574": {
    "bill": null,
@@ -20112,7 +20152,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4016",
    "billType": "hr",
    "billNumber": "4016",
-   "title": "A bill making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Department of Defense Appropriations Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-16",
    "yea": 50,
@@ -20140,14 +20180,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_1_00576": {
    "bill": "H.R. 5371",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-20",
    "yea": 50,
@@ -20175,7 +20216,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00577": {
    "bill": null,
@@ -20322,7 +20364,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-22",
    "yea": 54,
@@ -20350,7 +20392,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00582": {
    "bill": null,
@@ -20637,7 +20680,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-10-28",
    "yea": 54,
@@ -20665,7 +20708,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00591": {
    "bill": null,
@@ -21092,7 +21136,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-11-04",
    "yea": 54,
@@ -21120,7 +21164,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00604": {
    "bill": null,
@@ -21337,7 +21382,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2025-11-09",
    "yea": 60,
@@ -21365,14 +21410,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00611": {
    "bill": "H.R. 5371",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On the Motion to Proceed",
    "date": "2025-11-10",
    "yea": 60,
@@ -21400,7 +21446,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00612": {
    "bill": "H.R. 5371",
@@ -21582,7 +21629,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On the Cloture Motion",
    "date": "2025-11-10",
    "yea": 60,
@@ -21610,14 +21657,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00618": {
    "bill": "H.R. 5371",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5371",
    "billType": "hr",
    "billNumber": "5371",
-   "title": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+   "title": "Continuing Appropriations and Extensions Act, 2026",
    "motionText": "On Passage of the Bill",
    "date": "2025-11-10",
    "yea": 60,
@@ -21645,7 +21693,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making continuing appropriations and extensions for fiscal year 2026, and for other purposes."
   },
   "S119_1_00619": {
    "bill": null,
@@ -23297,7 +23346,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6938",
    "billType": "hr",
    "billNumber": "6938",
-   "title": "A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-01-12",
    "yea": 80,
@@ -23325,7 +23374,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_2_00008": {
    "bill": "S.J.Res. 84",
@@ -23402,7 +23452,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6938",
    "billType": "hr",
    "billNumber": "6938",
-   "title": "A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
    "motionText": "On the Cloture Motion",
    "date": "2026-01-15",
    "yea": 85,
@@ -23430,14 +23480,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_2_00011": {
    "bill": "H.R. 6938",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6938",
    "billType": "hr",
    "billNumber": "6938",
-   "title": "A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Commerce, Justice, Science; Energy and Water Development; and Interior and Environment Appropriations Act, 2026",
    "motionText": "On Passage of the Bill",
    "date": "2026-01-15",
    "yea": 82,
@@ -23465,7 +23516,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_2_00012": {
    "bill": "S. 3627",
@@ -23507,7 +23559,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7148",
    "billType": "hr",
    "billNumber": "7148",
-   "title": "A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Consolidated Appropriations Act, 2026",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-01-29",
    "yea": 45,
@@ -23535,7 +23587,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_2_00014": {
    "bill": "H.R. 7148",
@@ -23752,7 +23805,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7148",
    "billType": "hr",
    "billNumber": "7148",
-   "title": "A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+   "title": "Consolidated Appropriations Act, 2026",
    "motionText": "On Passage of the Bill",
    "date": "2026-01-30",
    "yea": 71,
@@ -23780,7 +23833,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes."
   },
   "S119_2_00021": {
    "bill": null,
@@ -24592,7 +24646,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6644",
    "billType": "hr",
    "billNumber": "6644",
-   "title": "A bill a bill to increase the supply of housing in America, and for other purposes.",
+   "title": "Housing for the 21st Century Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-03-02",
    "yea": 84,
@@ -24620,14 +24674,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill a bill to increase the supply of housing in America, and for other purposes."
   },
   "S119_2_00045": {
    "bill": "H.R. 6644",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6644",
    "billType": "hr",
    "billNumber": "6644",
-   "title": "A bill a bill to increase the supply of housing in America, and for other purposes.",
+   "title": "Housing for the 21st Century Act",
    "motionText": "On the Motion to Proceed",
    "date": "2026-03-04",
    "yea": 90,
@@ -24655,7 +24710,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill a bill to increase the supply of housing in America, and for other purposes."
   },
   "S119_2_00046": {
    "bill": "S.J.Res. 104",
@@ -24872,7 +24928,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6644",
    "billType": "hr",
    "billNumber": "6644",
-   "title": "A bill a bill to increase the supply of housing in America, and for other purposes.",
+   "title": "Housing for the 21st Century Act",
    "motionText": "On the Cloture Motion",
    "date": "2026-03-11",
    "yea": 82,
@@ -24900,14 +24956,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill a bill to increase the supply of housing in America, and for other purposes."
   },
   "S119_2_00053": {
    "bill": "H.R. 6644",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6644",
    "billType": "hr",
    "billNumber": "6644",
-   "title": "A bill a bill to increase the supply of housing in America, and for other purposes.",
+   "title": "Housing for the 21st Century Act",
    "motionText": "On Passage of the Bill",
    "date": "2026-03-12",
    "yea": 89,
@@ -24935,7 +24992,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill a bill to increase the supply of housing in America, and for other purposes."
   },
   "S119_2_00054": {
    "bill": "H.R. 7147",
@@ -25047,7 +25105,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1383",
    "billType": "s",
    "billNumber": "1383",
-   "title": "A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",
+   "title": "Veterans Accessibility Advisory Committee Act",
    "motionText": "On the Motion to Proceed",
    "date": "2026-03-17",
    "yea": 51,
@@ -25075,7 +25133,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes."
   },
   "S119_2_00058": {
    "bill": "S.J.Res. 118",
@@ -25187,7 +25246,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1383",
    "billType": "s",
    "billNumber": "1383",
-   "title": "A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",
+   "title": "Veterans Accessibility Advisory Committee Act",
    "motionText": "On the Cloture Motion",
    "date": "2026-03-21",
    "yea": 41,
@@ -25215,7 +25274,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes."
   },
   "S119_2_00062": {
    "bill": null,
@@ -25397,7 +25457,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1383",
    "billType": "s",
    "billNumber": "1383",
-   "title": "A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",
+   "title": "Veterans Accessibility Advisory Committee Act",
    "motionText": "On the Motion to Table",
    "date": "2026-03-24",
    "yea": 53,
@@ -25425,14 +25485,15 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes."
   },
   "S119_2_00068": {
    "bill": "S. 1383",
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1383",
    "billType": "s",
    "billNumber": "1383",
-   "title": "A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes.",
+   "title": "Veterans Accessibility Advisory Committee Act",
    "motionText": "On the Motion to Table",
    "date": "2026-03-24",
    "yea": 53,
@@ -25460,7 +25521,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to establish the Veterans Advisory Committee on Equal Access, and for other purposes."
   },
   "S119_2_00069": {
    "bill": "S.J.Res. 116",
@@ -27812,7 +27874,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
    "billType": "s",
    "billNumber": "2",
-   "title": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.",
+   "title": "Secure America Act",
    "motionText": "On the Motion to Proceed",
    "date": "2026-06-03",
    "yea": 53,
@@ -27840,14 +27902,15 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33."
   },
   "S119_2_00137": {
    "bill": "S. 2",
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
    "billType": "s",
    "billNumber": "2",
-   "title": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.",
+   "title": "Secure America Act",
    "motionText": "On the Motion",
    "date": "2026-06-04",
    "yea": 49,
@@ -27875,7 +27938,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33."
   },
   "S119_2_00138": {
    "bill": "S. 2",
@@ -27987,7 +28051,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
    "billType": "s",
    "billNumber": "2",
-   "title": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.",
+   "title": "Secure America Act",
    "motionText": "On the Motion",
    "date": "2026-06-04",
    "yea": 47,
@@ -28015,7 +28079,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33."
   },
   "S119_2_00142": {
    "bill": "S. 2",
@@ -28197,7 +28262,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
    "billType": "s",
    "billNumber": "2",
-   "title": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.",
+   "title": "Secure America Act",
    "motionText": "On the Motion",
    "date": "2026-06-04",
    "yea": 46,
@@ -28225,7 +28290,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33."
   },
   "S119_2_00148": {
    "bill": "S. 2",
@@ -28407,7 +28473,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
    "billType": "s",
    "billNumber": "2",
-   "title": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.",
+   "title": "Secure America Act",
    "motionText": "On the Motion",
    "date": "2026-06-05",
    "yea": 48,
@@ -28435,7 +28501,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33."
   },
   "S119_2_00154": {
    "bill": "S. 2",
@@ -28757,7 +28824,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
    "billType": "s",
    "billNumber": "2",
-   "title": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33.",
+   "title": "Secure America Act",
    "motionText": "On Passage of the Bill",
    "date": "2026-06-05",
    "yea": 52,
@@ -28785,14 +28852,15 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "An original bill to provide for reconciliation pursuant to title II of S. Con. Res. 33."
   },
   "S119_2_00164": {
    "bill": "S. 1318",
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1318",
    "billType": "s",
    "billNumber": "1318",
-   "title": "A bill to direct the American Battle Monuments Commission to establish a program to identify American-Jewish servicemembers buried in United States military cemeteries overseas under markers that incorrectly represent their religion and heritage, and for other purposes.",
+   "title": "Fallen Servicemembers Religious Heritage Restoration Act",
    "motionText": "On the Motion to Proceed",
    "date": "2026-06-05",
    "yea": 47,
@@ -28820,7 +28888,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to direct the American Battle Monuments Commission to establish a program to identify American-Jewish servicemembers buried in United States military cemeteries overseas under markers that incorrectly represent their religion and heritage, and for other purposes."
   },
   "S119_2_00165": {
    "bill": null,
@@ -29177,7 +29246,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6644",
    "billType": "hr",
    "billNumber": "6644",
-   "title": "A bill a bill to increase the supply of housing in America, and for other purposes.",
+   "title": "Housing for the 21st Century Act",
    "motionText": "On the Motion to Proceed",
    "date": "2026-06-16",
    "yea": 87,
@@ -29205,7 +29274,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill a bill to increase the supply of housing in America, and for other purposes."
   },
   "S119_2_00176": {
    "bill": null,
@@ -29352,7 +29422,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6644",
    "billType": "hr",
    "billNumber": "6644",
-   "title": "A bill a bill to increase the supply of housing in America, and for other purposes.",
+   "title": "Housing for the 21st Century Act",
    "motionText": "On the Cloture Motion",
    "date": "2026-06-18",
    "yea": 84,
@@ -29380,7 +29450,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill a bill to increase the supply of housing in America, and for other purposes."
   },
   "S119_2_00181": {
    "bill": null,
@@ -29422,7 +29493,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6644",
    "billType": "hr",
    "billNumber": "6644",
-   "title": "A bill a bill to increase the supply of housing in America, and for other purposes.",
+   "title": "Housing for the 21st Century Act",
    "motionText": "On the Motion",
    "date": "2026-06-22",
    "yea": 85,
@@ -29450,7 +29521,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill a bill to increase the supply of housing in America, and for other purposes."
   },
   "S119_2_00183": {
    "bill": null,
@@ -30682,7 +30754,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6500",
    "billType": "hr",
    "billNumber": "6500",
-   "title": "A bill to extend duty-free treatment provided with respect to imports from certain countries in Africa under the African Growth and Opportunity Act, to extend customs user fees, and for other purposes.",
+   "title": "AGOA Extension Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-08-03",
    "yea": 89,
@@ -30710,7 +30782,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to extend duty-free treatment provided with respect to imports from certain countries in Africa under the African Growth and Opportunity Act, to extend customs user fees, and for other purposes."
   },
   "S119_2_00219": {
    "bill": null,
@@ -31032,7 +31105,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6500",
    "billType": "hr",
    "billNumber": "6500",
-   "title": "A bill to extend duty-free treatment provided with respect to imports from certain countries in Africa under the African Growth and Opportunity Act, to extend customs user fees, and for other purposes.",
+   "title": "AGOA Extension Act",
    "motionText": "On Passage of the Bill",
    "date": "2026-08-08",
    "yea": 90,
@@ -31060,7 +31133,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to extend duty-free treatment provided with respect to imports from certain countries in Africa under the African Growth and Opportunity Act, to extend customs user fees, and for other purposes."
   },
   "S119_2_00229": {
    "bill": null,
@@ -31242,7 +31316,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3633",
    "billType": "hr",
    "billNumber": "3633",
-   "title": "A bill to provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes.",
+   "title": "CLARITY Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-09-15",
    "yea": 49,
@@ -31270,14 +31344,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes."
   },
   "S119_2_00235": {
    "bill": "S. 4668",
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
    "billType": "s",
    "billNumber": "4668",
-   "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "title": "Protect College Sports Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-09-15",
    "yea": 74,
@@ -31305,14 +31380,15 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
   },
   "S119_2_00236": {
    "bill": "S. 4668",
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
    "billType": "s",
    "billNumber": "4668",
-   "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "title": "Protect College Sports Act",
    "motionText": "On the Motion to Proceed",
    "date": "2026-09-17",
    "yea": 77,
@@ -31340,7 +31416,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
   },
   "S119_2_00237": {
    "bill": null,
@@ -31557,7 +31634,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
    "billType": "s",
    "billNumber": "4668",
-   "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "title": "Protect College Sports Act",
    "motionText": "On the Cloture Motion",
    "date": "2026-09-24",
    "yea": 74,
@@ -31585,7 +31662,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
   },
   "S119_2_00244": {
    "bill": "H.Con.Res. 89",
@@ -31802,7 +31880,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
    "billType": "s",
    "billNumber": "4668",
-   "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "title": "Protect College Sports Act",
    "motionText": "On Passage of the Bill",
    "date": "2026-09-28",
    "yea": 77,
@@ -31830,7 +31908,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
   },
   "S119_2_00251": {
    "bill": "S.J.Res. 197",
@@ -31907,7 +31986,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
    "billType": "hr",
    "billNumber": "7008",
-   "title": "A bill to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes.",
+   "title": "Stop Insider Trading Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-09-30",
    "yea": 53,
@@ -31935,14 +32014,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes."
   },
   "S119_2_00254": {
    "bill": "H.R. 9340",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
    "billType": "hr",
    "billNumber": "9340",
-   "title": "A bill to amend the Public Utility Regulatory Policies Act of 1978 to establish a Federal standard relating to the recovery of the full, incremental costs of upgrades that serve large-load customers, and for other purposes.",
+   "title": "Ratepayer Protection Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-09-30",
    "yea": 57,
@@ -31970,7 +32050,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Public Utility Regulatory Policies Act of 1978 to establish a Federal standard relating to the recovery of the full, incremental costs of upgrades that serve large-load customers, and for other purposes."
   },
   "S119_2_00255": {
    "bill": null,
@@ -32047,7 +32128,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
    "billType": "hr",
    "billNumber": "2347",
-   "title": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "title": "Survivor Justice Tax Prevention Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-11-09",
    "yea": 73,
@@ -32075,14 +32156,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact."
   },
   "S119_2_00258": {
    "bill": "H.R. 2347",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
    "billType": "hr",
    "billNumber": "2347",
-   "title": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "title": "Survivor Justice Tax Prevention Act",
    "motionText": "On the Motion to Proceed",
    "date": "2026-11-10",
    "yea": 62,
@@ -32110,7 +32192,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact."
   },
   "S119_2_00259": {
    "bill": null,
@@ -32362,7 +32445,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
    "billType": "hr",
    "billNumber": "2347",
-   "title": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "title": "Survivor Justice Tax Prevention Act",
    "motionText": "On the Motion",
    "date": "2026-11-18",
    "yea": 70,
@@ -32390,7 +32473,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact."
   },
   "S119_2_00267": {
    "bill": "H.R. 2347",
@@ -32432,7 +32516,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
    "billType": "hr",
    "billNumber": "2347",
-   "title": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "title": "Survivor Justice Tax Prevention Act",
    "motionText": "On the Cloture Motion",
    "date": "2026-11-18",
    "yea": 65,
@@ -32460,7 +32544,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact."
   },
   "S119_2_00269": {
    "bill": "H.Con.Res. 93",
@@ -32502,7 +32587,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
    "billType": "hr",
    "billNumber": "2347",
-   "title": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+   "title": "Survivor Justice Tax Prevention Act",
    "motionText": "On Passage of the Bill",
    "date": "2026-11-19",
    "yea": 62,
@@ -32530,7 +32615,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact."
   },
   "S119_2_00271": {
    "bill": null,
@@ -33552,7 +33638,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
    "billType": "hr",
    "billNumber": "2913",
-   "title": "A bill to authorize support for Ukraine, and for other purposes.",
+   "title": "Ukraine Support Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-12-09",
    "yea": 45,
@@ -33580,7 +33666,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to authorize support for Ukraine, and for other purposes."
   },
   "S119_2_00301": {
    "bill": null,
@@ -33797,7 +33884,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
    "billType": "hr",
    "billNumber": "11270",
-   "title": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "title": "Farm, Food, and National Security Act",
    "motionText": "On Cloture on the Motion to Proceed",
    "date": "2026-12-14",
    "yea": 83,
@@ -33825,7 +33912,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes."
   },
   "S119_2_00308": {
    "bill": null,
@@ -34077,7 +34165,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
    "billType": "hr",
    "billNumber": "11270",
-   "title": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "title": "Farm, Food, and National Security Act",
    "motionText": "On the Cloture Motion",
    "date": "2026-12-17",
    "yea": 92,
@@ -34105,14 +34193,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes."
   },
   "S119_2_00316": {
    "bill": "H.R. 185",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
    "billType": "hr",
    "billNumber": "185",
-   "title": "A bill to advance responsible policies.",
+   "title": "Epstein Files Transparency Act II",
    "motionText": "On Overriding the Veto",
    "date": "2026-12-17",
    "yea": 98,
@@ -34120,7 +34209,7 @@
    "chamber": "Senate",
    "session": 2,
    "rollNumber": 316,
-   "result": "Veto Overridden",
+   "result": "Pass",
    "resultText": "Veto Overridden",
    "partyTally": {
     "Democratic": {
@@ -34140,14 +34229,15 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to advance responsible policies."
   },
   "S119_2_00317": {
    "bill": "H.R. 11270",
    "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
    "billType": "hr",
    "billNumber": "11270",
-   "title": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "title": "Farm, Food, and National Security Act",
    "motionText": "On Passage of the Bill",
    "date": "2026-12-18",
    "yea": 88,
@@ -34175,7 +34265,8 @@
     }
    },
    "documentType": "H.R.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes."
   },
   "S119_2_00318": {
    "bill": null,
@@ -34672,7 +34763,7 @@
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
    "billType": "s",
    "billNumber": "4668",
-   "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "title": "Protect College Sports Act",
    "motionText": "On the Cloture Motion",
    "date": "2026-12-20",
    "yea": 71,
@@ -34700,14 +34791,15 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
   },
   "S119_2_00333": {
    "bill": "S. 4668",
    "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
    "billType": "s",
    "billNumber": "4668",
-   "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "title": "Protect College Sports Act",
    "motionText": "On the Motion",
    "date": "2026-12-20",
    "yea": 71,
@@ -34735,7 +34827,8 @@
     }
    },
    "documentType": "S.",
-   "nomineeCount": null
+   "nomineeCount": null,
+   "officialTitle": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes."
   },
   "S119_2_00334": {
    "bill": null,
