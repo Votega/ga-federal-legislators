@@ -1,17 +1,17 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-14T00:40:32.512839+00:00",
+  "generatedAt": "2026-12-20T15:09:23.950474+00:00",
   "congress": 119,
   "sessionName": "119th Congress",
   "source": "Clerk of the House + Senate.gov roll-call XML",
   "scope": "every recorded roll call of the Congress, including failed measures, amendments, procedural motions and Senate nominations",
-  "totalVotes": 1682,
-  "houseVotes": 717,
-  "senateVotes": 965,
-  "billLessVotes": 491,
+  "totalVotes": 1741,
+  "houseVotes": 742,
+  "senateVotes": 999,
+  "billLessVotes": 517,
   "memberCount": 18,
   "updateMode": "incremental",
-  "rollCallsFetchedThisRun": 29,
+  "rollCallsFetchedThisRun": 59,
   "sittingDelegation": 16,
   "sittingMembersWithVotes": 16,
   "staleVoteRecords": 2
@@ -33792,6 +33792,1196 @@
    "documentType": "PN",
    "nomineeCount": 1
   },
+  "S119_2_00307": {
+   "bill": "H.R. 11270",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+   "billType": "hr",
+   "billNumber": "11270",
+   "title": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "motionText": "On Cloture on the Motion to Proceed",
+   "date": "2026-12-14",
+   "yea": 83,
+   "nay": 6,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 307,
+   "result": "Pass",
+   "resultText": "Cloture on the Motion to Proceed Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 42,
+     "nay": 0,
+     "other": 3
+    },
+    "Republican": {
+     "yea": 39,
+     "nay": 6,
+     "other": 8
+    },
+    "Independent": {
+     "yea": 2,
+     "nay": 0,
+     "other": 0
+    }
+   },
+   "documentType": "H.R.",
+   "nomineeCount": null
+  },
+  "S119_2_00308": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit",
+   "motionText": "On the Nomination",
+   "date": "2026-12-15",
+   "yea": 51,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 308,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00309": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-16",
+   "yea": 49,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 309,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 49,
+     "nay": 0,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00310": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Philip Axt, of North Dakota, to be United States District Judge for the District of North Dakota",
+   "motionText": "On the Nomination",
+   "date": "2026-12-16",
+   "yea": 51,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 310,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00311": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-16",
+   "yea": 51,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 311,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00312": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Samuel D. Adkisson, of Tennessee, to be United States District Judge for the Eastern District of Tennessee",
+   "motionText": "On the Nomination",
+   "date": "2026-12-16",
+   "yea": 50,
+   "nay": 46,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 312,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 44,
+     "other": 2
+    },
+    "Republican": {
+     "yea": 50,
+     "nay": 0,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00313": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-16",
+   "yea": 48,
+   "nay": 46,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 313,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 44,
+     "other": 2
+    },
+    "Republican": {
+     "yea": 48,
+     "nay": 0,
+     "other": 4
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00314": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "William Grayson Lambert, of South Carolina, to be United States District Judge for the District of South Carolina",
+   "motionText": "On the Nomination",
+   "date": "2026-12-16",
+   "yea": 49,
+   "nay": 41,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 314,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 40,
+     "other": 6
+    },
+    "Republican": {
+     "yea": 49,
+     "nay": 0,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00315": {
+   "bill": "H.R. 11270",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+   "billType": "hr",
+   "billNumber": "11270",
+   "title": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-17",
+   "yea": 92,
+   "nay": 7,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 315,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 45,
+     "nay": 0,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 45,
+     "nay": 7,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 2,
+     "nay": 0,
+     "other": 0
+    }
+   },
+   "documentType": "H.R.",
+   "nomineeCount": null
+  },
+  "S119_2_00316": {
+   "bill": "H.R. 185",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+   "billType": "hr",
+   "billNumber": "185",
+   "title": "A bill to advance responsible policies.",
+   "motionText": "On Overriding the Veto",
+   "date": "2026-12-17",
+   "yea": 98,
+   "nay": 1,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 316,
+   "result": "Veto Overridden",
+   "resultText": "Veto Overridden",
+   "partyTally": {
+    "Democratic": {
+     "yea": 45,
+     "nay": 0,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 1,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 2,
+     "nay": 0,
+     "other": 0
+    }
+   },
+   "documentType": "H.R.",
+   "nomineeCount": null
+  },
+  "S119_2_00317": {
+   "bill": "H.R. 11270",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+   "billType": "hr",
+   "billNumber": "11270",
+   "title": "A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "motionText": "On Passage of the Bill",
+   "date": "2026-12-18",
+   "yea": 88,
+   "nay": 9,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 317,
+   "result": "Pass",
+   "resultText": "Bill Passed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 44,
+     "nay": 0,
+     "other": 2
+    },
+    "Republican": {
+     "yea": 42,
+     "nay": 9,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 2,
+     "nay": 0,
+     "other": 0
+    }
+   },
+   "documentType": "H.R.",
+   "nomineeCount": null
+  },
+  "S119_2_00318": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-18",
+   "yea": 52,
+   "nay": 46,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 318,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 44,
+     "other": 2
+    },
+    "Republican": {
+     "yea": 52,
+     "nay": 0,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00319": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Joseph Patrick Falvey, of Indiana, to be United States District Judge for the Northern District of Indiana",
+   "motionText": "On the Nomination",
+   "date": "2026-12-18",
+   "yea": 49,
+   "nay": 41,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 319,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 39,
+     "other": 7
+    },
+    "Republican": {
+     "yea": 49,
+     "nay": 0,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00320": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Eric James Hamilton, of Nebraska, to be United States District Judge for the District of Nebraska",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-18",
+   "yea": 52,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 320,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 52,
+     "nay": 0,
+     "other": 0
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00321": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Eric James Hamilton, of Nebraska, to be United States District Judge for the District of Nebraska",
+   "motionText": "On the Nomination",
+   "date": "2026-12-18",
+   "yea": 49,
+   "nay": 45,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 321,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 44,
+     "other": 2
+    },
+    "Republican": {
+     "yea": 49,
+     "nay": 0,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00322": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Philip Lawrence Aubart, of North Carolina, to be United States District Judge for the Middle District of North Carolina",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-18",
+   "yea": 51,
+   "nay": 46,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 322,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00323": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Philip Lawrence Aubart, of North Carolina, to be United States District Judge for the Middle District of North Carolina",
+   "motionText": "On the Nomination",
+   "date": "2026-12-18",
+   "yea": 50,
+   "nay": 39,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 323,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 38,
+     "other": 8
+    },
+    "Republican": {
+     "yea": 50,
+     "nay": 0,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00324": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Bradford J. Kelley, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-18",
+   "yea": 51,
+   "nay": 44,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 324,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 43,
+     "other": 3
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00325": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Bradford J. Kelley, of Louisiana, to be United States District Judge for the Eastern District of Louisiana",
+   "motionText": "On the Nomination",
+   "date": "2026-12-18",
+   "yea": 49,
+   "nay": 44,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 325,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 43,
+     "other": 3
+    },
+    "Republican": {
+     "yea": 49,
+     "nay": 0,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00326": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "James P. Sullivan, of Texas, to be United States District Judge for the Western District of Texas",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-18",
+   "yea": 51,
+   "nay": 44,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 326,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 43,
+     "other": 3
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00327": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Brian S. Meyers, of North Carolina, to be United States District Judge for the Eastern District of North Carolina",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-18",
+   "yea": 51,
+   "nay": 44,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 327,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 43,
+     "other": 3
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00328": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "En bloc: 103 nominations, including Sean Kaufman",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-18",
+   "yea": 51,
+   "nay": 44,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 328,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 43,
+     "other": 3
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 103
+  },
+  "S119_2_00329": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "James P. Sullivan, of Texas, to be United States District Judge for the Western District of Texas",
+   "motionText": "On the Nomination",
+   "date": "2026-12-19",
+   "yea": 51,
+   "nay": 45,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 329,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 44,
+     "other": 2
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 1
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00330": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Brian S. Meyers, of North Carolina, to be United States District Judge for the Eastern District of North Carolina",
+   "motionText": "On the Nomination",
+   "date": "2026-12-19",
+   "yea": 51,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 330,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00331": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "En bloc: 103 nominations, including Sean Kaufman",
+   "motionText": "On the Nomination",
+   "date": "2026-12-20",
+   "yea": 50,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 331,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 50,
+     "nay": 0,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 103
+  },
+  "S119_2_00332": {
+   "bill": "S. 4668",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+   "billType": "s",
+   "billNumber": "4668",
+   "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "motionText": "On the Cloture Motion",
+   "date": "2026-12-20",
+   "yea": 71,
+   "nay": 27,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 332,
+   "result": "Pass",
+   "resultText": "Cloture Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 24,
+     "nay": 21,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 46,
+     "nay": 5,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 1,
+     "other": 0
+    }
+   },
+   "documentType": "S.",
+   "nomineeCount": null
+  },
+  "S119_2_00333": {
+   "bill": "S. 4668",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+   "billType": "s",
+   "billNumber": "4668",
+   "title": "A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "motionText": "On the Motion",
+   "date": "2026-12-20",
+   "yea": 71,
+   "nay": 27,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 333,
+   "result": "Pass",
+   "resultText": "Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 24,
+     "nay": 21,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 46,
+     "nay": 5,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 1,
+     "other": 0
+    }
+   },
+   "documentType": "S.",
+   "nomineeCount": null
+  },
+  "S119_2_00334": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner for the term of seven years from September 26, 2026",
+   "motionText": "On the Nomination",
+   "date": "2026-12-20",
+   "yea": 47,
+   "nay": 51,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 334,
+   "result": "Fail",
+   "resultText": "Nomination Rejected",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 47,
+     "nay": 4,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00335": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Gary Lawkowski, of Virginia, to be General Counsel of the Office of the Director of National Intelligence",
+   "motionText": "On the Nomination",
+   "date": "2026-12-20",
+   "yea": 51,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 335,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00336": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission for a term of seven years from October 27, 2026",
+   "motionText": "On the Nomination",
+   "date": "2026-12-20",
+   "yea": 51,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 336,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00337": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Nathaniel Morris, of Kentucky, to be Ambassador to the Republic of Colombia",
+   "motionText": "On the Nomination",
+   "date": "2026-12-20",
+   "yea": 44,
+   "nay": 54,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 337,
+   "result": "Fail",
+   "resultText": "Nomination Rejected",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 44,
+     "nay": 7,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00338": {
+   "bill": null,
+   "billUrl": null,
+   "billType": null,
+   "billNumber": null,
+   "title": "Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit",
+   "motionText": "On the Nomination",
+   "date": "2026-12-20",
+   "yea": 51,
+   "nay": 47,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 338,
+   "result": "Pass",
+   "resultText": "Nomination Confirmed",
+   "partyTally": {
+    "Democratic": {
+     "yea": 0,
+     "nay": 45,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 2,
+     "other": 0
+    }
+   },
+   "documentType": "PN",
+   "nomineeCount": 1
+  },
+  "S119_2_00339": {
+   "bill": "S. 1353",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
+   "billType": "s",
+   "billNumber": "1353",
+   "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+   "motionText": "On the Motion",
+   "date": "2026-12-20",
+   "yea": 73,
+   "nay": 25,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 339,
+   "result": "Pass",
+   "resultText": "Motion Agreed to",
+   "partyTally": {
+    "Democratic": {
+     "yea": 27,
+     "nay": 18,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 45,
+     "nay": 6,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 1,
+     "other": 0
+    }
+   },
+   "documentType": "S.",
+   "nomineeCount": null
+  },
+  "S119_2_00340": {
+   "bill": "S. 4784",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+   "billType": "s",
+   "billNumber": "4784",
+   "title": "An original bill to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes.",
+   "motionText": "On Cloture on the Motion to Proceed",
+   "date": "2026-12-20",
+   "yea": 56,
+   "nay": 42,
+   "chamber": "Senate",
+   "session": 2,
+   "rollNumber": 340,
+   "result": "Fail",
+   "resultText": "Cloture on the Motion to Proceed Rejected",
+   "partyTally": {
+    "Democratic": {
+     "yea": 4,
+     "nay": 41,
+     "other": 1
+    },
+    "Republican": {
+     "yea": 51,
+     "nay": 0,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 1,
+     "other": 0
+    }
+   },
+   "documentType": "S.",
+   "nomineeCount": null
+  },
   "H2025_0001": {
    "bill": null,
    "billUrl": null,
@@ -57436,6 +58626,831 @@
      "other": 0
     }
    }
+  },
+  "H2026_0356": {
+   "bill": "H.Res. 1697",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1697",
+   "billType": "hres",
+   "billNumber": "1697",
+   "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments",
+   "motionText": "On Motion to Suspend the Rules and Agree",
+   "date": "2026-12-14",
+   "yea": 358,
+   "nay": 6,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 356,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 170,
+     "nay": 6,
+     "other": 41
+    },
+    "Democratic": {
+     "yea": 187,
+     "nay": 0,
+     "other": 26
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0357": {
+   "bill": "H.R. 11373",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11373",
+   "billType": "hr",
+   "billNumber": "11373",
+   "title": "SECURE 2.0 Technical Corrections Act",
+   "motionText": "On Motion to Suspend the Rules and Pass, as Amended",
+   "date": "2026-12-14",
+   "yea": 355,
+   "nay": 9,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 357,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 166,
+     "nay": 9,
+     "other": 42
+    },
+    "Democratic": {
+     "yea": 188,
+     "nay": 0,
+     "other": 25
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0358": {
+   "bill": "H.Res. 1699",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1699",
+   "billType": "hres",
+   "billNumber": "1699",
+   "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
+   "motionText": "On Ordering the Previous Question",
+   "date": "2026-12-15",
+   "yea": 213,
+   "nay": 210,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 358,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 212,
+     "nay": 0,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 210,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0359": {
+   "bill": "H.Res. 1699",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1699",
+   "billType": "hres",
+   "billNumber": "1699",
+   "title": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
+   "motionText": "On Agreeing to the Resolution",
+   "date": "2026-12-15",
+   "yea": 212,
+   "nay": 216,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 359,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 211,
+     "nay": 4,
+     "other": 3
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 212,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0360": {
+   "bill": "H.Res. 1698",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1698",
+   "billType": "hres",
+   "billNumber": "1698",
+   "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "motionText": "On Ordering the Previous Question",
+   "date": "2026-12-15",
+   "yea": 212,
+   "nay": 211,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 360,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 211,
+     "nay": 0,
+     "other": 7
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 211,
+     "other": 2
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0361": {
+   "bill": "H.Res. 1698",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1698",
+   "billType": "hres",
+   "billNumber": "1698",
+   "title": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "motionText": "On Agreeing to the Resolution",
+   "date": "2026-12-15",
+   "yea": 213,
+   "nay": 211,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 361,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 212,
+     "nay": 1,
+     "other": 5
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 210,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0362": {
+   "bill": "H.Res. 1696",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1696",
+   "billType": "hres",
+   "billNumber": "1696",
+   "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
+   "motionText": "On Motion to Suspend the Rules and Agree, as Amended",
+   "date": "2026-12-15",
+   "yea": 220,
+   "nay": 202,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 362,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 204,
+     "nay": 5,
+     "other": 8
+    },
+    "Democratic": {
+     "yea": 15,
+     "nay": 197,
+     "other": 1
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0363": {
+   "bill": "S. 4668",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+   "billType": "s",
+   "billNumber": "4668",
+   "title": "Protect College Sports Act",
+   "motionText": "On Motion to Commit",
+   "date": "2026-12-15",
+   "yea": 208,
+   "nay": 209,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 363,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 0,
+     "nay": 208,
+     "other": 9
+    },
+    "Democratic": {
+     "yea": 208,
+     "nay": 0,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0364": {
+   "bill": "S. 4668",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+   "billType": "s",
+   "billNumber": "4668",
+   "title": "Protect College Sports Act",
+   "motionText": "On Passage",
+   "date": "2026-12-15",
+   "yea": 218,
+   "nay": 205,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 364,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 191,
+     "nay": 21,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 26,
+     "nay": 184,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0365": {
+   "bill": "S. 1353",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
+   "billType": "s",
+   "billNumber": "1353",
+   "title": "To extend the authority for modifications to the Second Division Memorial in the District of Columbia",
+   "motionText": "On Motion to Suspend the Rules and Pass, as Amended",
+   "date": "2026-12-16",
+   "yea": 333,
+   "nay": 88,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 365,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 170,
+     "nay": 45,
+     "other": 3
+    },
+    "Democratic": {
+     "yea": 162,
+     "nay": 43,
+     "other": 8
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0366": {
+   "bill": "H.R. 11244",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
+   "billType": "hr",
+   "billNumber": "11244",
+   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-16",
+   "yea": 205,
+   "nay": 216,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 366,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 200,
+     "nay": 15,
+     "other": 3
+    },
+    "Democratic": {
+     "yea": 4,
+     "nay": 201,
+     "other": 8
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0367": {
+   "bill": "H.R. 7613",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7613",
+   "billType": "hr",
+   "billNumber": "7613",
+   "title": "ALERT Act",
+   "motionText": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "date": "2026-12-16",
+   "yea": 413,
+   "nay": 9,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 367,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 205,
+     "nay": 9,
+     "other": 4
+    },
+    "Democratic": {
+     "yea": 207,
+     "nay": 0,
+     "other": 6
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0368": {
+   "bill": "H.R. 11424",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
+   "billType": "hr",
+   "billNumber": "11424",
+   "title": "Sam Graves Water Resources Development Act",
+   "motionText": "On Motion to Suspend the Rules and Pass, as Amended",
+   "date": "2026-12-16",
+   "yea": 416,
+   "nay": 4,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 368,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 208,
+     "nay": 4,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 207,
+     "nay": 0,
+     "other": 6
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0369": {
+   "bill": "H.R. 1144",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/1144",
+   "billType": "hr",
+   "billNumber": "1144",
+   "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act",
+   "motionText": "On Motion to Suspend the Rules and Pass, as Amended",
+   "date": "2026-12-16",
+   "yea": 376,
+   "nay": 44,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 369,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 168,
+     "nay": 44,
+     "other": 5
+    },
+    "Democratic": {
+     "yea": 207,
+     "nay": 0,
+     "other": 6
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0370": {
+   "bill": "H.R. 11158",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11158",
+   "billType": "hr",
+   "billNumber": "11158",
+   "title": "Unaccompanied Children Protection and Accountability Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-16",
+   "yea": 204,
+   "nay": 213,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 370,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 203,
+     "nay": 8,
+     "other": 7
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 205,
+     "other": 8
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0371": {
+   "bill": "H.R. 11115",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11115",
+   "billType": "hr",
+   "billNumber": "11115",
+   "title": "Fuel Freedom Act",
+   "motionText": "On Motion to Suspend the Rules and Pass, as Amended",
+   "date": "2026-12-16",
+   "yea": 117,
+   "nay": 301,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 371,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 114,
+     "nay": 97,
+     "other": 6
+    },
+    "Democratic": {
+     "yea": 3,
+     "nay": 203,
+     "other": 7
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0372": {
+   "bill": "H.J.Res. 152",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152",
+   "billType": "hjres",
+   "billNumber": "152",
+   "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-16",
+   "yea": 250,
+   "nay": 173,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 372,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 215,
+     "nay": 0,
+     "other": 3
+    },
+    "Democratic": {
+     "yea": 34,
+     "nay": 173,
+     "other": 6
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0373": {
+   "bill": "H.R. 4931",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4931",
+   "billType": "hr",
+   "billNumber": "4931",
+   "title": "To authorize the Secretary of the Interior to extend certain leases within units of the National Park System without opening the lease to bidding",
+   "motionText": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "date": "2026-12-16",
+   "yea": 216,
+   "nay": 208,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 373,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 211,
+     "nay": 4,
+     "other": 3
+    },
+    "Democratic": {
+     "yea": 5,
+     "nay": 203,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 1,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0374": {
+   "bill": "H.R. 11346",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11346",
+   "billType": "hr",
+   "billNumber": "11346",
+   "title": "D.C. Violent Crime Accountability Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-16",
+   "yea": 217,
+   "nay": 206,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 374,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 210,
+     "nay": 4,
+     "other": 4
+    },
+    "Democratic": {
+     "yea": 6,
+     "nay": 202,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0375": {
+   "bill": "S. 6019",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
+   "billType": "s",
+   "billNumber": "6019",
+   "title": "James T. Woods Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-16",
+   "yea": 423,
+   "nay": 0,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 375,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 214,
+     "nay": 0,
+     "other": 4
+    },
+    "Democratic": {
+     "yea": 208,
+     "nay": 0,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0376": {
+   "bill": "H.Res. 1704",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1704",
+   "billType": "hres",
+   "billNumber": "1704",
+   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments",
+   "motionText": "On Motion to Suspend the Rules and Agree",
+   "date": "2026-12-16",
+   "yea": 408,
+   "nay": 15,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 376,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 200,
+     "nay": 14,
+     "other": 3
+    },
+    "Democratic": {
+     "yea": 207,
+     "nay": 1,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0377": {
+   "bill": "H.R. 7273",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+   "billType": "hr",
+   "billNumber": "7273",
+   "title": "NASA Authorization Act",
+   "motionText": "On Motion to Suspend the Rules and Pass, as Amended",
+   "date": "2026-12-16",
+   "yea": 413,
+   "nay": 10,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 377,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 205,
+     "nay": 10,
+     "other": 3
+    },
+    "Democratic": {
+     "yea": 207,
+     "nay": 0,
+     "other": 6
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0378": {
+   "bill": "H.R. 9237",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+   "billType": "hr",
+   "billNumber": "9237",
+   "title": "Take Care of America’s Veterans Act",
+   "motionText": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "date": "2026-12-16",
+   "yea": 372,
+   "nay": 51,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 378,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 209,
+     "nay": 5,
+     "other": 4
+    },
+    "Democratic": {
+     "yea": 162,
+     "nay": 46,
+     "other": 5
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0379": {
+   "bill": "H.R. 185",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+   "billType": "hr",
+   "billNumber": "185",
+   "title": "Epstein Files Transparency Act II",
+   "motionText": "Passage, Objections of the President To The Contrary Notwithstanding",
+   "date": "2026-12-17",
+   "yea": 415,
+   "nay": 5,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 379,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 204,
+     "nay": 5,
+     "other": 9
+    },
+    "Democratic": {
+     "yea": 210,
+     "nay": 0,
+     "other": 3
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
+  },
+  "H2026_0380": {
+   "bill": "H.R. 8730",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+   "billType": "hr",
+   "billNumber": "8730",
+   "title": "Connected Vehicle Security Act",
+   "motionText": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+   "date": "2026-12-17",
+   "yea": 405,
+   "nay": 7,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 380,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 204,
+     "nay": 4,
+     "other": 10
+    },
+    "Democratic": {
+     "yea": 200,
+     "nay": 3,
+     "other": 10
+    },
+    "Independent": {
+     "yea": 1,
+     "nay": 0,
+     "other": 0
+    }
+   }
   }
  },
  "memberVotes": {
@@ -61299,6 +63314,142 @@
    {
     "voteId": "S119_2_00306",
     "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00307",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00308",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00309",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00310",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00311",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00312",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00313",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00314",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00315",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00316",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00317",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00318",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00319",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00320",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00321",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00322",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00323",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00324",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00325",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00326",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00327",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00328",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00329",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00330",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00331",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00332",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00333",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00334",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00335",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00336",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00337",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00338",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00339",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00340",
+    "vote": "Nay"
    }
   ],
   "W000790": [
@@ -65161,6 +67312,142 @@
    {
     "voteId": "S119_2_00306",
     "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00307",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00308",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00309",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00310",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00311",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00312",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00313",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00314",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00315",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00316",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00317",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00318",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00319",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00320",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00321",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00322",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00323",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "S119_2_00324",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00325",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00326",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00327",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00328",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00329",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00330",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00331",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00332",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00333",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "S119_2_00334",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00335",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00336",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00337",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00338",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00339",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "S119_2_00340",
+    "vote": "Nay"
    }
   ],
   "A000372": [
@@ -68030,6 +70317,106 @@
    },
    {
     "voteId": "H2026_0355",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
     "vote": "Yea"
    }
   ],
@@ -70901,6 +73288,106 @@
    {
     "voteId": "H2026_0355",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
+    "vote": "Yea"
    }
   ],
   "C001103": [
@@ -73770,6 +76257,106 @@
    },
    {
     "voteId": "H2026_0355",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
     "vote": "Yea"
    }
   ],
@@ -76641,6 +79228,106 @@
    {
     "voteId": "H2026_0355",
     "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
+    "vote": "Yea"
    }
   ],
   "C001129": [
@@ -79510,6 +82197,106 @@
    },
    {
     "voteId": "H2026_0355",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
     "vote": "Yea"
    }
   ],
@@ -83831,6 +86618,106 @@
    {
     "voteId": "H2026_0355",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
+    "vote": "Yea"
    }
   ],
   "J000288": [
@@ -86700,6 +89587,106 @@
    },
    {
     "voteId": "H2026_0355",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
     "vote": "Yea"
    }
   ],
@@ -89571,6 +92558,106 @@
    {
     "voteId": "H2026_0355",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
+    "vote": "Yea"
    }
   ],
   "M001208": [
@@ -92441,6 +95528,106 @@
    {
     "voteId": "H2026_0355",
     "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
+    "vote": "Yea"
    }
   ],
   "M001218": [
@@ -95311,6 +98498,106 @@
    {
     "voteId": "H2026_0355",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
+    "vote": "Yea"
    }
   ],
   "S001189": [
@@ -98180,6 +101467,106 @@
    },
    {
     "voteId": "H2026_0355",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
     "vote": "Yea"
    }
   ],
@@ -103025,6 +106412,106 @@
    {
     "voteId": "H2026_0355",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
+    "vote": "Yea"
    }
   ],
   "F000485": [
@@ -104011,6 +107498,106 @@
    {
     "voteId": "H2026_0355",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
+    "vote": "Yea"
    }
   ],
   "B001328": [
@@ -104292,6 +107879,106 @@
    },
    {
     "voteId": "H2026_0355",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0356",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0357",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0358",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0359",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0360",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0361",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0362",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0363",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0364",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0365",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0366",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0367",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0368",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0369",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0370",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0371",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0372",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0373",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0374",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0375",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0376",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0377",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0378",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0379",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0380",
     "vote": "Yea"
    }
   ]
