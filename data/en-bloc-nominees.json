@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-25T18:59:10.954363+00:00",
+  "generatedAt": "2026-12-20T15:09:23.950953+00:00",
   "source": "Senate.gov roll-call XML, one <document> per nomination",
   "congress": 119,
-  "count": 894,
+  "count": 1100,
   "schemaVersion": "1.0.0"
  },
  "nominees": [
@@ -7158,6 +7158,1654 @@
    "state": "Virginia",
    "position": "Deputy Secretary of the Treasury",
    "title": "Francis Brooke, of Virginia, to be Deputy Secretary of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN937-3",
+   "name": "Sean Kaufman",
+   "state": "Georgia",
+   "position": "Assistant Secretary for Preparedness and Response, Department of Health and Human Services",
+   "title": "Sean Kaufman, of Georgia, to be Assistant Secretary for Preparedness and Response, Department of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN730-20",
+   "name": "Irving Dennis",
+   "state": "Ohio",
+   "position": "Chief Financial Officer, Department of Housing and Urban Development",
+   "title": "Irving Dennis, of Ohio, to be Chief Financial Officer, Department of Housing and Urban Development"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1079",
+   "name": "Brian Johnson",
+   "state": "Ohio",
+   "position": "Director, Bureau of Consumer Financial Protection for a term of five years",
+   "title": "Brian Johnson, of Ohio, to be Director, Bureau of Consumer Financial Protection for a term of five years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1181-2",
+   "name": "John Peter Cronan",
+   "state": "New York",
+   "position": "a Member of the United States Sentencing Commission for a term expiring October 31, 2029",
+   "title": "John Peter Cronan, of New York, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2029"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1181-5",
+   "name": "Jason Manion",
+   "state": "Ohio",
+   "position": "a Member of the United States Sentencing Commission for a term expiring October 31, 2029",
+   "title": "Jason Manion, of Ohio, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2029"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1272-9",
+   "name": "Claire McCusker Murray",
+   "state": "Maryland",
+   "position": "a Member of the United States Sentencing Commission for a term expiring October 31, 2031",
+   "title": "Claire McCusker Murray, of Maryland, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2031"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1272-14",
+   "name": "Luis Felipe Restrepo",
+   "state": "Pennsylvania",
+   "position": "a Member of the United States Sentencing Commission for a term expiring October 31, 2031",
+   "title": "Luis Felipe Restrepo, of Pennsylvania, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2031"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1201-5",
+   "name": "Joy Lynne Pittman Thorp",
+   "state": "Oklahoma",
+   "position": "United States Attorney for the Eastern District of Oklahoma for the term of four years",
+   "title": "Joy Lynne Pittman Thorp, of Oklahoma, to be United States Attorney for the Eastern District of Oklahoma for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-38",
+   "name": "Steven Weinhoeft",
+   "state": "Illinois",
+   "position": "United States Attorney for the Southern District of Illinois for the term of four years",
+   "title": "Steven Weinhoeft, of Illinois, to be United States Attorney for the Southern District of Illinois for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1201-3",
+   "name": "William Gerald Hardy",
+   "state": "Alabama",
+   "position": "United States Marshal for the Northern District of Alabama for the term of four years",
+   "title": "William Gerald Hardy, of Alabama, to be United States Marshal for the Northern District of Alabama for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-20",
+   "name": "Philip Lewis III",
+   "state": "Pennsylvania",
+   "position": "United States Marshal for the Middle District of Pennsylvania for the term of four years",
+   "title": "Philip Lewis III, of Pennsylvania, to be United States Marshal for the Middle District of Pennsylvania for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-32",
+   "name": "Seth Reister",
+   "state": "Florida",
+   "position": "United States Marshal for the Northern District of Florida for the term of four years",
+   "title": "Seth Reister, of Florida, to be United States Marshal for the Northern District of Florida for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1201-7",
+   "name": "Jurgen Ryan Soekhoe",
+   "state": "District of Columbia",
+   "position": "United States Marshal for the District of Columbia for the term of four years",
+   "title": "Jurgen Ryan Soekhoe, of the District of Columbia, to be United States Marshal for the District of Columbia for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-5",
+   "name": "Ge Bai",
+   "state": "Virginia",
+   "position": "an Assistant Secretary of Health and Human Services",
+   "title": "Ge Bai, of Virginia, to be an Assistant Secretary of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1098-3",
+   "name": "James Gadwood",
+   "state": "Maryland",
+   "position": "Chief Counsel for the Internal Revenue Service and an Assistant General Counsel in the Department of the Treasury",
+   "title": "James Gadwood, of Maryland, to be Chief Counsel for the Internal Revenue Service and an Assistant General Counsel in the Department of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1128",
+   "name": "Andrew A. De Mello",
+   "state": "Virginia",
+   "position": "a Judge of the United States Tax Court for a term of fifteen years",
+   "title": "Andrew A. De Mello, of Virginia, to be a Judge of the United States Tax Court for a term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1179",
+   "name": "Gerard Klomp",
+   "state": "Utah",
+   "position": "Deputy Secretary of Health and Human Services",
+   "title": "Gerard Klomp, of Utah, to be Deputy Secretary of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN961-8",
+   "name": "Douglas Ralph",
+   "state": "Kentucky",
+   "position": "a Member of the National Mediation Board for a term expiring July 1, 2028",
+   "title": "Douglas Ralph, of Kentucky, to be a Member of the National Mediation Board for a term expiring July 1, 2028"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN963",
+   "name": "Nicole Saphier",
+   "state": "New Jersey",
+   "position": "Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years",
+   "title": "Nicole Saphier, of New Jersey, to be Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1180-3",
+   "name": "Timothy Westlake",
+   "state": "Wisconsin",
+   "position": "Assistant Secretary for Mental Health and Substance Use, Department of Health and Human Services",
+   "title": "Timothy Westlake, of Wisconsin, to be Assistant Secretary for Mental Health and Substance Use, Department of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-10",
+   "name": "Mary Lazare",
+   "state": "Florida",
+   "position": "Assistant Secretary for Aging, Department of Health and Human Services",
+   "title": "Mary Lazare, of Florida, to be Assistant Secretary for Aging, Department of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-20",
+   "name": "Loren E. Sweatt",
+   "state": "Virginia",
+   "position": "a Member of the National Mediation Board for a term expiring July 1, 2029",
+   "title": "Loren E. Sweatt, of Virginia, to be a Member of the National Mediation Board for a term expiring July 1, 2029"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN730-35",
+   "name": "Jeffrey Kaufmann",
+   "state": "Iowa",
+   "position": "a Member of the Board of Directors of the Federal Agricultural Mortgage Corporation",
+   "title": "Jeffrey Kaufmann, of Iowa, to be a Member of the Board of Directors of the Federal Agricultural Mortgage Corporation"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1098-1",
+   "name": "Carl Bednarski",
+   "state": "Michigan",
+   "position": "a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2028",
+   "title": "Carl Bednarski, of Michigan, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2028"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1365-1",
+   "name": "Carl Bednarski",
+   "state": "Michigan",
+   "position": "a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2034",
+   "title": "Carl Bednarski, of Michigan, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2034"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1365-2",
+   "name": "John Grunewald II",
+   "state": "Oklahoma",
+   "position": "a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2032",
+   "title": "John Grunewald II, of Oklahoma, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2032"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1365-3",
+   "name": "James Russell Middleton",
+   "state": "Virginia",
+   "position": "a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring October 13, 2030",
+   "title": "James Russell Middleton, of Virginia, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring October 13, 2030"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1367-4",
+   "name": "Gregory Ibach",
+   "state": "Nebraska",
+   "position": "Under Secretary of Agriculture for Trade and Foreign Agricultural Affairs",
+   "title": "Gregory Ibach, of Nebraska, to be Under Secretary of Agriculture for Trade and Foreign Agricultural Affairs"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN937-4",
+   "name": "Jeffrey Ledbetter",
+   "state": "Virginia",
+   "position": "Inspector General, Department of Housing and Urban Development",
+   "title": "Jeffrey Ledbetter, of Virginia, to be Inspector General, Department of Housing and Urban Development"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-10",
+   "name": "Stephen Husk",
+   "state": "Virginia",
+   "position": "a Commissioner of the United States Parole Commission for a term of six years",
+   "title": "Stephen Husk, of Virginia, to be a Commissioner of the United States Parole Commission for a term of six years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-14",
+   "name": "Samuel King Lee",
+   "state": "Tennessee",
+   "position": "United States Attorney for the Eastern District of Tennessee for the term of four years",
+   "title": "Samuel King Lee, of Tennessee, to be United States Attorney for the Eastern District of Tennessee for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1201-6",
+   "name": "Gretchen C.F. Shappert",
+   "state": "Virginia",
+   "position": "United States Attorney for the District of Guam and concurrently United States Attorney for the District of the Northern Mariana Islands for the term of four years",
+   "title": "Gretchen C.F. Shappert, of Virginia, to be United States Attorney for the District of Guam and concurrently United States Attorney for the District of the Northern Mariana Islands for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-37",
+   "name": "Robert Troester",
+   "state": "Oklahoma",
+   "position": "United States Attorney for the Western District of Oklahoma for the term of four years",
+   "title": "Robert Troester, of Oklahoma, to be United States Attorney for the Western District of Oklahoma for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1367-1",
+   "name": "Reid McAlister Creswell",
+   "state": "South Carolina",
+   "position": "United States Marshal for the District of South Carolina for the term of four years",
+   "title": "Reid McAlister Creswell, of South Carolina, to be United States Marshal for the District of South Carolina for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1367-2",
+   "name": "James Christopher Edge",
+   "state": "North Carolina",
+   "position": "United States Marshal for the Western District of North Carolina for the term of four years",
+   "title": "James Christopher Edge, of North Carolina, to be United States Marshal for the Western District of North Carolina for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-11",
+   "name": "Christopher Walter Inabinett",
+   "state": "Alabama",
+   "position": "United States Marshal for the Middle District of Alabama for the term of four years",
+   "title": "Christopher Walter Inabinett, of Alabama, to be United States Marshal for the Middle District of Alabama for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1367-5",
+   "name": "James Richard Jackson",
+   "state": "Texas",
+   "position": "United States Marshal for the Eastern District of Texas for the term of four years",
+   "title": "James Richard Jackson, of Texas, to be United States Marshal for the Eastern District of Texas for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-1",
+   "name": "Mark Abreu",
+   "state": "Florida",
+   "position": "Ambassador to the Republic of El Salvador",
+   "title": "Mark Abreu, of Florida, to be Ambassador to the Republic of El Salvador"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-13",
+   "name": "William Grayson",
+   "state": "California",
+   "position": "Ambassador to the Republic of Indonesia",
+   "title": "William Grayson, of California, to be Ambassador to the Republic of Indonesia"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-14",
+   "name": "Douglas Holder",
+   "state": "Florida",
+   "position": "Ambassador to the Republic of Bulgaria",
+   "title": "Douglas Holder, of Florida, to be Ambassador to the Republic of Bulgaria"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-16",
+   "name": "Ronald Johnson",
+   "state": "Massachusetts",
+   "position": "Ambassador to Bosnia and Herzegovina",
+   "title": "Ronald Johnson, of Massachusetts, to be Ambassador to Bosnia and Herzegovina"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-19",
+   "name": "Paul Kalmbach",
+   "state": "Ohio",
+   "position": "Ambassador to the Republic of Paraguay",
+   "title": "Paul Kalmbach, of Ohio, to be Ambassador to the Republic of Paraguay"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-23",
+   "name": "Peter McCoy",
+   "state": "South Carolina",
+   "position": "Ambassador to Montenegro",
+   "title": "Peter McCoy, of South Carolina, to be Ambassador to Montenegro"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-27",
+   "name": "Keith Noreika",
+   "state": "Pennsylvania",
+   "position": "Ambassador to the Republic of Lithuania",
+   "title": "Keith Noreika, of Pennsylvania, to be Ambassador to the Republic of Lithuania"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-28",
+   "name": "Nick Oberheiden",
+   "state": "Texas",
+   "position": "Ambassador to the Arab Republic of Egypt",
+   "title": "Nick Oberheiden, of Texas, to be Ambassador to the Arab Republic of Egypt"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-33",
+   "name": "Peter Snyder",
+   "state": "Virginia",
+   "position": "Ambassador to the Republic of Ecuador",
+   "title": "Peter Snyder, of Virginia, to be Ambassador to the Republic of Ecuador"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-40",
+   "name": "Michael Young",
+   "state": "Utah",
+   "position": "Ambassador to the Republic of Serbia",
+   "title": "Michael Young, of Utah, to be Ambassador to the Republic of Serbia"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1201-2",
+   "name": "Nicholas Checker",
+   "state": "Wisconsin",
+   "position": "Ambassador to the Republic of Rwanda",
+   "title": "Nicholas Checker, of Wisconsin, to be Ambassador to the Republic of Rwanda"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-2",
+   "name": "Justin Bytheway",
+   "state": "Utah",
+   "position": "Ambassador to the Kingdom of Tonga",
+   "title": "Justin Bytheway, of Utah, to be Ambassador to the Kingdom of Tonga"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-3",
+   "name": "Marc Dillard",
+   "state": "Virginia",
+   "position": "Ambassador to the Republic of Madagascar, and to serve concurrently and without additional compensation as Ambassador to the Union of the Comoros",
+   "title": "Marc Dillard, of Virginia, to be Ambassador to the Republic of Madagascar, and to serve concurrently and without additional compensation as Ambassador to the Union of the Comoros"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-5",
+   "name": "William Flens",
+   "state": "District of Columbia",
+   "position": "Ambassador to the Republic of Chad",
+   "title": "William Flens, of the District of Columbia, to be Ambassador to the Republic of Chad"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-11",
+   "name": "Jessica Long",
+   "state": "Virginia",
+   "position": "Ambassador to the Islamic Republic of Mauritania",
+   "title": "Jessica Long, of Virginia, to be Ambassador to the Islamic Republic of Mauritania"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-14",
+   "name": "Julia Nesheiwat",
+   "state": "Florida",
+   "position": "Ambassador-at-Large for the Arctic",
+   "title": "Julia Nesheiwat, of Florida, to be Ambassador-at-Large for the Arctic"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-6",
+   "name": "Kimberly Greenwood",
+   "state": "Tennessee",
+   "position": "Ambassador to Barbados, and to serve concurrently and without additional compensation as Ambassador to the Federation of Saint Kitts and Nevis, Saint Lucia, Antigua and Barbuda, the Commonwealth of Dominica, Grenada, and Saint Vincent and the Grenadines",
+   "title": "Kimberly Greenwood, of Tennessee, to be Ambassador to Barbados, and to serve concurrently and without additional compensation as Ambassador to the Federation of Saint Kitts and Nevis, Saint Lucia, Antigua and Barbuda, the Commonwealth of Dominica, Grenada, and Saint Vincent and the Grenadines"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-16",
+   "name": "Junaid Munir",
+   "state": "Michigan",
+   "position": "Ambassador to the Republic of Djibouti",
+   "title": "Junaid Munir, of Michigan, to be Ambassador to the Republic of Djibouti"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-24",
+   "name": "Paul Watzlavick",
+   "state": "Texas",
+   "position": "Ambassador to the Republic of Suriname",
+   "title": "Paul Watzlavick, of Texas, to be Ambassador to the Republic of Suriname"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1366-2",
+   "name": "Dino LaVerghetta",
+   "state": "Virginia",
+   "position": "Ambassador to the State of Kuwait",
+   "title": "Dino LaVerghetta, of Virginia, to be Ambassador to the State of Kuwait"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-1",
+   "name": "Leslie Becera",
+   "state": "Virginia",
+   "position": "an Assistant Secretary of Transportation",
+   "title": "Leslie Becera, of Virginia, to be an Assistant Secretary of Transportation"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-4",
+   "name": "Michael Doyle",
+   "state": "Pennsylvania",
+   "position": "a Member of the Occupational Safety and Health Review Commission for a term expiring April 27, 2031",
+   "title": "Michael Doyle, of Pennsylvania, to be a Member of the Occupational Safety and Health Review Commission for a term expiring April 27, 2031"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-5",
+   "name": "Catherine Eschbach",
+   "state": "Texas",
+   "position": "General Counsel of the Equal Employment Opportunity Commission for a term of four years",
+   "title": "Catherine Eschbach, of Texas, to be General Counsel of the Equal Employment Opportunity Commission for a term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1366-5",
+   "name": "Justin Schwab",
+   "state": "District of Columbia",
+   "position": "an Assistant Administrator of the Environmental Protection Agency",
+   "title": "Justin Schwab, of the District of Columbia, to be an Assistant Administrator of the Environmental Protection Agency"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-3",
+   "name": "Francis Browne",
+   "state": "District of Columbia",
+   "position": "an Under Secretary of the Treasury",
+   "title": "Francis Browne, of the District of Columbia, to be an Under Secretary of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-21",
+   "name": "Robert Stebbins",
+   "state": "New York",
+   "position": "General Counsel for the Department of the Treasury",
+   "title": "Robert Stebbins, of New York, to be General Counsel for the Department of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN901-9",
+   "name": "Michael Tierney",
+   "state": "Pennsylvania",
+   "position": "an Assistant Secretary of Veterans Affairs (Office of Accountability and Whistleblower Protection)",
+   "title": "Michael Tierney, of Pennsylvania, to be an Assistant Secretary of Veterans Affairs (Office of Accountability and Whistleblower Protection)"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN931-7",
+   "name": "Gary Shatswell",
+   "state": "Washington",
+   "position": "an Assistant Secretary of Veterans Affairs (Information and Technology)",
+   "title": "Gary Shatswell, of Washington, to be an Assistant Secretary of Veterans Affairs (Information and Technology)"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1022-21",
+   "name": "Maria Lopez",
+   "state": "Florida",
+   "position": "Chairman of the Board of Veterans' Appeals for a term of six years",
+   "title": "Maria Lopez, of Florida, to be Chairman of the Board of Veterans' Appeals for a term of six years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1181-3",
+   "name": "Robert R. Fleck",
+   "state": "Pennsylvania",
+   "position": "a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years",
+   "title": "Robert R. Fleck, of Pennsylvania, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1181-4",
+   "name": "David M. Jones",
+   "state": "Virginia",
+   "position": "a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years",
+   "title": "David M. Jones, of Virginia, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1181-6",
+   "name": "Daniel F. Rendleman",
+   "state": "Illinois",
+   "position": "a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years",
+   "title": "Daniel F. Rendleman, of Illinois, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1272-12",
+   "name": "James Lewis Quinn",
+   "state": "Virginia",
+   "position": "a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years",
+   "title": "James Lewis Quinn, of Virginia, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1180-2",
+   "name": "David Slade",
+   "state": "Florida",
+   "position": "First Vice President of the Export-Import Bank of the United States for a term expiring January 20, 2029",
+   "title": "David Slade, of Florida, to be First Vice President of the Export-Import Bank of the United States for a term expiring January 20, 2029"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-16",
+   "name": "Michael Rigas",
+   "state": "Virginia",
+   "position": "a Member of the Board of Directors of the Export-Import Bank of the United States for the remainder of the term expiring January 20, 2027",
+   "title": "Michael Rigas, of Virginia, to be a Member of the Board of Directors of the Export-Import Bank of the United States for the remainder of the term expiring January 20, 2027"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1255-17",
+   "name": "Michael Rigas",
+   "state": "Virginia",
+   "position": "a Member of the Board of Directors of the Export-Import Bank of the United States for a term expiring January 20, 2031",
+   "title": "Michael Rigas, of Virginia, to be a Member of the Board of Directors of the Export-Import Bank of the United States for a term expiring January 20, 2031"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-12",
+   "name": "Matthew Jones",
+   "state": "Virginia",
+   "position": "an Assistant Secretary of Housing and Urban Development",
+   "title": "Matthew Jones, of Virginia, to be an Assistant Secretary of Housing and Urban Development"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-25",
+   "name": "Jeremy Wiggins",
+   "state": "District of Columbia",
+   "position": "an Assistant Secretary of the Treasury",
+   "title": "Jeremy Wiggins, of the District of Columbia, to be an Assistant Secretary of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1489-1",
+   "name": "Nathan Anonick",
+   "state": "Virginia",
+   "position": "a Commissioner of the Commodity Futures Trading Commission for a term expiring June 19, 2031",
+   "title": "Nathan Anonick, of Virginia, to be a Commissioner of the Commodity Futures Trading Commission for a term expiring June 19, 2031"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1489-4",
+   "name": "Matthew Rowland",
+   "state": "District of Columbia",
+   "position": "a Commissioner of the Commodity Futures Trading Commission for the remainder of the term expiring April 13, 2028",
+   "title": "Matthew Rowland, of the District of Columbia, to be a Commissioner of the Commodity Futures Trading Commission for the remainder of the term expiring April 13, 2028"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-7",
+   "name": "Austin Holmes",
+   "state": "Florida",
+   "position": "Ambassador to the Republic of Haiti",
+   "title": "Austin Holmes, of Florida, to be Ambassador to the Republic of Haiti"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-13",
+   "name": "Devin Kennington",
+   "state": "California",
+   "position": "Ambassador to the Federal Republic of Somalia",
+   "title": "Devin Kennington, of California, to be Ambassador to the Federal Republic of Somalia"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-15",
+   "name": "Jane Lynch",
+   "state": "North Carolina",
+   "position": "Ambassador at Large for International Religious Freedom",
+   "title": "Jane Lynch, of North Carolina, to be Ambassador at Large for International Religious Freedom"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-18",
+   "name": "Asa Pitt",
+   "state": "District of Columbia",
+   "position": "United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador",
+   "title": "Asa Pitt, of the District of Columbia, to be United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN730-7",
+   "name": "Scott Bessent",
+   "state": "South Carolina",
+   "position": "United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years",
+   "title": "Scott Bessent, of South Carolina, to be United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-8",
+   "name": "Elliott Hulse",
+   "state": "California",
+   "position": "Chief Executive Officer, Millennium Challenge Corporation",
+   "title": "Elliott Hulse, of California, to be Chief Executive Officer, Millennium Challenge Corporation"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1430-3",
+   "name": "Toby Deen",
+   "state": "Colorado",
+   "position": "an Assistant Secretary of Energy (Hydrocarbons and Geothermal Energy)",
+   "title": "Toby Deen, of Colorado, to be an Assistant Secretary of Energy (Hydrocarbons and Geothermal Energy)"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1367-6",
+   "name": "Scott Krueger",
+   "state": "Indiana",
+   "position": "United States Marshal for the Northern District of Indiana for the term of four years",
+   "title": "Scott Krueger, of Indiana, to be United States Marshal for the Northern District of Indiana for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN806-10",
+   "name": "Ashley Stow",
+   "state": "Texas",
+   "position": "a Member of the Federal Election Commission for a term expiring April 30, 2029",
+   "title": "Ashley Stow, of Texas, to be a Member of the Federal Election Commission for a term expiring April 30, 2029"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN806-11",
+   "name": "Andrew Woodson",
+   "state": "Virginia",
+   "position": "a Member of the Federal Election Commission for a term expiring April 30, 2031",
+   "title": "Andrew Woodson, of Virginia, to be a Member of the Federal Election Commission for a term expiring April 30, 2031"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1180-1",
+   "name": "Maria D'Avanzo",
+   "state": "New York",
+   "position": "Inspector General, General Services Administration",
+   "title": "Maria D'Avanzo, of New York, to be Inspector General, General Services Administration"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1366-4",
+   "name": "Mark Priebe",
+   "state": "Virginia",
+   "position": "Inspector General, Department of Education",
+   "title": "Mark Priebe, of Virginia, to be Inspector General, Department of Education"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1367-7",
+   "name": "Robert Steinau",
+   "state": "Maryland",
+   "position": "Inspector General, National Aeronautics and Space Administration",
+   "title": "Robert Steinau, of Maryland, to be Inspector General, National Aeronautics and Space Administration"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1429-3",
+   "name": "Fernando Campoamor-Sanchez",
+   "state": "District of Columbia",
+   "position": "an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years",
+   "title": "Fernando Campoamor-Sanchez, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1429-4",
+   "name": "Roman Marian Chaban",
+   "state": "District of Columbia",
+   "position": "an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years",
+   "title": "Roman Marian Chaban, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1429-6",
+   "name": "Eric Sebastian Glover",
+   "state": "District of Columbia",
+   "position": "an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years",
+   "title": "Eric Sebastian Glover, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1477",
+   "name": "Bernard Michael Desrosiers",
+   "state": "District of Columbia",
+   "position": "an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years",
+   "title": "Bernard Michael Desrosiers, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1479-1",
+   "name": "Mark Aesch",
+   "state": "Florida",
+   "position": "Federal Transit Administrator",
+   "title": "Mark Aesch, of Florida, to be Federal Transit Administrator"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1479-6",
+   "name": "Hugo Dante, Jr.",
+   "state": "Alabama",
+   "position": "Director, Office of Financial Research, Department of the Treasury, for a term of six years",
+   "title": "Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, Department of the Treasury, for a term of six years"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1479-10",
+   "name": "Rebekah Jurata",
+   "state": "California",
+   "position": "an Assistant Secretary of the Treasury",
+   "title": "Rebekah Jurata, of California, to be an Assistant Secretary of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1489-2",
+   "name": "Kristin N. Johnson",
+   "state": "Michigan",
+   "position": "a Member of the Securities and Exchange Commission for a term expiring June 5, 2029",
+   "title": "Kristin N. Johnson, of Michigan, to be a Member of the Securities and Exchange Commission for a term expiring June 5, 2029"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1489-3",
+   "name": "Steven Levine",
+   "state": "Maryland",
+   "position": "a Member of the Securities and Exchange Commission for a term expiring June 5, 2030",
+   "title": "Steven Levine, of Maryland, to be a Member of the Securities and Exchange Commission for a term expiring June 5, 2030"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1479-13",
+   "name": "Joseph Weirsky",
+   "state": "Virginia",
+   "position": "Director of the National Counterterrorism Center, Office of the Director of National Intelligence",
+   "title": "Joseph Weirsky, of Virginia, to be Director of the National Counterterrorism Center, Office of the Director of National Intelligence"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1273-2",
+   "name": "Richard Breckenridge",
+   "state": "New Hampshire",
+   "position": "an Assistant Secretary of the Navy",
+   "title": "Richard Breckenridge, of New Hampshire, to be an Assistant Secretary of the Navy"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1430-8",
+   "name": "Arthur Miller",
+   "state": "District of Columbia",
+   "position": "an Assistant Secretary of the Navy",
+   "title": "Arthur Miller, of the District of Columbia, to be an Assistant Secretary of the Navy"
+  },
+  {
+   "voteId": "S119_2_00328",
+   "pn": "PN1479-14",
+   "name": "Daniel Zimmerman",
+   "state": "North Carolina",
+   "position": "an Assistant Secretary of Defense",
+   "title": "Daniel Zimmerman, of North Carolina, to be an Assistant Secretary of Defense"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN937-3",
+   "name": "Sean Kaufman",
+   "state": "Georgia",
+   "position": "Assistant Secretary for Preparedness and Response, Department of Health and Human Services",
+   "title": "Sean Kaufman, of Georgia, to be Assistant Secretary for Preparedness and Response, Department of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN730-20",
+   "name": "Irving Dennis",
+   "state": "Ohio",
+   "position": "Chief Financial Officer, Department of Housing and Urban Development",
+   "title": "Irving Dennis, of Ohio, to be Chief Financial Officer, Department of Housing and Urban Development"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1079",
+   "name": "Brian Johnson",
+   "state": "Ohio",
+   "position": "Director, Bureau of Consumer Financial Protection for a term of five years",
+   "title": "Brian Johnson, of Ohio, to be Director, Bureau of Consumer Financial Protection for a term of five years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1181-2",
+   "name": "John Peter Cronan",
+   "state": "New York",
+   "position": "a Member of the United States Sentencing Commission for a term expiring October 31, 2029",
+   "title": "John Peter Cronan, of New York, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2029"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1181-5",
+   "name": "Jason Manion",
+   "state": "Ohio",
+   "position": "a Member of the United States Sentencing Commission for a term expiring October 31, 2029",
+   "title": "Jason Manion, of Ohio, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2029"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1272-9",
+   "name": "Claire McCusker Murray",
+   "state": "Maryland",
+   "position": "a Member of the United States Sentencing Commission for a term expiring October 31, 2031",
+   "title": "Claire McCusker Murray, of Maryland, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2031"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1272-14",
+   "name": "Luis Felipe Restrepo",
+   "state": "Pennsylvania",
+   "position": "a Member of the United States Sentencing Commission for a term expiring October 31, 2031",
+   "title": "Luis Felipe Restrepo, of Pennsylvania, to be a Member of the United States Sentencing Commission for a term expiring October 31, 2031"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1201-5",
+   "name": "Joy Lynne Pittman Thorp",
+   "state": "Oklahoma",
+   "position": "United States Attorney for the Eastern District of Oklahoma for the term of four years",
+   "title": "Joy Lynne Pittman Thorp, of Oklahoma, to be United States Attorney for the Eastern District of Oklahoma for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-38",
+   "name": "Steven Weinhoeft",
+   "state": "Illinois",
+   "position": "United States Attorney for the Southern District of Illinois for the term of four years",
+   "title": "Steven Weinhoeft, of Illinois, to be United States Attorney for the Southern District of Illinois for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1201-3",
+   "name": "William Gerald Hardy",
+   "state": "Alabama",
+   "position": "United States Marshal for the Northern District of Alabama for the term of four years",
+   "title": "William Gerald Hardy, of Alabama, to be United States Marshal for the Northern District of Alabama for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-20",
+   "name": "Philip Lewis III",
+   "state": "Pennsylvania",
+   "position": "United States Marshal for the Middle District of Pennsylvania for the term of four years",
+   "title": "Philip Lewis III, of Pennsylvania, to be United States Marshal for the Middle District of Pennsylvania for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-32",
+   "name": "Seth Reister",
+   "state": "Florida",
+   "position": "United States Marshal for the Northern District of Florida for the term of four years",
+   "title": "Seth Reister, of Florida, to be United States Marshal for the Northern District of Florida for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1201-7",
+   "name": "Jurgen Ryan Soekhoe",
+   "state": "District of Columbia",
+   "position": "United States Marshal for the District of Columbia for the term of four years",
+   "title": "Jurgen Ryan Soekhoe, of the District of Columbia, to be United States Marshal for the District of Columbia for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-5",
+   "name": "Ge Bai",
+   "state": "Virginia",
+   "position": "an Assistant Secretary of Health and Human Services",
+   "title": "Ge Bai, of Virginia, to be an Assistant Secretary of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1098-3",
+   "name": "James Gadwood",
+   "state": "Maryland",
+   "position": "Chief Counsel for the Internal Revenue Service and an Assistant General Counsel in the Department of the Treasury",
+   "title": "James Gadwood, of Maryland, to be Chief Counsel for the Internal Revenue Service and an Assistant General Counsel in the Department of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1128",
+   "name": "Andrew A. De Mello",
+   "state": "Virginia",
+   "position": "a Judge of the United States Tax Court for a term of fifteen years",
+   "title": "Andrew A. De Mello, of Virginia, to be a Judge of the United States Tax Court for a term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1179",
+   "name": "Gerard Klomp",
+   "state": "Utah",
+   "position": "Deputy Secretary of Health and Human Services",
+   "title": "Gerard Klomp, of Utah, to be Deputy Secretary of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN961-8",
+   "name": "Douglas Ralph",
+   "state": "Kentucky",
+   "position": "a Member of the National Mediation Board for a term expiring July 1, 2028",
+   "title": "Douglas Ralph, of Kentucky, to be a Member of the National Mediation Board for a term expiring July 1, 2028"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN963",
+   "name": "Nicole Saphier",
+   "state": "New Jersey",
+   "position": "Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years",
+   "title": "Nicole Saphier, of New Jersey, to be Medical Director in the Regular Corps of the Public Health Service, subject to qualifications therefor as provided by law and regulations, and to be Surgeon General of the Public Health Service for a term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1180-3",
+   "name": "Timothy Westlake",
+   "state": "Wisconsin",
+   "position": "Assistant Secretary for Mental Health and Substance Use, Department of Health and Human Services",
+   "title": "Timothy Westlake, of Wisconsin, to be Assistant Secretary for Mental Health and Substance Use, Department of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-10",
+   "name": "Mary Lazare",
+   "state": "Florida",
+   "position": "Assistant Secretary for Aging, Department of Health and Human Services",
+   "title": "Mary Lazare, of Florida, to be Assistant Secretary for Aging, Department of Health and Human Services"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-20",
+   "name": "Loren E. Sweatt",
+   "state": "Virginia",
+   "position": "a Member of the National Mediation Board for a term expiring July 1, 2029",
+   "title": "Loren E. Sweatt, of Virginia, to be a Member of the National Mediation Board for a term expiring July 1, 2029"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN730-35",
+   "name": "Jeffrey Kaufmann",
+   "state": "Iowa",
+   "position": "a Member of the Board of Directors of the Federal Agricultural Mortgage Corporation",
+   "title": "Jeffrey Kaufmann, of Iowa, to be a Member of the Board of Directors of the Federal Agricultural Mortgage Corporation"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1098-1",
+   "name": "Carl Bednarski",
+   "state": "Michigan",
+   "position": "a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2028",
+   "title": "Carl Bednarski, of Michigan, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2028"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1365-1",
+   "name": "Carl Bednarski",
+   "state": "Michigan",
+   "position": "a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2034",
+   "title": "Carl Bednarski, of Michigan, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2034"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1365-2",
+   "name": "John Grunewald II",
+   "state": "Oklahoma",
+   "position": "a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2032",
+   "title": "John Grunewald II, of Oklahoma, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring May 21, 2032"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1365-3",
+   "name": "James Russell Middleton",
+   "state": "Virginia",
+   "position": "a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring October 13, 2030",
+   "title": "James Russell Middleton, of Virginia, to be a Member of the Farm Credit Administration Board, Farm Credit Administration, for a term expiring October 13, 2030"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1367-4",
+   "name": "Gregory Ibach",
+   "state": "Nebraska",
+   "position": "Under Secretary of Agriculture for Trade and Foreign Agricultural Affairs",
+   "title": "Gregory Ibach, of Nebraska, to be Under Secretary of Agriculture for Trade and Foreign Agricultural Affairs"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN937-4",
+   "name": "Jeffrey Ledbetter",
+   "state": "Virginia",
+   "position": "Inspector General, Department of Housing and Urban Development",
+   "title": "Jeffrey Ledbetter, of Virginia, to be Inspector General, Department of Housing and Urban Development"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-10",
+   "name": "Stephen Husk",
+   "state": "Virginia",
+   "position": "a Commissioner of the United States Parole Commission for a term of six years",
+   "title": "Stephen Husk, of Virginia, to be a Commissioner of the United States Parole Commission for a term of six years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-14",
+   "name": "Samuel King Lee",
+   "state": "Tennessee",
+   "position": "United States Attorney for the Eastern District of Tennessee for the term of four years",
+   "title": "Samuel King Lee, of Tennessee, to be United States Attorney for the Eastern District of Tennessee for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1201-6",
+   "name": "Gretchen C.F. Shappert",
+   "state": "Virginia",
+   "position": "United States Attorney for the District of Guam and concurrently United States Attorney for the District of the Northern Mariana Islands for the term of four years",
+   "title": "Gretchen C.F. Shappert, of Virginia, to be United States Attorney for the District of Guam and concurrently United States Attorney for the District of the Northern Mariana Islands for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-37",
+   "name": "Robert Troester",
+   "state": "Oklahoma",
+   "position": "United States Attorney for the Western District of Oklahoma for the term of four years",
+   "title": "Robert Troester, of Oklahoma, to be United States Attorney for the Western District of Oklahoma for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1367-1",
+   "name": "Reid McAlister Creswell",
+   "state": "South Carolina",
+   "position": "United States Marshal for the District of South Carolina for the term of four years",
+   "title": "Reid McAlister Creswell, of South Carolina, to be United States Marshal for the District of South Carolina for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1367-2",
+   "name": "James Christopher Edge",
+   "state": "North Carolina",
+   "position": "United States Marshal for the Western District of North Carolina for the term of four years",
+   "title": "James Christopher Edge, of North Carolina, to be United States Marshal for the Western District of North Carolina for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-11",
+   "name": "Christopher Walter Inabinett",
+   "state": "Alabama",
+   "position": "United States Marshal for the Middle District of Alabama for the term of four years",
+   "title": "Christopher Walter Inabinett, of Alabama, to be United States Marshal for the Middle District of Alabama for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1367-5",
+   "name": "James Richard Jackson",
+   "state": "Texas",
+   "position": "United States Marshal for the Eastern District of Texas for the term of four years",
+   "title": "James Richard Jackson, of Texas, to be United States Marshal for the Eastern District of Texas for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-1",
+   "name": "Mark Abreu",
+   "state": "Florida",
+   "position": "Ambassador to the Republic of El Salvador",
+   "title": "Mark Abreu, of Florida, to be Ambassador to the Republic of El Salvador"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-13",
+   "name": "William Grayson",
+   "state": "California",
+   "position": "Ambassador to the Republic of Indonesia",
+   "title": "William Grayson, of California, to be Ambassador to the Republic of Indonesia"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-14",
+   "name": "Douglas Holder",
+   "state": "Florida",
+   "position": "Ambassador to the Republic of Bulgaria",
+   "title": "Douglas Holder, of Florida, to be Ambassador to the Republic of Bulgaria"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-16",
+   "name": "Ronald Johnson",
+   "state": "Massachusetts",
+   "position": "Ambassador to Bosnia and Herzegovina",
+   "title": "Ronald Johnson, of Massachusetts, to be Ambassador to Bosnia and Herzegovina"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-19",
+   "name": "Paul Kalmbach",
+   "state": "Ohio",
+   "position": "Ambassador to the Republic of Paraguay",
+   "title": "Paul Kalmbach, of Ohio, to be Ambassador to the Republic of Paraguay"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-23",
+   "name": "Peter McCoy",
+   "state": "South Carolina",
+   "position": "Ambassador to Montenegro",
+   "title": "Peter McCoy, of South Carolina, to be Ambassador to Montenegro"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-27",
+   "name": "Keith Noreika",
+   "state": "Pennsylvania",
+   "position": "Ambassador to the Republic of Lithuania",
+   "title": "Keith Noreika, of Pennsylvania, to be Ambassador to the Republic of Lithuania"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-28",
+   "name": "Nick Oberheiden",
+   "state": "Texas",
+   "position": "Ambassador to the Arab Republic of Egypt",
+   "title": "Nick Oberheiden, of Texas, to be Ambassador to the Arab Republic of Egypt"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-33",
+   "name": "Peter Snyder",
+   "state": "Virginia",
+   "position": "Ambassador to the Republic of Ecuador",
+   "title": "Peter Snyder, of Virginia, to be Ambassador to the Republic of Ecuador"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-40",
+   "name": "Michael Young",
+   "state": "Utah",
+   "position": "Ambassador to the Republic of Serbia",
+   "title": "Michael Young, of Utah, to be Ambassador to the Republic of Serbia"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1201-2",
+   "name": "Nicholas Checker",
+   "state": "Wisconsin",
+   "position": "Ambassador to the Republic of Rwanda",
+   "title": "Nicholas Checker, of Wisconsin, to be Ambassador to the Republic of Rwanda"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-2",
+   "name": "Justin Bytheway",
+   "state": "Utah",
+   "position": "Ambassador to the Kingdom of Tonga",
+   "title": "Justin Bytheway, of Utah, to be Ambassador to the Kingdom of Tonga"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-3",
+   "name": "Marc Dillard",
+   "state": "Virginia",
+   "position": "Ambassador to the Republic of Madagascar, and to serve concurrently and without additional compensation as Ambassador to the Union of the Comoros",
+   "title": "Marc Dillard, of Virginia, to be Ambassador to the Republic of Madagascar, and to serve concurrently and without additional compensation as Ambassador to the Union of the Comoros"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-5",
+   "name": "William Flens",
+   "state": "District of Columbia",
+   "position": "Ambassador to the Republic of Chad",
+   "title": "William Flens, of the District of Columbia, to be Ambassador to the Republic of Chad"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-11",
+   "name": "Jessica Long",
+   "state": "Virginia",
+   "position": "Ambassador to the Islamic Republic of Mauritania",
+   "title": "Jessica Long, of Virginia, to be Ambassador to the Islamic Republic of Mauritania"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-14",
+   "name": "Julia Nesheiwat",
+   "state": "Florida",
+   "position": "Ambassador-at-Large for the Arctic",
+   "title": "Julia Nesheiwat, of Florida, to be Ambassador-at-Large for the Arctic"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-6",
+   "name": "Kimberly Greenwood",
+   "state": "Tennessee",
+   "position": "Ambassador to Barbados, and to serve concurrently and without additional compensation as Ambassador to the Federation of Saint Kitts and Nevis, Saint Lucia, Antigua and Barbuda, the Commonwealth of Dominica, Grenada, and Saint Vincent and the Grenadines",
+   "title": "Kimberly Greenwood, of Tennessee, to be Ambassador to Barbados, and to serve concurrently and without additional compensation as Ambassador to the Federation of Saint Kitts and Nevis, Saint Lucia, Antigua and Barbuda, the Commonwealth of Dominica, Grenada, and Saint Vincent and the Grenadines"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-16",
+   "name": "Junaid Munir",
+   "state": "Michigan",
+   "position": "Ambassador to the Republic of Djibouti",
+   "title": "Junaid Munir, of Michigan, to be Ambassador to the Republic of Djibouti"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-24",
+   "name": "Paul Watzlavick",
+   "state": "Texas",
+   "position": "Ambassador to the Republic of Suriname",
+   "title": "Paul Watzlavick, of Texas, to be Ambassador to the Republic of Suriname"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1366-2",
+   "name": "Dino LaVerghetta",
+   "state": "Virginia",
+   "position": "Ambassador to the State of Kuwait",
+   "title": "Dino LaVerghetta, of Virginia, to be Ambassador to the State of Kuwait"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-1",
+   "name": "Leslie Becera",
+   "state": "Virginia",
+   "position": "an Assistant Secretary of Transportation",
+   "title": "Leslie Becera, of Virginia, to be an Assistant Secretary of Transportation"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-4",
+   "name": "Michael Doyle",
+   "state": "Pennsylvania",
+   "position": "a Member of the Occupational Safety and Health Review Commission for a term expiring April 27, 2031",
+   "title": "Michael Doyle, of Pennsylvania, to be a Member of the Occupational Safety and Health Review Commission for a term expiring April 27, 2031"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-5",
+   "name": "Catherine Eschbach",
+   "state": "Texas",
+   "position": "General Counsel of the Equal Employment Opportunity Commission for a term of four years",
+   "title": "Catherine Eschbach, of Texas, to be General Counsel of the Equal Employment Opportunity Commission for a term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1366-5",
+   "name": "Justin Schwab",
+   "state": "District of Columbia",
+   "position": "an Assistant Administrator of the Environmental Protection Agency",
+   "title": "Justin Schwab, of the District of Columbia, to be an Assistant Administrator of the Environmental Protection Agency"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-3",
+   "name": "Francis Browne",
+   "state": "District of Columbia",
+   "position": "an Under Secretary of the Treasury",
+   "title": "Francis Browne, of the District of Columbia, to be an Under Secretary of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-21",
+   "name": "Robert Stebbins",
+   "state": "New York",
+   "position": "General Counsel for the Department of the Treasury",
+   "title": "Robert Stebbins, of New York, to be General Counsel for the Department of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN901-9",
+   "name": "Michael Tierney",
+   "state": "Pennsylvania",
+   "position": "an Assistant Secretary of Veterans Affairs (Office of Accountability and Whistleblower Protection)",
+   "title": "Michael Tierney, of Pennsylvania, to be an Assistant Secretary of Veterans Affairs (Office of Accountability and Whistleblower Protection)"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN931-7",
+   "name": "Gary Shatswell",
+   "state": "Washington",
+   "position": "an Assistant Secretary of Veterans Affairs (Information and Technology)",
+   "title": "Gary Shatswell, of Washington, to be an Assistant Secretary of Veterans Affairs (Information and Technology)"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1022-21",
+   "name": "Maria Lopez",
+   "state": "Florida",
+   "position": "Chairman of the Board of Veterans' Appeals for a term of six years",
+   "title": "Maria Lopez, of Florida, to be Chairman of the Board of Veterans' Appeals for a term of six years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1181-3",
+   "name": "Robert R. Fleck",
+   "state": "Pennsylvania",
+   "position": "a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years",
+   "title": "Robert R. Fleck, of Pennsylvania, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1181-4",
+   "name": "David M. Jones",
+   "state": "Virginia",
+   "position": "a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years",
+   "title": "David M. Jones, of Virginia, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1181-6",
+   "name": "Daniel F. Rendleman",
+   "state": "Illinois",
+   "position": "a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years",
+   "title": "Daniel F. Rendleman, of Illinois, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1272-12",
+   "name": "James Lewis Quinn",
+   "state": "Virginia",
+   "position": "a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years",
+   "title": "James Lewis Quinn, of Virginia, to be a Judge of the United States Court of Appeals for Veterans Claims for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1180-2",
+   "name": "David Slade",
+   "state": "Florida",
+   "position": "First Vice President of the Export-Import Bank of the United States for a term expiring January 20, 2029",
+   "title": "David Slade, of Florida, to be First Vice President of the Export-Import Bank of the United States for a term expiring January 20, 2029"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-16",
+   "name": "Michael Rigas",
+   "state": "Virginia",
+   "position": "a Member of the Board of Directors of the Export-Import Bank of the United States for the remainder of the term expiring January 20, 2027",
+   "title": "Michael Rigas, of Virginia, to be a Member of the Board of Directors of the Export-Import Bank of the United States for the remainder of the term expiring January 20, 2027"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1255-17",
+   "name": "Michael Rigas",
+   "state": "Virginia",
+   "position": "a Member of the Board of Directors of the Export-Import Bank of the United States for a term expiring January 20, 2031",
+   "title": "Michael Rigas, of Virginia, to be a Member of the Board of Directors of the Export-Import Bank of the United States for a term expiring January 20, 2031"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-12",
+   "name": "Matthew Jones",
+   "state": "Virginia",
+   "position": "an Assistant Secretary of Housing and Urban Development",
+   "title": "Matthew Jones, of Virginia, to be an Assistant Secretary of Housing and Urban Development"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-25",
+   "name": "Jeremy Wiggins",
+   "state": "District of Columbia",
+   "position": "an Assistant Secretary of the Treasury",
+   "title": "Jeremy Wiggins, of the District of Columbia, to be an Assistant Secretary of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1489-1",
+   "name": "Nathan Anonick",
+   "state": "Virginia",
+   "position": "a Commissioner of the Commodity Futures Trading Commission for a term expiring June 19, 2031",
+   "title": "Nathan Anonick, of Virginia, to be a Commissioner of the Commodity Futures Trading Commission for a term expiring June 19, 2031"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1489-4",
+   "name": "Matthew Rowland",
+   "state": "District of Columbia",
+   "position": "a Commissioner of the Commodity Futures Trading Commission for the remainder of the term expiring April 13, 2028",
+   "title": "Matthew Rowland, of the District of Columbia, to be a Commissioner of the Commodity Futures Trading Commission for the remainder of the term expiring April 13, 2028"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-7",
+   "name": "Austin Holmes",
+   "state": "Florida",
+   "position": "Ambassador to the Republic of Haiti",
+   "title": "Austin Holmes, of Florida, to be Ambassador to the Republic of Haiti"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-13",
+   "name": "Devin Kennington",
+   "state": "California",
+   "position": "Ambassador to the Federal Republic of Somalia",
+   "title": "Devin Kennington, of California, to be Ambassador to the Federal Republic of Somalia"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-15",
+   "name": "Jane Lynch",
+   "state": "North Carolina",
+   "position": "Ambassador at Large for International Religious Freedom",
+   "title": "Jane Lynch, of North Carolina, to be Ambassador at Large for International Religious Freedom"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-18",
+   "name": "Asa Pitt",
+   "state": "District of Columbia",
+   "position": "United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador",
+   "title": "Asa Pitt, of the District of Columbia, to be United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN730-7",
+   "name": "Scott Bessent",
+   "state": "South Carolina",
+   "position": "United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years",
+   "title": "Scott Bessent, of South Carolina, to be United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-8",
+   "name": "Elliott Hulse",
+   "state": "California",
+   "position": "Chief Executive Officer, Millennium Challenge Corporation",
+   "title": "Elliott Hulse, of California, to be Chief Executive Officer, Millennium Challenge Corporation"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1430-3",
+   "name": "Toby Deen",
+   "state": "Colorado",
+   "position": "an Assistant Secretary of Energy (Hydrocarbons and Geothermal Energy)",
+   "title": "Toby Deen, of Colorado, to be an Assistant Secretary of Energy (Hydrocarbons and Geothermal Energy)"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1367-6",
+   "name": "Scott Krueger",
+   "state": "Indiana",
+   "position": "United States Marshal for the Northern District of Indiana for the term of four years",
+   "title": "Scott Krueger, of Indiana, to be United States Marshal for the Northern District of Indiana for the term of four years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN806-10",
+   "name": "Ashley Stow",
+   "state": "Texas",
+   "position": "a Member of the Federal Election Commission for a term expiring April 30, 2029",
+   "title": "Ashley Stow, of Texas, to be a Member of the Federal Election Commission for a term expiring April 30, 2029"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN806-11",
+   "name": "Andrew Woodson",
+   "state": "Virginia",
+   "position": "a Member of the Federal Election Commission for a term expiring April 30, 2031",
+   "title": "Andrew Woodson, of Virginia, to be a Member of the Federal Election Commission for a term expiring April 30, 2031"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1180-1",
+   "name": "Maria D'Avanzo",
+   "state": "New York",
+   "position": "Inspector General, General Services Administration",
+   "title": "Maria D'Avanzo, of New York, to be Inspector General, General Services Administration"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1366-4",
+   "name": "Mark Priebe",
+   "state": "Virginia",
+   "position": "Inspector General, Department of Education",
+   "title": "Mark Priebe, of Virginia, to be Inspector General, Department of Education"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1367-7",
+   "name": "Robert Steinau",
+   "state": "Maryland",
+   "position": "Inspector General, National Aeronautics and Space Administration",
+   "title": "Robert Steinau, of Maryland, to be Inspector General, National Aeronautics and Space Administration"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1429-3",
+   "name": "Fernando Campoamor-Sanchez",
+   "state": "District of Columbia",
+   "position": "an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years",
+   "title": "Fernando Campoamor-Sanchez, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1429-4",
+   "name": "Roman Marian Chaban",
+   "state": "District of Columbia",
+   "position": "an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years",
+   "title": "Roman Marian Chaban, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1429-6",
+   "name": "Eric Sebastian Glover",
+   "state": "District of Columbia",
+   "position": "an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years",
+   "title": "Eric Sebastian Glover, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1477",
+   "name": "Bernard Michael Desrosiers",
+   "state": "District of Columbia",
+   "position": "an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years",
+   "title": "Bernard Michael Desrosiers, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1479-1",
+   "name": "Mark Aesch",
+   "state": "Florida",
+   "position": "Federal Transit Administrator",
+   "title": "Mark Aesch, of Florida, to be Federal Transit Administrator"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1479-6",
+   "name": "Hugo Dante, Jr.",
+   "state": "Alabama",
+   "position": "Director, Office of Financial Research, Department of the Treasury, for a term of six years",
+   "title": "Hugo Dante, Jr., of Alabama, to be Director, Office of Financial Research, Department of the Treasury, for a term of six years"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1479-10",
+   "name": "Rebekah Jurata",
+   "state": "California",
+   "position": "an Assistant Secretary of the Treasury",
+   "title": "Rebekah Jurata, of California, to be an Assistant Secretary of the Treasury"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1489-2",
+   "name": "Kristin N. Johnson",
+   "state": "Michigan",
+   "position": "a Member of the Securities and Exchange Commission for a term expiring June 5, 2029",
+   "title": "Kristin N. Johnson, of Michigan, to be a Member of the Securities and Exchange Commission for a term expiring June 5, 2029"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1489-3",
+   "name": "Steven Levine",
+   "state": "Maryland",
+   "position": "a Member of the Securities and Exchange Commission for a term expiring June 5, 2030",
+   "title": "Steven Levine, of Maryland, to be a Member of the Securities and Exchange Commission for a term expiring June 5, 2030"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1479-13",
+   "name": "Joseph Weirsky",
+   "state": "Virginia",
+   "position": "Director of the National Counterterrorism Center, Office of the Director of National Intelligence",
+   "title": "Joseph Weirsky, of Virginia, to be Director of the National Counterterrorism Center, Office of the Director of National Intelligence"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1273-2",
+   "name": "Richard Breckenridge",
+   "state": "New Hampshire",
+   "position": "an Assistant Secretary of the Navy",
+   "title": "Richard Breckenridge, of New Hampshire, to be an Assistant Secretary of the Navy"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1430-8",
+   "name": "Arthur Miller",
+   "state": "District of Columbia",
+   "position": "an Assistant Secretary of the Navy",
+   "title": "Arthur Miller, of the District of Columbia, to be an Assistant Secretary of the Navy"
+  },
+  {
+   "voteId": "S119_2_00331",
+   "pn": "PN1479-14",
+   "name": "Daniel Zimmerman",
+   "state": "North Carolina",
+   "position": "an Assistant Secretary of Defense",
+   "title": "Daniel Zimmerman, of North Carolina, to be an Assistant Secretary of Defense"
   }
  ]
 }
