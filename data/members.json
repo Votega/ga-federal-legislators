@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-21T14:57:04.245663+00:00",
+  "generatedAt": "2026-12-22T14:08:56.866492+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-21T14:56:56.345492+00:00",
+  "sourceGeneratedAt": "2026-12-22T14:08:51.082741+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -50,12 +50,12 @@
     "count": 67,
     "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-18T12:13:14.324808+00:00",
+   "dataUpdatedAt": "2026-12-22T13:40:21.714428+00:00",
    "recentSponsored": [
     {
      "type": "HR",
      "number": "11537",
-     "title": "To prohibit heads of Federal law enforcement agencies from acquiring or operating certain autonomous weapons, and for other purposes.",
+     "title": "Preventing AI Weapons in Policing Act of 2026",
      "introducedDate": "2026-12-17",
      "latestAction": {
       "actionDate": "2026-12-17",
@@ -260,10 +260,10 @@
     "url": "https://api.congress.gov/v3/member/F000485/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 111,
+    "count": 113,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-16T16:49:59.793292+00:00",
+   "dataUpdatedAt": "2026-12-22T13:40:28.892947+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -461,7 +461,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 16,
-    "cosponsored": 111
+    "cosponsored": 113
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -761,10 +761,10 @@
     "url": "https://api.congress.gov/v3/member/M001218/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 582,
+    "count": 583,
     "url": "https://api.congress.gov/v3/member/M001218/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-16T16:50:16.483732+00:00",
+   "dataUpdatedAt": "2026-12-22T13:40:56.265957+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1010,7 +1010,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 24,
-    "cosponsored": 325
+    "cosponsored": 326
    },
    "committees": [
     "House Committee on Science, Space, and Technology",
@@ -1375,10 +1375,10 @@
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2076,
+    "count": 2079,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-18T12:14:12.626798+00:00",
+   "dataUpdatedAt": "2026-12-22T13:41:16.469807+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1389,7 +1389,7 @@
       "actionDate": "2026-12-09",
       "text": "Referred to the House Committee on Financial Services."
      },
-     "policyArea": null,
+     "policyArea": "Foreign Trade and International Finance",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11290"
     },
     {
@@ -1401,7 +1401,7 @@
       "actionDate": "2026-12-09",
       "text": "Referred to the House Committee on Financial Services."
      },
-     "policyArea": null,
+     "policyArea": "Foreign Trade and International Finance",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11289"
     },
     {
@@ -1413,7 +1413,7 @@
       "actionDate": "2026-12-09",
       "text": "Referred to the House Committee on Financial Services."
      },
-     "policyArea": null,
+     "policyArea": "Foreign Trade and International Finance",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11288"
     },
     {
@@ -1425,7 +1425,7 @@
       "actionDate": "2026-12-09",
       "text": "Referred to the House Committee on Financial Services."
      },
-     "policyArea": null,
+     "policyArea": "Foreign Trade and International Finance",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11283"
     },
     {
@@ -1624,7 +1624,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 66,
-    "cosponsored": 540
+    "cosponsored": 543
    },
    "committees": [
     "House Committee on Financial Services"
@@ -3663,15 +3663,27 @@
    "firstName": "Henry",
    "lastName": "Johnson",
    "sponsoredLegislation": {
-    "count": 261,
+    "count": 262,
     "url": "https://api.congress.gov/v3/member/J000288/sponsored-legislation"
    },
    "cosponsoredLegislation": {
     "count": 6139,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-18T12:18:32.911881+00:00",
+   "dataUpdatedAt": "2026-12-22T13:50:01.090562+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11602",
+     "title": "Gun Violence Prevention and Community Safety Act of 2026",
+     "introducedDate": "2026-12-21",
+     "latestAction": {
+      "actionDate": "2026-12-21",
+      "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11602"
+    },
     {
      "type": "HRES",
      "number": "1632",
@@ -3899,23 +3911,11 @@
      },
      "policyArea": "Law",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3150"
-    },
-    {
-     "type": "HRES",
-     "number": "362",
-     "title": "Expressing support for the designation of April 30, 2025, as \"National Adult Hepatitis B Vaccination Awareness Day\".",
-     "introducedDate": "2025-04-30",
-     "latestAction": {
-      "actionDate": "2025-04-30",
-      "text": "Referred to the House Committee on Energy and Commerce."
-     },
-     "policyArea": "Health",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/362"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 23,
+    "sponsored": 24,
     "cosponsored": 936
    },
    "committees": [
@@ -4001,10 +4001,10 @@
     "url": "https://api.congress.gov/v3/member/B000490/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6381,
+    "count": 6382,
     "url": "https://api.congress.gov/v3/member/B000490/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-18T12:18:57.602776+00:00",
+   "dataUpdatedAt": "2026-12-22T13:55:48.041901+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -4015,7 +4015,7 @@
       "actionDate": "2026-12-09",
       "text": "Referred to the House Committee on Energy and Commerce."
      },
-     "policyArea": null,
+     "policyArea": "Science, Technology, Communications",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11297"
     },
     {
@@ -4118,7 +4118,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 9,
-    "cosponsored": 410
+    "cosponsored": 411
    },
    "committees": [
     "House Committee on Appropriations"
