@@ -1,17 +1,17 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-20T15:09:23.950474+00:00",
+  "generatedAt": "2026-12-23T15:47:51.448206+00:00",
   "congress": 119,
   "sessionName": "119th Congress",
   "source": "Clerk of the House + Senate.gov roll-call XML",
   "scope": "every recorded roll call of the Congress, including failed measures, amendments, procedural motions and Senate nominations",
-  "totalVotes": 1741,
-  "houseVotes": 742,
+  "totalVotes": 1744,
+  "houseVotes": 745,
   "senateVotes": 999,
   "billLessVotes": 517,
   "memberCount": 18,
   "updateMode": "incremental",
-  "rollCallsFetchedThisRun": 59,
+  "rollCallsFetchedThisRun": 3,
   "sittingDelegation": 16,
   "sittingMembersWithVotes": 16,
   "staleVoteRecords": 2
@@ -59544,6 +59544,105 @@
      "other": 0
     }
    }
+  },
+  "H2026_0381": {
+   "bill": "S. 2440",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2440",
+   "billType": "s",
+   "billNumber": "2440",
+   "title": "To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-21",
+   "yea": 159,
+   "nay": 173,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 381,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 159,
+     "nay": 9,
+     "other": 50
+    },
+    "Democratic": {
+     "yea": 0,
+     "nay": 164,
+     "other": 49
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 0,
+     "other": 1
+    }
+   }
+  },
+  "H2026_0382": {
+   "bill": "S. 6088",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "billType": "s",
+   "billNumber": "6088",
+   "title": "Export Controls Modernization Act",
+   "motionText": "On Motion to Suspend the Rules and Pass",
+   "date": "2026-12-21",
+   "yea": 331,
+   "nay": 0,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 382,
+   "result": "Pass",
+   "resultText": "Passed",
+   "partyTally": {
+    "Republican": {
+     "yea": 166,
+     "nay": 0,
+     "other": 52
+    },
+    "Democratic": {
+     "yea": 165,
+     "nay": 0,
+     "other": 48
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 0,
+     "other": 1
+    }
+   }
+  },
+  "H2026_0383": {
+   "bill": "H.R. 6504",
+   "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6504",
+   "billType": "hr",
+   "billNumber": "6504",
+   "title": "Haiti Economic Lift Program Extension Act",
+   "motionText": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+   "date": "2026-12-21",
+   "yea": 182,
+   "nay": 150,
+   "chamber": "House",
+   "session": 2,
+   "rollNumber": 383,
+   "result": "Fail",
+   "resultText": "Failed",
+   "partyTally": {
+    "Republican": {
+     "yea": 167,
+     "nay": 0,
+     "other": 51
+    },
+    "Democratic": {
+     "yea": 15,
+     "nay": 150,
+     "other": 48
+    },
+    "Independent": {
+     "yea": 0,
+     "nay": 0,
+     "other": 1
+    }
+   }
   }
  },
  "memberVotes": {
@@ -70511,6 +70610,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Yea"
    }
   ],
   "B000490": [
@@ -73481,6 +73592,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Nay"
    }
   ],
   "C001103": [
@@ -76450,6 +76573,18 @@
    },
    {
     "voteId": "H2026_0380",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
     "vote": "Yea"
    }
   ],
@@ -79421,6 +79556,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Yea"
    }
   ],
   "C001129": [
@@ -82390,6 +82537,18 @@
    },
    {
     "voteId": "H2026_0380",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
     "vote": "Yea"
    }
   ],
@@ -86811,6 +86970,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Yea"
    }
   ],
   "J000288": [
@@ -89781,6 +89952,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Not Voting"
    }
   ],
   "L000583": [
@@ -92750,6 +92933,18 @@
    },
    {
     "voteId": "H2026_0380",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
     "vote": "Yea"
    }
   ],
@@ -95721,6 +95916,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Nay"
    }
   ],
   "M001218": [
@@ -98691,6 +98898,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Not Voting"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Yea"
    }
   ],
   "S001189": [
@@ -101660,6 +101879,18 @@
    },
    {
     "voteId": "H2026_0380",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
     "vote": "Yea"
    }
   ],
@@ -106605,6 +106836,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Nay"
    }
   ],
   "F000485": [
@@ -107691,6 +107934,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Yea"
    }
   ],
   "B001328": [
@@ -108073,6 +108328,18 @@
    {
     "voteId": "H2026_0380",
     "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0381",
+    "vote": "Nay"
+   },
+   {
+    "voteId": "H2026_0382",
+    "vote": "Yea"
+   },
+   {
+    "voteId": "H2026_0383",
+    "vote": "Nay"
    }
   ]
  }
