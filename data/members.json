@@ -1,226 +1,13 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-28T16:09:23.666744+00:00",
+  "generatedAt": "2026-12-29T15:11:47.966429+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-28T16:09:18.427140+00:00",
+  "sourceGeneratedAt": "2026-12-29T15:11:41.586130+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
  },
  "members": [
-  {
-   "bioguideId": "B001328",
-   "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "https://www.congress.gov/img/member/6a9869d92a68122e10181e62_200.jpg"
-   },
-   "district": 13,
-   "name": "Blair, Everton",
-   "partyName": "Democratic",
-   "state": "Georgia",
-   "terms": {
-    "item": [
-     {
-      "chamber": "House of Representatives",
-      "startYear": 2026
-     }
-    ]
-   },
-   "updateDate": "2026-12-05T08:35:26Z",
-   "url": "https://api.congress.gov/v3/member/B001328?format=json",
-   "leadership": [],
-   "contactInfo": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "468 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2939",
-    "zipCode": "20515"
-   },
-   "officialWebsiteUrl": "https://blair.house.gov/",
-   "birthYear": 1992,
-   "currentMember": true,
-   "honorificName": "Mr.",
-   "firstName": "Everton",
-   "lastName": "Blair",
-   "sponsoredLegislation": {
-    "count": 11,
-    "url": "https://api.congress.gov/v3/member/B001328/sponsored-legislation"
-   },
-   "cosponsoredLegislation": {
-    "count": 67,
-    "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
-   },
-   "dataUpdatedAt": "2026-12-22T13:40:21.714428+00:00",
-   "recentSponsored": [
-    {
-     "type": "HR",
-     "number": "11537",
-     "title": "Preventing AI Weapons in Policing Act of 2026",
-     "introducedDate": "2026-12-17",
-     "latestAction": {
-      "actionDate": "2026-12-17",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": null,
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11537"
-    },
-    {
-     "type": "HR",
-     "number": "11330",
-     "title": "Flood Risk Information and Transparency Act",
-     "introducedDate": "2026-12-10",
-     "latestAction": {
-      "actionDate": "2026-12-10",
-      "text": "Referred to the House Committee on Financial Services."
-     },
-     "policyArea": "Finance and Financial Sector",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11330"
-    },
-    {
-     "type": "HR",
-     "number": "11202",
-     "title": "End Flock Abuse Act",
-     "introducedDate": "2026-12-03",
-     "latestAction": {
-      "actionDate": "2026-12-03",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": "Crime and Law Enforcement",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11202"
-    },
-    {
-     "type": "HR",
-     "number": "11088",
-     "title": "No Lead in Toys Act",
-     "introducedDate": "2026-11-19",
-     "latestAction": {
-      "actionDate": "2026-11-19",
-      "text": "Referred to the House Committee on Energy and Commerce."
-     },
-     "policyArea": "Commerce",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11088"
-    },
-    {
-     "type": "HR",
-     "number": "11010",
-     "title": "POSSIBLE Act",
-     "introducedDate": "2026-11-12",
-     "latestAction": {
-      "actionDate": "2026-11-12",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": "Education",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11010"
-    },
-    {
-     "type": "HRES",
-     "number": "1648",
-     "title": "Congress at Work Resolution",
-     "introducedDate": "2026-11-05",
-     "latestAction": {
-      "actionDate": "2026-11-05",
-      "text": "Referred to the House Committee on House Administration."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1648"
-    },
-    {
-     "type": "HRES",
-     "number": "1636",
-     "title": "Constituent Casework Continuity Resolution",
-     "introducedDate": "2026-10-22",
-     "latestAction": {
-      "actionDate": "2026-10-22",
-      "text": "Referred to the House Committee on House Administration."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1636"
-    },
-    {
-     "type": "HR",
-     "number": "10811",
-     "title": "PARTNER Act",
-     "introducedDate": "2026-10-15",
-     "latestAction": {
-      "actionDate": "2026-10-15",
-      "text": "Referred to the House Committee on Transportation and Infrastructure."
-     },
-     "policyArea": "Transportation and Public Works",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10811"
-    },
-    {
-     "type": "HR",
-     "number": "10769",
-     "title": "SUN Act",
-     "introducedDate": "2026-10-09",
-     "latestAction": {
-      "actionDate": "2026-10-09",
-      "text": "Referred to the House Committee on Transportation and Infrastructure."
-     },
-     "policyArea": "Transportation and Public Works",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10769"
-    },
-    {
-     "type": "HR",
-     "number": "10720",
-     "title": "For the relief of Godfrey Oliver Wade.",
-     "introducedDate": "2026-10-01",
-     "latestAction": {
-      "actionDate": "2026-10-01",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": null,
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10720"
-    },
-    {
-     "type": "HR",
-     "number": "10533",
-     "title": "Newton County Water Infrastructure Improvement Act",
-     "introducedDate": "2026-09-24",
-     "latestAction": {
-      "actionDate": "2026-09-24",
-      "text": "Referred to the House Committee on Transportation and Infrastructure."
-     },
-     "policyArea": "Water Resources Development",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10533"
-    }
-   ],
-   "sponsorship": {
-    "congress": 119,
-    "sponsored": 11,
-    "cosponsored": 67
-   },
-   "committees": [
-    "House Committee on Financial Services"
-   ],
-   "birthday": "1992-04-23",
-   "gender": "M",
-   "externalLinks": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Everton_Blair"
-    },
-    {
-     "label": "Ballotpedia",
-     "url": "https://ballotpedia.org/Everton_Blair_Jr."
-    },
-    {
-     "label": "GovTrack",
-     "url": "https://www.govtrack.us/congress/members/457045"
-    }
-   ],
-   "socialLinks": [
-    {
-     "label": "X (Twitter)",
-     "url": "https://x.com/repevertonblair"
-    },
-    {
-     "label": "Instagram",
-     "url": "https://www.instagram.com/congressmanblair"
-    }
-   ],
-   "chamber": "House of Representatives"
-  },
   {
    "bioguideId": "F000485",
    "depiction": {
@@ -239,7 +26,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:40:24Z",
    "url": "https://api.congress.gov/v3/member/F000485?format=json",
    "leadership": [],
    "contactInfo": {
@@ -263,7 +50,7 @@
     "count": 113,
     "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-22T13:40:28.892947+00:00",
+   "dataUpdatedAt": "2026-12-29T14:41:14.033407+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -500,6 +287,219 @@
    "chamber": "House of Representatives"
   },
   {
+   "bioguideId": "B001328",
+   "depiction": {
+    "attribution": "Image courtesy of the Member",
+    "imageUrl": "https://www.congress.gov/img/member/6a9869d92a68122e10181e62_200.jpg"
+   },
+   "district": 13,
+   "name": "Blair, Everton",
+   "partyName": "Democratic",
+   "state": "Georgia",
+   "terms": {
+    "item": [
+     {
+      "chamber": "House of Representatives",
+      "startYear": 2026
+     }
+    ]
+   },
+   "updateDate": "2026-12-29T08:35:20Z",
+   "url": "https://api.congress.gov/v3/member/B001328?format=json",
+   "leadership": [],
+   "contactInfo": {
+    "city": "Washington",
+    "district": "DC",
+    "officeAddress": "468 Cannon House Office Building",
+    "phoneNumber": "(202) 225-2939",
+    "zipCode": "20515"
+   },
+   "officialWebsiteUrl": "https://blair.house.gov/",
+   "birthYear": 1992,
+   "currentMember": true,
+   "honorificName": "Mr.",
+   "firstName": "Everton",
+   "lastName": "Blair",
+   "sponsoredLegislation": {
+    "count": 11,
+    "url": "https://api.congress.gov/v3/member/B001328/sponsored-legislation"
+   },
+   "cosponsoredLegislation": {
+    "count": 67,
+    "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
+   },
+   "dataUpdatedAt": "2026-12-29T14:42:37.482997+00:00",
+   "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11537",
+     "title": "Preventing AI Weapons in Policing Act of 2026",
+     "introducedDate": "2026-12-17",
+     "latestAction": {
+      "actionDate": "2026-12-17",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11537"
+    },
+    {
+     "type": "HR",
+     "number": "11330",
+     "title": "Flood Risk Information and Transparency Act",
+     "introducedDate": "2026-12-10",
+     "latestAction": {
+      "actionDate": "2026-12-10",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": "Finance and Financial Sector",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11330"
+    },
+    {
+     "type": "HR",
+     "number": "11202",
+     "title": "End Flock Abuse Act",
+     "introducedDate": "2026-12-03",
+     "latestAction": {
+      "actionDate": "2026-12-03",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Crime and Law Enforcement",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11202"
+    },
+    {
+     "type": "HR",
+     "number": "11088",
+     "title": "No Lead in Toys Act",
+     "introducedDate": "2026-11-19",
+     "latestAction": {
+      "actionDate": "2026-11-19",
+      "text": "Referred to the House Committee on Energy and Commerce."
+     },
+     "policyArea": "Commerce",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11088"
+    },
+    {
+     "type": "HR",
+     "number": "11010",
+     "title": "POSSIBLE Act",
+     "introducedDate": "2026-11-12",
+     "latestAction": {
+      "actionDate": "2026-11-12",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Education",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11010"
+    },
+    {
+     "type": "HRES",
+     "number": "1648",
+     "title": "Congress at Work Resolution",
+     "introducedDate": "2026-11-05",
+     "latestAction": {
+      "actionDate": "2026-11-05",
+      "text": "Referred to the House Committee on House Administration."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1648"
+    },
+    {
+     "type": "HRES",
+     "number": "1636",
+     "title": "Constituent Casework Continuity Resolution",
+     "introducedDate": "2026-10-22",
+     "latestAction": {
+      "actionDate": "2026-10-22",
+      "text": "Referred to the House Committee on House Administration."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1636"
+    },
+    {
+     "type": "HR",
+     "number": "10811",
+     "title": "PARTNER Act",
+     "introducedDate": "2026-10-15",
+     "latestAction": {
+      "actionDate": "2026-10-15",
+      "text": "Referred to the House Committee on Transportation and Infrastructure."
+     },
+     "policyArea": "Transportation and Public Works",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10811"
+    },
+    {
+     "type": "HR",
+     "number": "10769",
+     "title": "SUN Act",
+     "introducedDate": "2026-10-09",
+     "latestAction": {
+      "actionDate": "2026-10-09",
+      "text": "Referred to the House Committee on Transportation and Infrastructure."
+     },
+     "policyArea": "Transportation and Public Works",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10769"
+    },
+    {
+     "type": "HR",
+     "number": "10720",
+     "title": "For the relief of Godfrey Oliver Wade.",
+     "introducedDate": "2026-10-01",
+     "latestAction": {
+      "actionDate": "2026-10-01",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10720"
+    },
+    {
+     "type": "HR",
+     "number": "10533",
+     "title": "Newton County Water Infrastructure Improvement Act",
+     "introducedDate": "2026-09-24",
+     "latestAction": {
+      "actionDate": "2026-09-24",
+      "text": "Referred to the House Committee on Transportation and Infrastructure."
+     },
+     "policyArea": "Water Resources Development",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10533"
+    }
+   ],
+   "sponsorship": {
+    "congress": 119,
+    "sponsored": 11,
+    "cosponsored": 67
+   },
+   "committees": [
+    "House Committee on Financial Services"
+   ],
+   "birthday": "1992-04-23",
+   "gender": "M",
+   "externalLinks": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Everton_Blair"
+    },
+    {
+     "label": "Ballotpedia",
+     "url": "https://ballotpedia.org/Everton_Blair_Jr."
+    },
+    {
+     "label": "GovTrack",
+     "url": "https://www.govtrack.us/congress/members/457045"
+    }
+   ],
+   "socialLinks": [
+    {
+     "label": "X (Twitter)",
+     "url": "https://x.com/repevertonblair"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/congressmanblair"
+    }
+   ],
+   "chamber": "House of Representatives"
+  },
+  {
    "bioguideId": "J000311",
    "depiction": {
     "attribution": "Image courtesy of the Member",
@@ -517,7 +517,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/J000311?format=json",
    "leadership": [],
    "contactInfo": {
@@ -541,7 +541,7 @@
     "count": 128,
     "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-19T11:38:55.881386+00:00",
+   "dataUpdatedAt": "2026-12-29T14:42:49.420523+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -740,7 +740,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/M001218?format=json",
    "leadership": [],
    "contactInfo": {
@@ -764,7 +764,7 @@
     "count": 583,
     "url": "https://api.congress.gov/v3/member/M001218/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-22T13:40:56.265957+00:00",
+   "dataUpdatedAt": "2026-12-29T14:43:11.816517+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1071,7 +1071,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/C001129?format=json",
    "leadership": [],
    "contactInfo": {
@@ -1095,7 +1095,7 @@
     "count": 397,
     "url": "https://api.congress.gov/v3/member/C001129/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-16T16:50:50.683396+00:00",
+   "dataUpdatedAt": "2026-12-29T14:43:33.870460+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1354,7 +1354,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/W000788?format=json",
    "leadership": [],
    "contactInfo": {
@@ -1378,7 +1378,7 @@
     "count": 2079,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-22T13:41:16.469807+00:00",
+   "dataUpdatedAt": "2026-12-29T14:43:54.971528+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1683,7 +1683,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/C001116?format=json",
    "leadership": [],
    "contactInfo": {
@@ -1707,7 +1707,7 @@
     "count": 565,
     "url": "https://api.congress.gov/v3/member/C001116/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-11T22:59:29.797747+00:00",
+   "dataUpdatedAt": "2026-12-29T14:45:42.279209+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2017,7 +2017,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/M001208?format=json",
    "leadership": [],
    "contactInfo": {
@@ -2041,7 +2041,7 @@
     "count": 1396,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-18T12:14:55.133933+00:00",
+   "dataUpdatedAt": "2026-12-29T14:46:21.604380+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2347,7 +2347,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/A000372?format=json",
    "leadership": [],
    "contactInfo": {
@@ -2371,7 +2371,7 @@
     "count": 1390,
     "url": "https://api.congress.gov/v3/member/A000372/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-17T12:35:25.322055+00:00",
+   "dataUpdatedAt": "2026-12-29T14:48:11.120937+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2681,7 +2681,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/L000583?format=json",
    "leadership": [],
    "contactInfo": {
@@ -2705,7 +2705,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-19T11:41:13.755267+00:00",
+   "dataUpdatedAt": "2026-12-29T14:49:24.053108+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2980,7 +2980,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/C001103?format=json",
    "leadership": [],
    "contactInfo": {
@@ -3004,7 +3004,7 @@
     "count": 1965,
     "url": "https://api.congress.gov/v3/member/C001103/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-09T20:11:58.822213+00:00",
+   "dataUpdatedAt": "2026-12-29T14:50:12.606152+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3314,7 +3314,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/S001189?format=json",
    "leadership": [],
    "contactInfo": {
@@ -3338,7 +3338,7 @@
     "count": 1662,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-19T11:43:55.059553+00:00",
+   "dataUpdatedAt": "2026-12-29T14:51:28.963593+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3646,7 +3646,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/J000288?format=json",
    "leadership": [],
    "contactInfo": {
@@ -3670,7 +3670,7 @@
     "count": 6139,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-22T13:50:01.090562+00:00",
+   "dataUpdatedAt": "2026-12-29T14:52:58.690818+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -3980,7 +3980,7 @@
      }
     ]
    },
-   "updateDate": "2026-12-05T08:35:26Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/B000490?format=json",
    "leadership": [],
    "contactInfo": {
@@ -4004,7 +4004,7 @@
     "count": 6382,
     "url": "https://api.congress.gov/v3/member/B000490/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-22T13:55:48.041901+00:00",
+   "dataUpdatedAt": "2026-12-29T14:57:33.552117+00:00",
    "recentSponsored": [
     {
      "type": "HR",

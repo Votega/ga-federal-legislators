@@ -1,7 +1,7 @@
 # Georgia Federal Delegation (119th Congress)
 
 _Auto-generated from [votega.org](https://votega.org) — do not edit by hand._  
-_Last updated 2026-12-28T16:09:23.666744+00:00 · 16 members (2 Senate, 14 House)._
+_Last updated 2026-12-29T15:11:47.966429+00:00 · 16 members (2 Senate, 14 House)._
 
 > Machine-readable versions: [`data/members.json`](data/members.json), [`data/members.csv`](data/members.csv). Roll-call votes: [`data/votes.csv`](data/votes.csv), [`data/member-votes.csv`](data/member-votes.csv).
 
