@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-29T15:11:47.966429+00:00",
+  "generatedAt": "2026-12-30T14:06:41.150784+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-29T15:11:41.586130+00:00",
+  "sourceGeneratedAt": "2026-12-30T14:06:33.070102+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -3670,7 +3670,7 @@
     "count": 6139,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-29T14:52:58.690818+00:00",
+   "dataUpdatedAt": "2026-12-30T13:54:54.686633+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -3681,7 +3681,7 @@
       "actionDate": "2026-12-21",
       "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
      },
-     "policyArea": null,
+     "policyArea": "Crime and Law Enforcement",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11602"
     },
     {
