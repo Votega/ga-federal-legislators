@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-30T14:06:41.150784+00:00",
+  "generatedAt": "2026-12-31T14:24:39.211575+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-30T14:06:33.070102+00:00",
+  "sourceGeneratedAt": "2026-12-31T14:24:32.740094+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -2705,7 +2705,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-29T14:49:24.053108+00:00",
+   "dataUpdatedAt": "2026-12-31T14:06:43.035951+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2785,8 +2785,8 @@
      "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
      "introducedDate": "2025-09-15",
      "latestAction": {
-      "actionDate": "2026-12-18",
-      "text": "Presented to President."
+      "actionDate": "2026-12-30",
+      "text": "Signed by President."
      },
      "policyArea": "Armed Forces and National Security",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5362"
@@ -3338,7 +3338,7 @@
     "count": 1662,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-29T14:51:28.963593+00:00",
+   "dataUpdatedAt": "2026-12-31T14:09:07.910445+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3406,8 +3406,8 @@
      "title": "Ocmulgee Mounds National Park Redesignation Act",
      "introducedDate": "2026-06-24",
      "latestAction": {
-      "actionDate": "2026-12-18",
-      "text": "Presented to President."
+      "actionDate": "2026-12-30",
+      "text": "Signed by President."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
