@@ -1,8 +1,8 @@
 {
  "metadata": {
-  "generatedAt": "2027-01-01T11:59:10.220871+00:00",
+  "generatedAt": "2027-01-01T12:02:54.218565+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-12-31T14:24:32.740094+00:00",
+  "sourceGeneratedAt": "2027-01-01T12:02:48.848307+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0"
@@ -2705,7 +2705,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-31T14:06:43.035951+00:00",
+   "dataUpdatedAt": "2027-01-01T11:59:00.592247+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2749,8 +2749,8 @@
      "title": "FCRA Liability Harmonization Act",
      "introducedDate": "2025-10-17",
      "latestAction": {
-      "actionDate": "2026-06-30",
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 27 - 23."
+      "actionDate": "2026-12-31",
+      "text": "Placed on the Union Calendar, Calendar No. 864."
      },
      "policyArea": "Finance and Financial Sector",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5775"
@@ -3667,10 +3667,10 @@
     "url": "https://api.congress.gov/v3/member/J000288/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6139,
+    "count": 6140,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-12-30T13:54:54.686633+00:00",
+   "dataUpdatedAt": "2027-01-01T11:59:07.777778+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -3916,7 +3916,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 24,
-    "cosponsored": 936
+    "cosponsored": 937
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
