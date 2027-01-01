@@ -1,23 +1,23 @@
 {
  "congress": 119,
  "slug": "119th",
- "kind": "provisional",
- "frozenAt": "2026-11-25T20:45:25.825448+00:00",
+ "kind": "final",
+ "frozenAt": "2027-01-01T12:03:55.333798+00:00",
  "congressYears": [
   2025,
   2026
  ],
  "counts": {
   "members": 16,
-  "votes": 1627,
-  "sponsored": 401,
-  "cosponsored": 4713
+  "votes": 1744,
+  "sponsored": 417,
+  "cosponsored": 4805
  },
  "sources": {
-  "members": "2026-11-25T17:15:40.764138+00:00",
-  "votes": "2026-11-22T16:58:50.081149+00:00",
-  "scorecard": "2026-11-22T16:58:50.285908+00:00",
-  "sponsorship": "2026-11-25T17:15:40.764138+00:00"
+  "members": "2027-01-01T12:02:48.848307+00:00",
+  "votes": "2026-12-23T15:47:51.448206+00:00",
+  "scorecard": "2026-12-23T15:47:51.735133+00:00",
+  "sponsorship": "2027-01-01T12:02:48.848307+00:00"
  },
  "schemaVersion": "1.0.0"
 }

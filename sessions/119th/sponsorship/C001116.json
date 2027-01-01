@@ -18,14 +18,15 @@
   "Referred to the House Committee on Education and Workforce.",
   "Referred to the House Committee on Armed Services.",
   "Referred to the Committee on the Budget, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "Referred to the Committee on Natural Resources, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on the Judiciary, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Placed on the Union Calendar, Calendar No. 730.",
   "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "Ordered to be Reported (Amended) by the Yeas and Nays: 35 - 26.",
+  "Placed on the Union Calendar, Calendar No. 822.",
   "Referred to the Committee on Armed Services, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "Referred to the Committee on Financial Services, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "Presented to President.",
   "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
   "Referred to the House Committee on Science, Space, and Technology.",
   "Sponsor introductory remarks on measure. (CR H1317)",
@@ -45,7 +46,7 @@
   "Placed on the Union Calendar, Calendar No. 783.",
   "Motion to reconsider laid on the table Agreed to without objection.",
   "Referred to the House Committee on Foreign Affairs.",
-  "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+  "Signed by President.",
   "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
   "Referred to the Committee on the Budget, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "On motion to table Agreed to by the Yeas and Nays: 215 - 207, 2 Present (Roll no. 223).",
@@ -399,11 +400,29 @@
  "cosponsored": [
   [
    "HR",
+   "11369",
+   "Puerto Rico Self-Determination Act of 2026",
+   "2026-12-10",
+   "2026-12-10",
+   16,
+   0
+  ],
+  [
+   "HR",
+   "682",
+   "Heartbeat Protection Act of 2025",
+   "2026-11-30",
+   "2025-01-23",
+   2,
+   4
+  ],
+  [
+   "HR",
    "9656",
    "Illegal Alien Patient Reporting Act",
    "2026-11-10",
    "2026-07-13",
-   16,
+   17,
    3
   ],
   [
@@ -439,7 +458,7 @@
    "Firearm Access During Shutdowns Act",
    "2026-09-14",
    "2025-10-31",
-   17,
+   18,
    4
   ],
   [
@@ -457,7 +476,7 @@
    "Equal Campus Access Act of 2026",
    "2026-09-02",
    "2026-09-16",
-   18,
+   19,
    12
   ],
   [
@@ -484,16 +503,16 @@
    "Safeguarding Women from Chemical Abortion Act",
    "2026-09-01",
    "2026-03-12",
-   19,
+   20,
    8
   ],
   [
    "HR",
    "5688",
-   "Non-Domiciled CDL Integrity Act",
+   "Dalilah’s Law",
    "2026-09-01",
-   "2026-03-18",
-   20,
+   "2026-12-21",
+   21,
    7
   ],
   [
@@ -511,7 +530,7 @@
    "Commemorating the 13 United States servicemembers killed at Abbey Gate during and as a result of President Biden's disastrous Afghanistan withdrawal.",
    "2026-08-27",
    "2026-08-27",
-   21,
+   22,
    13
   ],
   [
@@ -529,7 +548,7 @@
    "Designation of English as the Official Language of the United States Act of 2025",
    "2026-07-30",
    "2025-03-03",
-   22,
+   23,
    0
   ],
   [
@@ -537,8 +556,8 @@
    "1628",
    "761st Tank Battalion Congressional Gold Medal Act",
    "2026-07-16",
-   "2025-02-26",
-   23,
+   "2026-12-22",
+   24,
    10
   ],
   [
@@ -619,7 +638,7 @@
    "Permanent Trump Secure Border Act",
    "2026-06-15",
    "2026-07-07",
-   24,
+   25,
    3
   ],
   [
@@ -628,7 +647,7 @@
    "Merit Restoration Act",
    "2026-06-10",
    "2026-06-02",
-   25,
+   26,
    17
   ],
   [
@@ -637,7 +656,7 @@
    "Choice in Automobile Retail Sales Act of 2025",
    "2026-06-10",
    "2025-03-27",
-   26,
+   27,
    1
   ],
   [
@@ -646,7 +665,7 @@
    "Secure the Border Act of 2026",
    "2026-06-08",
    "2026-07-07",
-   27,
+   28,
    3
   ],
   [
@@ -673,7 +692,7 @@
    "ASSIMILATION Act",
    "2026-06-03",
    "2026-05-14",
-   28,
+   29,
    3
   ],
   [
@@ -718,7 +737,7 @@
    "Equal Treatment for Farmers Act",
    "2026-04-20",
    "2026-04-20",
-   29,
+   30,
    18
   ],
   [
@@ -727,7 +746,7 @@
    "Chloe Cole Act of 2026",
    "2026-04-14",
    "2026-07-15",
-   30,
+   31,
    2
   ],
   [
@@ -736,7 +755,7 @@
    "Abortion Is Not Health Care Act of 2025",
    "2026-04-13",
    "2025-01-03",
-   31,
+   32,
    6
   ],
   [
@@ -754,7 +773,7 @@
    "Expanding Private Airport Security Screening Act",
    "2026-03-27",
    "2026-03-30",
-   27,
+   28,
    7
   ],
   [
@@ -763,7 +782,7 @@
    "No Federal Tax Dollars for Illegal Aliens Health Insurance Act of 2026",
    "2026-03-05",
    "2026-03-05",
-   16,
+   17,
    8
   ],
   [
@@ -772,7 +791,7 @@
    "Protect Liberty and End Warrantless Surveillance Act of 2026",
    "2026-03-05",
    "2026-03-05",
-   32,
+   33,
    13
   ],
   [
@@ -799,7 +818,7 @@
    "SAVE America Act",
    "2026-02-03",
    "2026-01-30",
-   33,
+   34,
    0
   ],
   [
@@ -817,7 +836,7 @@
    "Restoring Equal Opportunity Act",
    "2026-02-02",
    "2025-07-16",
-   28,
+   29,
    11
   ],
   [
@@ -835,7 +854,7 @@
    "To amend the Internal Revenue Code of 1986 to revoke the tax-exempt status of organizations that provide, or provide funding for, abortion.",
    "2026-01-30",
    "2026-01-30",
-   31,
+   32,
    6
   ],
   [
@@ -844,7 +863,7 @@
    "Pharmacists Fight Back [in Federal Employee Health Benefit Plans Act]",
    "2026-01-30",
    "2026-07-22",
-   34,
+   35,
    8
   ],
   [
@@ -853,7 +872,7 @@
    "Pharmacists Fight Back in Medicare and Medicaid Act",
    "2026-01-30",
    "2025-12-11",
-   16,
+   17,
    8
   ],
   [
@@ -862,7 +881,7 @@
    "Earmark Elimination Act of 2026",
    "2026-01-13",
    "2026-01-13",
-   35,
+   36,
    16
   ],
   [
@@ -871,7 +890,7 @@
    "Proposing an amendment to the Constitution of the United States requiring a balanced budget for the Federal Government.",
    "2026-01-12",
    "2026-03-18",
-   36,
+   37,
    14
   ],
   [
@@ -880,7 +899,7 @@
    "DISPOSAL Act",
    "2025-12-11",
    "2026-02-02",
-   37,
+   38,
    0
   ],
   [
@@ -889,7 +908,7 @@
    "More Affordable Care Act",
    "2025-12-09",
    "2025-12-09",
-   16,
+   17,
    8
   ],
   [
@@ -898,7 +917,7 @@
    "Putting Patients First Healthcare Freedom Act",
    "2025-12-09",
    "2025-12-09",
-   38,
+   39,
    8
   ],
   [
@@ -907,7 +926,7 @@
    "Denouncing dangerous and seditious rhetoric by Members of Congress and expressing condemnation of Senator Mark Kelly, Senator Elissa Slotkin, Representative Jason Crow, Representative Christopher Deluzio, Representative Maggie Goodlander, and Representative Chrissy Houlahan for attempting to sow disallegiance amongst members of the United States military and intelligence community and encouraging them to act against the Commander in Chief and President of the United States and violate the Uniform Code of Military Justice.",
    "2025-12-04",
    "2025-12-04",
-   39,
+   40,
    16
   ],
   [
@@ -925,7 +944,7 @@
    "Heat Workforce Standards Act of 2026",
    "2025-12-02",
    "2026-11-20",
-   40,
+   41,
    20
   ],
   [
@@ -943,7 +962,7 @@
    "Censuring and condemning Delegate Stacey Plaskett and removing her from the House Permanent Select Committee on Intelligence for conduct that reflects discreditably on the House of Representatives for colluding with convicted felony sex offender Jeffrey Epstein during a congressional hearing.",
    "2025-11-18",
    "2025-11-18",
-   41,
+   42,
    16
   ],
   [
@@ -952,7 +971,7 @@
    "Citizen Ballot Protection Act",
    "2025-11-18",
    "2025-11-18",
-   33,
+   34,
    0
   ],
   [
@@ -979,7 +998,7 @@
    "Second Amendment Restoration Act of 2025",
    "2025-11-12",
    "2025-11-12",
-   28,
+   29,
    4
   ],
   [
@@ -988,7 +1007,7 @@
    "Condemning the persecution of Christians in Nigeria and standing ready to support President Donald J. Trump in taking decisive action to end the existential threat that persecuted Christians face in Nigeria.",
    "2025-11-07",
    "2025-11-07",
-   42,
+   43,
    19
   ],
   [
@@ -1006,7 +1025,7 @@
    "No Tax Exemptions For Terror Act",
    "2025-11-04",
    "2025-10-31",
-   31,
+   32,
    6
   ],
   [
@@ -1015,7 +1034,7 @@
    "Expressing the sense of the House of Representatives that a statue of Charles \"Charlie\" James Kirk should be accepted for display in the House of Representatives wing of the United States Capitol to honor his enduring legacy of free expression, civic leadership, and unwavering commitment to the American principles of faith, family, and freedom.",
    "2025-10-31",
    "2025-10-31",
-   33,
+   34,
    16
   ],
   [
@@ -1060,7 +1079,7 @@
    "Free Speech Fairness Act",
    "2025-09-26",
    "2025-03-31",
-   31,
+   32,
    6
   ],
   [
@@ -1078,7 +1097,7 @@
    "Honoring the life and legacy of Charles Charlie James Kirk.",
    "2025-09-18",
    "2025-09-19",
-   41,
+   42,
    0
   ],
   [
@@ -1095,8 +1114,8 @@
    "5362",
    "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
    "2025-09-15",
-   "2026-07-21",
-   43,
+   "2026-12-30",
+   44,
    13
   ],
   [
@@ -1114,7 +1133,7 @@
    "American Protein Processing Modernization Act",
    "2025-08-26",
    "2026-01-13",
-   44,
+   45,
    18
   ],
   [
@@ -1168,7 +1187,7 @@
    "PRIME Act",
    "2025-07-23",
    "2025-07-23",
-   29,
+   30,
    18
   ],
   [
@@ -1186,7 +1205,7 @@
    "Condemning the slogan \"Globalize the Intifada\" as a call to violence against Israeli and Jewish people across the world and urging United States national, State, and local leaders to condemn it as such.",
    "2025-07-22",
    "2025-07-17",
-   42,
+   43,
    19
   ],
   [
@@ -1204,7 +1223,7 @@
    "To amend the Impoundment Control Act of 1974 to require prior approval from Congress before the Comptroller General may pursue a civil action under such Act, and for other purposes.",
    "2025-06-27",
    "2025-06-27",
-   45,
+   46,
    14
   ],
   [
@@ -1213,7 +1232,7 @@
    "Censuring Representative LaMonica McIver and removing her from the Committee on Homeland Security.",
    "2025-06-25",
    "2025-09-03",
-   46,
+   47,
    16
   ],
   [
@@ -1231,7 +1250,7 @@
    "Expressing support for the Geneva Consensus Declaration on Promoting Women's Health and Strengthening the Family and urging that the United States rejoin this historic declaration.",
    "2025-06-20",
    "2025-01-13",
-   42,
+   43,
    19
   ],
   [
@@ -1240,7 +1259,7 @@
    "FIREARM Act",
    "2025-06-06",
    "2025-09-10",
-   30,
+   31,
    4
   ],
   [
@@ -1249,7 +1268,7 @@
    "Restoring American Freedom Act",
    "2025-06-04",
    "2025-06-04",
-   42,
+   43,
    0
   ],
   [
@@ -1258,7 +1277,7 @@
    "Freedom to Invest in Tomorrow’s Workforce Act",
    "2025-06-04",
    "2025-02-07",
-   31,
+   32,
    6
   ],
   [
@@ -1267,7 +1286,7 @@
    "Life Month Resolution",
    "2025-06-03",
    "2025-06-03",
-   47,
+   48,
    8
   ],
   [
@@ -1294,7 +1313,7 @@
    "Protect Children’s Innocence Act",
    "2025-05-19",
    "2025-12-18",
-   48,
+   49,
    4
   ],
   [
@@ -1303,7 +1322,7 @@
    "Pet and Livestock Protection Act",
    "2025-05-15",
    "2025-12-18",
-   49,
+   50,
    1
   ],
   [
@@ -1321,7 +1340,7 @@
    "Iranian Terror Prevention Act",
    "2025-05-14",
    "2025-04-01",
-   50,
+   51,
    19
   ],
   [
@@ -1339,7 +1358,7 @@
    "Student Loan Marriage Penalty Elimination Act of 2025",
    "2025-05-08",
    "2025-05-08",
-   31,
+   32,
    6
   ],
   [
@@ -1348,7 +1367,7 @@
    "No Harm Act",
    "2025-05-08",
    "2025-03-26",
-   51,
+   52,
    8
   ],
   [
@@ -1357,7 +1376,7 @@
    "Enhanced Iran Sanctions Act of 2025",
    "2025-05-08",
    "2026-03-17",
-   52,
+   53,
    19
   ],
   [
@@ -1384,7 +1403,7 @@
    "FACE Act Repeal Act of 2025",
    "2025-04-08",
    "2025-06-10",
-   53,
+   54,
    4
   ],
   [
@@ -1393,7 +1412,7 @@
    "End Taxpayer Subsidies for Electric Vehicles Act",
    "2025-04-01",
    "2025-04-01",
-   31,
+   32,
    6
   ],
   [
@@ -1402,7 +1421,7 @@
    "Medicare Patient Access and Practice Stabilization Act of 2025",
    "2025-04-01",
    "2025-01-31",
-   16,
+   17,
    8
   ],
   [
@@ -1447,7 +1466,7 @@
    "To amend the Internal Revenue Code of 1986 to disallow the production tax credit and investment tax credit for offshore wind facilities placed in service in the inland navigable waters of the United States or the coastal waters of the United States.",
    "2025-03-25",
    "2025-03-18",
-   31,
+   32,
    6
   ],
   [
@@ -1456,7 +1475,7 @@
    "Unlocking our Domestic LNG Potential Act of 2025",
    "2025-03-25",
    "2025-12-08",
-   54,
+   55,
    9
   ],
   [
@@ -1465,7 +1484,7 @@
    "No Deductions for Marijuana Businesses Act",
    "2025-03-25",
    "2025-02-21",
-   31,
+   32,
    6
   ],
   [
@@ -1474,7 +1493,7 @@
    "FAIR PREP Act of 2025",
    "2025-03-25",
    "2025-01-15",
-   31,
+   32,
    6
   ],
   [
@@ -1492,7 +1511,7 @@
    "Military Spouse Hiring Act",
    "2025-03-18",
    "2025-03-11",
-   31,
+   32,
    6
   ],
   [
@@ -1510,7 +1529,7 @@
    "Removing a certain Member from a certain standing committee of the House.",
    "2025-03-10",
    "2025-03-10",
-   55,
+   56,
    16
   ],
   [
@@ -1518,8 +1537,8 @@
    "1919",
    "Anti-CBDC Surveillance State Act",
    "2025-03-06",
-   "2025-07-17",
-   41,
+   "2026-12-18",
+   57,
    10
   ],
   [
@@ -1528,7 +1547,7 @@
    "Censuring Representative Al Green of Texas.",
    "2025-03-05",
    "2025-03-05",
-   55,
+   56,
    16
   ],
   [
@@ -1537,7 +1556,7 @@
    "No Tax Breaks for Sanctuary Cities Act",
    "2025-03-05",
    "2025-03-05",
-   31,
+   32,
    6
   ],
   [
@@ -1564,7 +1583,7 @@
    "Expressing support for the Iranian people's desires for a democratic, secular, and nonnuclear Republic of Iran, and condemning the Iranian regime's terrorism, regional proxy war, internal suppression, and for other purposes.",
    "2025-02-26",
    "2025-02-26",
-   42,
+   43,
    19
   ],
   [
@@ -1573,7 +1592,7 @@
    "To designate the U.S. National Poultry Research Center of the Department of Agriculture located in Athens, Georgia, as the \"Abit Massey Poultry Research Center\".",
    "2025-02-26",
    "2025-03-20",
-   44,
+   45,
    18
   ],
   [
@@ -1582,7 +1601,7 @@
    "Expressing condolences to the families, friends, and loved ones of the victims of the crash of American Eagle Flight 5342 and PAT 25, and for other purposes.",
    "2025-02-24",
    "2025-03-03",
-   41,
+   42,
    7
   ],
   [
@@ -1591,7 +1610,7 @@
    "Protecting Privacy in Purchases Act",
    "2025-02-18",
    "2026-07-15",
-   56,
+   57,
    10
   ],
   [
@@ -1600,7 +1619,7 @@
    "Death Tax Repeal Act",
    "2025-02-13",
    "2025-02-13",
-   31,
+   32,
    6
   ],
   [
@@ -1618,7 +1637,7 @@
    "Emergency Border Control Resolution",
    "2025-02-10",
    "2025-02-10",
-   57,
+   58,
    14
   ],
   [
@@ -1627,7 +1646,7 @@
    "Respect State Housing Laws Act",
    "2025-02-06",
    "2026-02-25",
-   58,
+   59,
    11
   ],
   [
@@ -1645,7 +1664,7 @@
    "Protection of Women in Olympic and Amateur Sports Act of 2026",
    "2025-02-05",
    "2026-02-17",
-   59,
+   60,
    22
   ],
   [
@@ -1663,7 +1682,7 @@
    "Dismantle DEI Act of 2025",
    "2025-02-04",
    "2025-02-04",
-   60,
+   61,
    15
   ],
   [
@@ -1690,7 +1709,7 @@
    "Safeguarding American Workers’ Benefits Act",
    "2025-01-28",
    "2025-01-28",
-   31,
+   32,
    6
   ],
   [
@@ -1717,7 +1736,7 @@
    "CBO Show Your Work Act",
    "2025-01-24",
    "2025-01-24",
-   57,
+   58,
    14
   ],
   [
@@ -1744,7 +1763,7 @@
    "Main Street Tax Certainty Act",
    "2025-01-23",
    "2025-01-23",
-   31,
+   32,
    6
   ],
   [
@@ -1780,7 +1799,7 @@
    "No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
    "2025-01-22",
    "2025-01-22",
-   61,
+   62,
    8
   ],
   [
@@ -1807,7 +1826,7 @@
    "Offshore Lands Authorities Act of 2025",
    "2025-01-16",
    "2025-05-20",
-   62,
+   63,
    9
   ],
   [
@@ -1816,7 +1835,7 @@
    "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers\".",
    "2025-01-16",
    "2025-05-09",
-   63,
+   64,
    9
   ],
   [
@@ -1825,7 +1844,7 @@
    "Repealing Big Brother Overreach Act",
    "2025-01-15",
    "2026-06-18",
-   64,
+   65,
    10
   ],
   [
@@ -1834,7 +1853,7 @@
    "No Subsidies for Wealthy Universities Act",
    "2025-01-15",
    "2025-01-15",
-   65,
+   66,
    12
   ],
   [
@@ -1861,7 +1880,7 @@
    "Healthcare Freedom Act of 2025",
    "2025-01-09",
    "2025-01-09",
-   31,
+   32,
    6
   ],
   [
@@ -1870,7 +1889,7 @@
    "Panama Canal Repurchase Act of 2025",
    "2025-01-09",
    "2025-01-09",
-   42,
+   43,
    19
   ],
   [
@@ -1897,7 +1916,7 @@
    "Preventing Violence Against Women by Illegal Aliens Act",
    "2025-01-09",
    "2025-01-17",
-   48,
+   49,
    3
   ],
   [
@@ -1906,7 +1925,7 @@
    "Providing the sense of the House of Representatives that the House should not adjourn until the annual appropriation bills within the jurisdiction of all the subcommittees of the Committee on Appropriations for the current fiscal year are enacted into law.",
    "2025-01-07",
    "2025-01-07",
-   66,
+   67,
    14
   ],
   [
@@ -1915,7 +1934,7 @@
    "Born-Alive Abortion Survivors Protection Act",
    "2025-01-06",
    "2025-01-24",
-   48,
+   49,
    4
   ],
   [
@@ -1933,7 +1952,7 @@
    "TCJA Permanency Act",
    "2025-01-03",
    "2025-01-03",
-   31,
+   32,
    6
   ],
   [
@@ -1951,7 +1970,7 @@
    "Constitutional Concealed Carry Reciprocity Act of 2025",
    "2025-01-03",
    "2025-10-03",
-   67,
+   68,
    4
   ],
   [
@@ -1960,7 +1979,7 @@
    "Laken Riley Act",
    "2025-01-03",
    "2025-02-10",
-   68,
+   69,
    3
   ],
   [
@@ -1969,7 +1988,7 @@
    "FairTax Act of 2025",
    "2025-01-03",
    "2025-01-03",
-   31,
+   32,
    6
   ],
   [

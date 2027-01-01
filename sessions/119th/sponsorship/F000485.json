@@ -11,11 +11,17 @@
   "Referred to the Committee on Ways and Means, and in addition to the Committees on Energy and Commerce, Financial Services, Education and Workforce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the House Committee on Financial Services.",
   "Motion to reconsider laid on the table Agreed to without objection.",
+  "Referred to the House Committee on Ways and Means.",
+  "Referred to the Subcommittee on Forestry and Horticulture.",
+  "Referred to the Committee on Financial Services, and in addition to the Committees on Foreign Affairs, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "Ordered to be Reported (Amended) by the Yeas and Nays: 15 - 8.",
+  "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on the Judiciary, Education and Workforce, Armed Services, Foreign Affairs, Financial Services, Energy and Commerce, Transportation and Infrastructure, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the House Committee on Agriculture.",
   "Placed on the Union Calendar, Calendar No. 783.",
   "Referred to the House Committee on Energy and Commerce.",
   "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "Referred to the House Committee on Ways and Means.",
   "Referred to the Subcommittee on Water Resources and Environment.",
   "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
@@ -23,25 +29,24 @@
   "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on Armed Services, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Education and Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "Referred to the Committee on Natural Resources, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 38 - 0.",
+  "Subcommittee Hearings Held",
+  "Signed by President.",
+  "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1012, Part I.",
   "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the House Committee on Transportation and Infrastructure.",
   "Motion to proceed to consideration of measure withdrawn in Senate. (CR S5199)",
   "Referred to the House Committee on Science, Space, and Technology.",
   "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
-  "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
   "Referred to the Committee on Rules, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "Referred to the Committee on Financial Services, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "Presented to President.",
   "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.",
   "Referred to the Subcommittee on Health.",
   "Referred to the House Committee on Armed Services.",
-  "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "On motion to suspend the rules and pass Failed by the Yeas and Nays: (2/3 required): 250 - 173 (Roll no. 372).",
   "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, Education and Workforce, the Judiciary, Armed Services, Veterans' Affairs, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on the Judiciary, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 35 - 14.",
-  "Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Small Business, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "Forwarded by Subcommittee to Full Committee by Voice Vote.",
   "Referred to the Subcommittee on Nutrition and Foreign Agriculture."
@@ -57,13 +62,14 @@
   "Social Welfare",
   "Crime and Law Enforcement",
   "Commerce",
+  "Taxation",
   "Agriculture and Food",
+  "International Affairs",
+  "Housing and Community Development",
+  "Civil Rights and Liberties, Minority Issues",
   "Labor and Employment",
   "Health",
-  "Civil Rights and Liberties, Minority Issues",
-  "Taxation",
   "Emergency Management",
-  "International Affairs",
   "Foreign Trade and International Finance",
   "Public Lands and Natural Resources",
   "Finance and Financial Sector",
@@ -223,12 +229,111 @@
  "cosponsored": [
   [
    "HR",
+   "11265",
+   "H–1B Enforcement and Accountability Act of 2026",
+   "2026-12-21",
+   "2026-12-08",
+   4,
+   5
+  ],
+  [
+   "HR",
+   "11121",
+   "Investing in America’s Children Act",
+   "2026-12-21",
+   "2026-11-19",
+   9,
+   10
+  ],
+  [
+   "HR",
+   "7195",
+   "Timber Harvesters, Haulers, and Landowners Market Disruptions Relief Act",
+   "2026-12-15",
+   "2026-05-20",
+   10,
+   11
+  ],
+  [
+   "HR",
+   "11366",
+   "Defend Our Soil Act",
+   "2026-12-14",
+   "2026-12-10",
+   11,
+   12
+  ],
+  [
+   "HR",
+   "7651",
+   "Chloe Cole Act of 2026",
+   "2026-12-11",
+   "2026-07-15",
+   12,
+   4
+  ],
+  [
+   "HR",
+   "4620",
+   "To amend title 18, United States Code, to include rioting in the definition of racketeering activity.",
+   "2026-12-11",
+   "2025-07-22",
+   4,
+   8
+  ],
+  [
+   "HR",
+   "4448",
+   "Restoring Equal Opportunity Act",
+   "2026-12-11",
+   "2025-07-16",
+   13,
+   13
+  ],
+  [
+   "HR",
+   "925",
+   "Dismantle DEI Act of 2025",
+   "2026-12-11",
+   "2025-02-04",
+   14,
+   14
+  ],
+  [
+   "HR",
+   "10582",
+   "Motion Picture, Television, and Entertainment Revitalization Act",
+   "2026-12-09",
+   "2026-09-24",
+   9,
+   10
+  ],
+  [
+   "HR",
+   "2395",
+   "SHORT Act",
+   "2026-12-08",
+   "2025-03-27",
+   15,
+   10
+  ],
+  [
+   "HR",
+   "8836",
+   "Know Your American Customer Act",
+   "2026-12-01",
+   "2026-05-14",
+   7,
+   5
+  ],
+  [
+   "HR",
    "4362",
    "AFIDA Improvements Act of 2025",
    "2026-11-18",
    "2025-07-14",
-   9,
-   10
+   16,
+   11
   ],
   [
    "HR",
@@ -254,8 +359,8 @@
    "Heat Workforce Standards Act of 2026",
    "2026-11-17",
    "2026-11-20",
-   10,
-   11
+   17,
+   15
   ],
   [
    "HR",
@@ -290,8 +395,8 @@
    "SAVE Moms and Babies Act of 2025",
    "2026-10-26",
    "2025-01-23",
-   11,
-   12
+   18,
+   16
   ],
   [
    "HR",
@@ -299,8 +404,8 @@
    "No Taxpayer Funding for Abortion and Abortion Insurance Full Disclosure Act of 2025",
    "2026-10-26",
    "2025-01-22",
-   12,
-   12
+   19,
+   16
   ],
   [
    "HRES",
@@ -309,7 +414,7 @@
    "2026-10-13",
    "2026-06-09",
    4,
-   13
+   14
   ],
   [
    "HR",
@@ -326,8 +431,8 @@
    "To amend the Internal Revenue Code of 1986 to provide parity in the taxation of professional sports franchises under the limitation on the deduction for certain employee remuneration, and for other purposes.",
    "2026-10-05",
    "2026-10-01",
-   13,
-   14
+   9,
+   10
   ],
   [
    "HR",
@@ -335,8 +440,8 @@
    "PFAS Alternatives Act",
    "2026-10-01",
    "2025-05-06",
-   14,
-   15
+   20,
+   17
   ],
   [
    "HR",
@@ -353,8 +458,8 @@
    "Iran Human Rights, Internet Freedom, and Accountability Act of 2026",
    "2026-09-17",
    "2026-02-20",
-   15,
-   16
+   21,
+   12
   ],
   [
    "HRES",
@@ -362,7 +467,7 @@
    "Supporting the designation of the week of September 20 through September 26, 2026, as \"Gold Star Families Remembrance Week\".",
    "2026-09-16",
    "2026-09-16",
-   16,
+   22,
    0
   ],
   [
@@ -371,8 +476,8 @@
    "To provide for a temporary prohibition on the export of diesel fuel.",
    "2026-09-16",
    "2026-09-16",
-   17,
-   17
+   23,
+   18
   ],
   [
    "HR",
@@ -380,8 +485,8 @@
    "Diesel Price Reduction Act of 2026",
    "2026-09-16",
    "2026-09-16",
-   17,
-   17
+   23,
+   18
   ],
   [
    "HR",
@@ -398,7 +503,7 @@
    "MAGA Act",
    "2026-09-15",
    "2026-09-15",
-   18,
+   24,
    3
   ],
   [
@@ -407,8 +512,8 @@
    "United States-Israel FUTURES Act of 2026",
    "2026-09-14",
    "2026-02-12",
-   19,
-   16
+   25,
+   12
   ],
   [
    "HR",
@@ -416,8 +521,8 @@
    "Ensuring Lasting Smiles Act",
    "2026-09-10",
    "2025-05-08",
-   20,
-   12
+   26,
+   16
   ],
   [
    "HRES",
@@ -425,7 +530,7 @@
    "Commemorating the 13 United States servicemembers killed at Abbey Gate during and as a result of President Biden's disastrous Afghanistan withdrawal.",
    "2026-09-03",
    "2026-08-27",
-   19,
+   25,
    0
   ],
   [
@@ -434,17 +539,17 @@
    "Stop EU Overreach Act",
    "2026-09-03",
    "2026-07-23",
-   13,
-   17
+   9,
+   18
   ],
   [
    "HR",
    "9849",
    "Tuskegee Airmen Memorial Act of 2026",
    "2026-09-03",
-   "2026-07-22",
-   21,
-   18
+   "2026-12-09",
+   27,
+   19
   ],
   [
    "HR",
@@ -452,8 +557,8 @@
    "Grown in America Act of 2025",
    "2026-09-03",
    "2025-02-27",
-   13,
-   14
+   9,
+   10
   ],
   [
    "HCONRES",
@@ -469,9 +574,9 @@
    "4382",
    "America’s Olympic and Paralympic Games Commemorative Coins Act",
    "2026-09-01",
-   "2025-07-14",
-   7,
-   19
+   "2026-12-30",
+   28,
+   20
   ],
   [
    "HR",
@@ -479,8 +584,8 @@
    "To amend the Internal Revenue Code of 1986 to modify the railroad track maintenance credit.",
    "2026-08-31",
    "2025-01-16",
-   13,
-   14
+   9,
+   10
   ],
   [
    "HCONRES",
@@ -489,7 +594,7 @@
    "2026-08-31",
    "2025-02-13",
    4,
-   20
+   21
   ],
   [
    "HR",
@@ -498,16 +603,16 @@
    "2026-08-27",
    "2026-08-27",
    4,
-   16
+   12
   ],
   [
    "HR",
    "9641",
    "Essential Caregivers Act of 2026",
    "2026-08-27",
-   "2026-07-15",
-   22,
-   12
+   "2026-12-31",
+   29,
+   16
   ],
   [
    "HR",
@@ -524,8 +629,8 @@
    "Healthy H2O Act",
    "2026-07-27",
    "2025-07-23",
-   9,
-   21
+   16,
+   22
   ],
   [
    "HR",
@@ -533,7 +638,7 @@
    "No Leniency for Fentanyl Dealers Act",
    "2026-07-23",
    "2026-07-23",
-   23,
+   30,
    8
   ],
   [
@@ -551,8 +656,8 @@
    "TRUTH in Coverage Act of 2026",
    "2026-07-16",
    "2026-07-16",
-   20,
-   12
+   26,
+   16
   ],
   [
    "HRES",
@@ -579,7 +684,7 @@
    "2026-06-30",
    "2026-06-30",
    4,
-   13
+   14
   ],
   [
    "HR",
@@ -596,8 +701,8 @@
    "GHOSTRUCK Act",
    "2026-06-30",
    "2026-06-18",
-   24,
-   22
+   31,
+   23
   ],
   [
    "HR",
@@ -605,8 +710,8 @@
    "Ratepayer Protection Act",
    "2026-06-30",
    "2026-09-30",
-   25,
-   23
+   32,
+   24
   ],
   [
    "HR",
@@ -614,8 +719,8 @@
    "Merit Restoration Act",
    "2026-06-30",
    "2026-06-02",
-   26,
-   20
+   33,
+   21
   ],
   [
    "HR",
@@ -623,8 +728,8 @@
    "Trump Accounts for All Generations Act",
    "2026-06-30",
    "2026-04-15",
-   13,
-   14
+   9,
+   10
   ],
   [
    "HRES",
@@ -632,8 +737,8 @@
    "Support for the designation of the week of June 29 through July 4, 2026, as \"National Tire Safety Week\" in the United States, and supporting the goals and ideals of National Tire Safety Week to educate American motorists about the importance of proper tire care and maintenance.",
    "2026-06-29",
    "2026-06-29",
-   24,
-   22
+   31,
+   23
   ],
   [
    "HR",
@@ -650,8 +755,8 @@
    "Efficient Nuclear Licensing Hearings Act",
    "2026-06-29",
    "2026-11-12",
-   27,
-   23
+   34,
+   24
   ],
   [
    "HR",
@@ -659,17 +764,17 @@
    "End EPA Abuse Act of 2026",
    "2026-06-25",
    "2026-06-25",
-   11,
-   21
+   18,
+   22
   ],
   [
    "HR",
    "9416",
    "Ocmulgee Mounds National Park Redesignation Act",
    "2026-06-24",
-   "2026-11-18",
+   "2026-12-30",
    28,
-   18
+   19
   ],
   [
    "HR",
@@ -695,8 +800,8 @@
    "To amend the Congressional Budget and Impoundment Control Act of 1974 to establish certain procedures for consideration of annual appropriation bills, and for other purposes.",
    "2026-06-04",
    "2026-04-20",
-   29,
-   24
+   35,
+   25
   ],
   [
    "HRES",
@@ -705,7 +810,7 @@
    "2026-06-03",
    "2026-06-03",
    1,
-   25
+   26
   ],
   [
    "HR",
@@ -713,7 +818,7 @@
    "CLEAR LABELS Act",
    "2026-06-03",
    "2026-04-14",
-   30,
+   36,
    9
   ],
   [
@@ -721,9 +826,9 @@
    "1628",
    "761st Tank Battalion Congressional Gold Medal Act",
    "2026-06-03",
-   "2025-02-26",
-   31,
-   19
+   "2026-12-22",
+   37,
+   20
   ],
   [
    "HR",
@@ -731,8 +836,8 @@
    "Repeal the NFA Act",
    "2026-06-03",
    "2025-01-13",
-   13,
-   14
+   9,
+   10
   ],
   [
    "HR",
@@ -758,8 +863,8 @@
    "Buying American Cotton Act of 2026",
    "2026-06-02",
    "2026-01-22",
-   13,
-   14
+   9,
+   10
   ],
   [
    "HR",
@@ -767,8 +872,8 @@
    "Chip Security Act",
    "2026-06-02",
    "2026-03-26",
-   32,
-   17
+   38,
+   18
   ],
   [
    "HR",
@@ -794,7 +899,7 @@
    "Never Fight Alone Act",
    "2026-05-26",
    "2026-06-05",
-   33,
+   39,
    0
   ],
   [
@@ -803,7 +908,7 @@
    "Servicemember Payment Data Privacy and Security Act",
    "2026-05-22",
    "2026-05-13",
-   34,
+   40,
    0
   ],
   [
@@ -812,16 +917,16 @@
    "Small Business Tax Cut Act",
    "2026-05-22",
    "2026-04-21",
-   13,
-   14
+   9,
+   10
   ],
   [
    "HJRES",
    "152",
    "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
    "2026-05-22",
-   "2026-03-19",
-   4,
+   "2026-12-16",
+   41,
    3
   ],
   [
@@ -848,8 +953,8 @@
    "SNAP Fraud Reporting Act of 2026",
    "2026-05-19",
    "2026-03-19",
-   9,
-   10
+   16,
+   11
   ],
   [
    "HR",
@@ -866,8 +971,8 @@
    "End the Vaccine Carveout Act",
    "2026-05-19",
    "2025-07-23",
-   11,
-   12
+   18,
+   16
   ],
   [
    "HR",
@@ -875,7 +980,7 @@
    "ASSIMILATION Act",
    "2026-05-15",
    "2026-05-14",
-   35,
+   13,
    5
   ],
   [
@@ -884,7 +989,7 @@
    "Veteran Suicide Prevention Act",
    "2026-05-14",
    "2026-01-22",
-   33,
+   39,
    0
   ],
   [
@@ -893,7 +998,7 @@
    "Americans First Immigration Act",
    "2026-05-13",
    "2026-04-29",
-   35,
+   13,
    5
   ],
   [
@@ -938,7 +1043,7 @@
    "Make DC Square Again Act",
    "2026-04-30",
    "2026-04-22",
-   18,
+   24,
    3
   ],
   [
@@ -947,8 +1052,8 @@
    "Great American Healthcare Plan",
    "2026-04-30",
    "2026-04-16",
-   36,
-   14
+   42,
+   10
   ],
   [
    "HRES",
@@ -956,7 +1061,7 @@
    "Condemning the attempted assassination of President Donald J. Trump on April 25, 2026, condemning the multiple attempts against the President's life, and recognizing the critical mission of the Department of Homeland Security.",
    "2026-04-28",
    "2026-04-28",
-   37,
+   43,
    3
   ],
   [
@@ -966,7 +1071,7 @@
    "2026-04-28",
    "2026-04-16",
    4,
-   13
+   14
   ],
   [
    "HR",
@@ -974,8 +1079,8 @@
    "Muslim Brotherhood Terrorist Designation Act of 2025",
    "2026-04-27",
    "2025-12-03",
-   38,
-   16
+   44,
+   12
   ],
   [
    "HR",
@@ -983,7 +1088,7 @@
    "SHUSH Act",
    "2026-04-22",
    "2025-01-31",
-   39,
+   15,
    8
   ],
   [
@@ -993,7 +1098,7 @@
    "2026-04-22",
    "2025-01-24",
    4,
-   13
+   14
   ],
   [
    "HRES",
@@ -1001,7 +1106,7 @@
    "Encouraging military discounts in honor of the 250th anniversary of the United States.",
    "2026-04-21",
    "2026-04-21",
-   40,
+   45,
    0
   ],
   [
@@ -1055,7 +1160,7 @@
    "HONOR Gold Star Families Act",
    "2026-04-20",
    "2026-03-12",
-   34,
+   40,
    0
   ],
   [
@@ -1073,7 +1178,7 @@
    "PRESS Act",
    "2026-04-16",
    "2026-07-15",
-   41,
+   46,
    8
   ],
   [
@@ -1118,8 +1223,8 @@
    "LAND Act",
    "2026-04-15",
    "2025-04-04",
-   42,
-   10
+   47,
+   11
   ],
   [
    "HR",

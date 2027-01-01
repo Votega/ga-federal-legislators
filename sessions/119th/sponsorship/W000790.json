@@ -2,14 +2,15 @@
  "bioguideId": "W000790",
  "congress": 119,
  "actions": [
-  "Referred to the Committee on the Judiciary. (text: CR S5846)",
+  "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5847; text: CR S5845)",
-  "Read twice and referred to the Committee on Energy and Natural Resources under authority of the order of the Senate of 09/30/2026.",
+  "Committee on Energy and Natural Resources. Hearings held.",
   "Read twice and referred to the Committee on Finance.",
   "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S4570-4571)",
   "Read twice and referred to the Committee on Environment and Public Works.",
   "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 47 - 48. Record Vote Number: 174.",
   "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "Held at the desk.",
   "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 50 - 50. Record Vote Number: 122. (consideration: CR S2265)",
   "Motion to proceed to consideration of measure rejected in Senate by Voice Vote. (consideration: CR S2267)",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S263; text: CR S260)",
@@ -18,10 +19,14 @@
   "Read twice and referred to the Committee on Armed Services.",
   "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
   "Committee on Health, Education, Labor, and Pensions. Hearings held.",
-  "Read twice and referred to the Committee on the Judiciary.",
+  "Signed by President.",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S76; text: CR S81)",
-  "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+  "Read twice and referred to the Committee on the Judiciary.",
   "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+  "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+  "Read twice and referred to the Committee on Finance. (Sponsor introductory remarks on measure: CR S8278-8279)",
+  "Placed on Senate Legislative Calendar under General Orders. Calendar No. 764.",
+  "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5711-5714; text: CR S5725)",
   "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5525)",
   "Read twice and referred to the Committee on Foreign Relations.",
@@ -35,7 +40,6 @@
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4882; text: CR S4861-4862)",
   "Read twice and referred to the Committee on Finance. (text: CR S4673-4674)",
   "Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-  "Held at the desk.",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4530; text: CR S4525)",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4365; text: CR S4392)",
   "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
@@ -71,7 +75,6 @@
   "Committee on Homeland Security and Governmental Affairs Senate Permanent Subcommittee on Investigations. Hearings held.",
   "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S1058)",
   "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S1789)",
-  "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
   "Placed on Senate Legislative Calendar under General Orders. Calendar No. 439.",
   "Placed on Senate Legislative Calendar under General Orders. Calendar No. 141.",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S716; text: CR S712)",
@@ -118,13 +121,11 @@
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4856; text: CR S4830)",
   "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5475; text: CR S4828)",
   "Read twice and referred to the Committee on the Judiciary. (text: CR S4821)",
-  "Placed on Senate Legislative Calendar under General Orders. Calendar No. 537.",
   "Placed on Senate Legislative Calendar under General Orders. Calendar No. 79.",
   "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S4704-4705)",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4373; text: CR S4372)",
   "Referred to the Committee on Foreign Relations. (text: CR S3011-3012)",
   "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S4320)",
-  "Placed on Senate Legislative Calendar under General Orders. Calendar No. 42.",
   "Referred to the Committee on the Judiciary. (text: CR S3062-3064)",
   "Placed on Senate Legislative Calendar under General Orders. Calendar No. 441.",
   "Placed on Senate Legislative Calendar under General Orders. Calendar No. 77.",
@@ -145,7 +146,6 @@
   "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S3142; text: 05/08/2025 CR S2844-2845)",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2831; text: CR S2842-2843)",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2753; text: CR S2758)",
-  "Placed on Senate Legislative Calendar under General Orders. Calendar No. 352.",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2710; text: CR S2718-2719)",
   "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2643; text: CR S2669)",
   "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S2570-2571)",
@@ -190,18 +190,19 @@
   "Government Operations and Politics",
   "Armed Forces and National Security",
   "Agriculture and Food",
+  "Crime and Law Enforcement",
+  "Animals",
+  "Emergency Management",
+  "Civil Rights and Liberties, Minority Issues",
+  "Law",
   "Congress",
   "Energy",
   "Environmental Protection",
-  "Crime and Law Enforcement",
   "Foreign Trade and International Finance",
-  "Law",
   "Commerce",
   "Families",
   "Labor and Employment",
-  "Civil Rights and Liberties, Minority Issues",
   "Native Americans",
-  "Emergency Management",
   "Science, Technology, Communications",
   "Social Welfare",
   "Housing and Community Development",
@@ -213,7 +214,7 @@
    "974",
    "A resolution designating November 29, 2026, as \"Drive Safer Sunday\".",
    "2026-11-20",
-   "2026-11-20",
+   "2026-11-30",
    0,
    0
   ],
@@ -231,7 +232,7 @@
    "5690",
    "Renewing the Dream Act",
    "2026-10-15",
-   "2026-10-15",
+   "2026-12-09",
    2,
    2
   ],
@@ -285,8 +286,8 @@
    "4167",
    "HBCU Research Capacity Act",
    "2026-03-24",
-   "2026-03-24",
-   7,
+   "2026-12-11",
+   8,
    1
   ],
   [
@@ -295,7 +296,7 @@
    "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by Bureau of Consumer Financial Protection relating to the withdrawal of the rule relating to \"Debt Collection Practices (Regulation F); Deceptive and Unfair Collection of Medical Debt\".",
    "2026-03-19",
    "2026-05-13",
-   8,
+   9,
    7
   ],
   [
@@ -304,7 +305,7 @@
    "A joint resolution providing for congressional disapproval under chapter 8 of  title 5, United States Code, of the rule submitted by the Bureau of Consumer Financial Protection relating to the withdrawal of the rule relating to \"Fair Credit Reporting; Name-Only Matching Procedures\".",
    "2026-03-19",
    "2026-05-13",
-   9,
+   10,
    7
   ],
   [
@@ -322,7 +323,7 @@
    "A resolution honoring the life and legacy of Reverend Richard Smallwood, a world-class composer, pianist, and arranger.",
    "2026-01-15",
    "2026-01-15",
-   10,
+   11,
    8
   ],
   [
@@ -331,7 +332,7 @@
    "Original Resolution Honoring Alpha Phi Alpha",
    "2025-12-08",
    "2025-12-08",
-   11,
+   12,
    9
   ],
   [
@@ -340,7 +341,7 @@
    "A resolution designating November 30, 2025, as \"Drive Safer Sunday\".",
    "2025-11-20",
    "2025-12-02",
-   12,
+   13,
    0
   ],
   [
@@ -349,7 +350,7 @@
    "ANCHOR for Military Families Act",
    "2025-11-18",
    "2025-11-18",
-   13,
+   14,
    10
   ],
   [
@@ -358,7 +359,7 @@
    "Commissary Healthy Options and servicemember Welfare (CHOW) Act",
    "2025-09-11",
    "2025-09-11",
-   13,
+   14,
    10
   ],
   [
@@ -376,7 +377,7 @@
    "Fair Debt Collection Practices for Servicemembers Act",
    "2025-07-24",
    "2025-07-24",
-   14,
+   15,
    7
   ],
   [
@@ -385,7 +386,7 @@
    "HEADWAY Act",
    "2025-07-17",
    "2026-03-19",
-   15,
+   16,
    1
   ],
   [
@@ -394,7 +395,7 @@
    "Appraisal Modernization Act",
    "2025-07-17",
    "2025-07-17",
-   14,
+   15,
    7
   ],
   [
@@ -420,8 +421,8 @@
    "1939",
    "BARK Act of 2025",
    "2025-06-04",
-   "2025-06-04",
-   16,
+   "2026-12-30",
+   17,
    11
   ],
   [
@@ -439,7 +440,7 @@
    "BAH Restoration Act",
    "2025-03-25",
    "2025-03-25",
-   13,
+   14,
    10
   ],
   [
@@ -466,7 +467,7 @@
    "Downpayment Toward Equity Act of 2025",
    "2025-03-11",
    "2025-03-11",
-   14,
+   15,
    7
   ],
   [
@@ -484,19 +485,109 @@
    "A resolution honoring the life and legacy of President Jimmy Carter and commending President Jimmy Carter for his life-long career of public service, humanitarian leadership, diplomacy, and courageous advocacy.",
    "2025-01-09",
    "2025-01-09",
-   17,
+   18,
    9
   ]
  ],
  "cosponsored": [
   [
    "S",
-   "5819",
-   "A bill to amend title 28, United States Code, to authorize additional judges for the circuit and district courts, to require a study on the composition of certain judicial circuits, and for other purposes.",
-   "2026-11-20",
-   "2026-11-20",
-   16,
+   "4",
+   "A bill to provide for the long-term improvement of Historically Black Colleges and Universities, and for other purposes.",
+   "2026-12-20",
+   "2026-12-20",
+   7,
    -1
+  ],
+  [
+   "S",
+   "5037",
+   "MediKids Act",
+   "2026-12-18",
+   "2026-07-21",
+   3,
+   4
+  ],
+  [
+   "S",
+   "5946",
+   "761st Tank Battalion Congressional Gold Medal Act",
+   "2026-12-16",
+   "2026-12-11",
+   15,
+   -1
+  ],
+  [
+   "S",
+   "5929",
+   "KEEP Medicaid Coverage Act of 2026",
+   "2026-12-11",
+   "2026-12-11",
+   3,
+   -1
+  ],
+  [
+   "S",
+   "1892",
+   "Crime Victims Fund Stabilization Act of 2025",
+   "2026-12-11",
+   "2025-05-22",
+   19,
+   12
+  ],
+  [
+   "S",
+   "1538",
+   "Better CARE for Animals Act of 2025",
+   "2026-12-10",
+   "2025-04-30",
+   20,
+   13
+  ],
+  [
+   "S",
+   "717",
+   "Increasing Access to Quality Cardiac Rehabilitation Care Act of 2025",
+   "2026-12-10",
+   "2025-02-25",
+   3,
+   4
+  ],
+  [
+   "S",
+   "5857",
+   "Post-Disaster Protection Act",
+   "2026-12-08",
+   "2026-12-03",
+   21,
+   14
+  ],
+  [
+   "S",
+   "3267",
+   "ASAP Act",
+   "2026-12-03",
+   "2025-11-20",
+   22,
+   4
+  ],
+  [
+   "S",
+   "4767",
+   "Renewing the African American Civil Rights Network Act",
+   "2026-12-01",
+   "2026-12-03",
+   23,
+   15
+  ],
+  [
+   "S",
+   "5819",
+   "JUDGES Act of 2026",
+   "2026-11-20",
+   "2026-11-20",
+   19,
+   16
   ],
   [
    "SRES",
@@ -504,17 +595,17 @@
    "A resolution designating November 19, 2026, as \"National Rural Health Day\".",
    "2026-11-19",
    "2026-11-19",
-   18,
+   24,
    4
   ],
   [
    "S",
    "5808",
-   "A bill to amend the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to allow individuals with drug offenses to receive benefits under the supplemental nutrition assistance program, and for other purposes.",
+   "RESTORE Act of 2026",
    "2026-11-19",
    "2026-11-19",
-   19,
-   -1
+   20,
+   11
   ],
   [
    "SRES",
@@ -522,8 +613,8 @@
    "A resolution recognizing the death of John Davison \"Jay\" Rockefeller IV, former Senator for the State of West Virginia.",
    "2026-11-17",
    "2026-11-17",
-   20,
-   12
+   25,
+   17
   ],
   [
    "S",
@@ -531,7 +622,7 @@
    "Financial Exploitation Prevention Act of 2025",
    "2026-11-10",
    "2025-09-17",
-   14,
+   15,
    7
   ],
   [
@@ -540,8 +631,8 @@
    "A resolution designating the week of September 14 through September 18, 2026, as \"National Clean Energy Week\".",
    "2026-10-15",
    "2026-11-10",
-   21,
-   13
+   26,
+   18
   ],
   [
    "S",
@@ -549,7 +640,7 @@
    "Protecting Human Rights and Public Health in Foreign Assistance Act",
    "2026-09-30",
    "2026-04-29",
-   22,
+   27,
    6
   ],
   [
@@ -567,7 +658,7 @@
    "A resolution expressing support for the designation of October 4 through October 10, 2026, as \"National 4-H Week\".",
    "2026-09-29",
    "2026-09-29",
-   23,
+   28,
    11
   ],
   [
@@ -576,7 +667,7 @@
    "A resolution designating October 26, 2026, as the \"Day of the Deployed.\"",
    "2026-09-29",
    "2026-09-29",
-   23,
+   28,
    10
   ],
   [
@@ -585,7 +676,7 @@
    "A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
    "2026-09-29",
    "2026-09-29",
-   24,
+   29,
    8
   ],
   [
@@ -594,7 +685,7 @@
    "A resolution requesting information on Israel's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
    "2026-09-29",
    "2026-09-29",
-   25,
+   30,
    6
   ],
   [
@@ -603,8 +694,8 @@
    "Data Center Water and Energy Transparency Act of 2026",
    "2026-09-29",
    "2026-03-25",
-   26,
-   14
+   31,
+   19
   ],
   [
    "SRES",
@@ -612,8 +703,8 @@
    "A resolution relating to the death of the Honorable Nancy Kassebaum, former United States Senator for the State of Kansas.",
    "2026-09-28",
    "2026-09-28",
-   27,
-   12
+   32,
+   17
   ],
   [
    "SRES",
@@ -621,7 +712,7 @@
    "A resolution designating the week of September 20 through September 27, 2026, as \"Gold Star Families Remembrance Week\".",
    "2026-09-24",
    "2026-09-24",
-   28,
+   33,
    10
   ],
   [
@@ -639,7 +730,7 @@
    "Critical Mineral Executive Coordination Act of 2026",
    "2026-09-24",
    "2026-09-24",
-   22,
+   27,
    6
   ],
   [
@@ -648,7 +739,7 @@
    "Don’t Sell My DNA Act",
    "2026-09-24",
    "2025-05-22",
-   16,
+   19,
    7
   ],
   [
@@ -657,8 +748,8 @@
    "A resolution honoring the life, service, and legacy of the Honorable Jon Llewellyn Kyl, former Senator for the State of Arizona.",
    "2026-09-23",
    "2026-09-23",
-   29,
-   12
+   34,
+   17
   ],
   [
    "SRES",
@@ -666,7 +757,7 @@
    "A resolution recognizing Hispanic Heritage Month and celebrating the heritage and culture of Latinos in the United States and the immense contributions of Latinos to the United States.",
    "2026-09-22",
    "2026-09-22",
-   30,
+   35,
    8
   ],
   [
@@ -675,8 +766,8 @@
    "A joint resolution proposing an amendment to the Constitution of the United States to prohibit the use of slavery and involuntary servitude as a punishment for a crime.",
    "2026-09-15",
    "2026-09-15",
-   16,
-   15
+   19,
+   12
   ],
   [
    "S",
@@ -684,8 +775,8 @@
    "End Trump’s Tariff Tax Act",
    "2026-09-15",
    "2026-09-14",
-   31,
-   16
+   36,
+   20
   ],
   [
    "S",
@@ -693,8 +784,8 @@
    "Research and Oversight of AI in Courts Act of 2026",
    "2026-09-14",
    "2026-03-19",
-   16,
-   17
+   19,
+   16
   ],
   [
    "S",
@@ -702,8 +793,8 @@
    "AI for Mainstreet Act",
    "2026-09-14",
    "2026-01-07",
-   32,
-   18
+   37,
+   21
   ],
   [
    "S",
@@ -711,7 +802,7 @@
    "Russia’s War on Faith Act",
    "2026-08-07",
    "2026-04-22",
-   14,
+   15,
    6
   ],
   [
@@ -719,8 +810,8 @@
    "4009",
    "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
    "2026-08-07",
-   "2026-10-05",
-   33,
+   "2026-12-30",
+   17,
    6
   ],
   [
@@ -729,8 +820,8 @@
    "A resolution commemorating the first anniversary of the mass shooting at Fort Stewart, Georgia, on August 6, 2025.",
    "2026-08-06",
    "2026-08-06",
-   34,
-   15
+   38,
+   12
   ],
   [
    "S",
@@ -747,7 +838,7 @@
    "25th Anniversary of 9/11 Commemorative Coin Act",
    "2026-08-03",
    "2025-04-03",
-   14,
+   15,
    7
   ],
   [
@@ -756,7 +847,7 @@
    "A resolution designating August 1, 2026, as \"Gold Star Children's Day\".",
    "2026-07-30",
    "2026-07-30",
-   35,
+   39,
    10
   ],
   [
@@ -765,7 +856,7 @@
    "CFTC Whistleblower Protection and Program Improvement Act of 2026",
    "2026-07-29",
    "2026-07-29",
-   19,
+   20,
    7
   ],
   [
@@ -774,7 +865,7 @@
    "Human Dignity and Emerging Technologies Act",
    "2026-07-23",
    "2026-07-23",
-   36,
+   40,
    9
   ],
   [
@@ -802,7 +893,7 @@
    "2026-07-23",
    "2026-07-23",
    3,
-   19
+   22
   ],
   [
    "S",
@@ -810,7 +901,7 @@
    "Tire Safety Modernization Act of 2026",
    "2026-07-23",
    "2026-07-23",
-   36,
+   40,
    0
   ],
   [
@@ -819,7 +910,7 @@
    "Health Equity and Accountability Act of 2026",
    "2026-07-22",
    "2026-07-22",
-   37,
+   41,
    4
   ],
   [
@@ -828,7 +919,7 @@
    "Uyghur Policy Act of 2026",
    "2026-07-22",
    "2026-07-27",
-   38,
+   42,
    6
   ],
   [
@@ -837,8 +928,8 @@
    "A concurrent resolution recognizing the significance of equal pay and the disparity in wages paid to men and to Black women.",
    "2026-07-21",
    "2026-07-21",
-   39,
-   20
+   43,
+   23
   ],
   [
    "S",
@@ -846,7 +937,7 @@
    "Access to Fair Financing for Opportunity and Resilient Development Act",
    "2026-07-21",
    "2026-02-26",
-   14,
+   15,
    7
   ],
   [
@@ -856,7 +947,7 @@
    "2026-07-16",
    "2026-07-16",
    3,
-   15
+   12
   ],
   [
    "S",
@@ -865,7 +956,7 @@
    "2026-07-16",
    "2026-07-16",
    5,
-   14
+   19
   ],
   [
    "S",
@@ -873,8 +964,8 @@
    "Supreme Court Ethics, Recusal, and Transparency Act of 2025",
    "2026-07-16",
    "2025-05-20",
-   16,
-   17
+   19,
+   16
   ],
   [
    "SRES",
@@ -882,7 +973,7 @@
    "A resolution honoring and celebrating National Boys and Girls Club Week.",
    "2026-07-14",
    "2026-07-14",
-   40,
+   44,
    1
   ],
   [
@@ -900,8 +991,8 @@
    "A resolution honoring the life and legacy of the Honorable Lindsey Olin Graham, a Senator from the State of South Carolina.",
    "2026-07-13",
    "2026-07-16",
-   41,
-   12
+   45,
+   17
   ],
   [
    "S",
@@ -909,7 +1000,7 @@
    "America's Olympic and Paralympic Games Commemorative Coins Act",
    "2026-07-13",
    "2025-07-14",
-   42,
+   46,
    7
   ],
   [
@@ -918,7 +1009,7 @@
    "School Bus Safety Act of 2025",
    "2026-07-13",
    "2025-03-04",
-   36,
+   40,
    0
   ],
   [
@@ -927,8 +1018,8 @@
    "A resolution recognizing June 2026, as \"LGBTQ Pride Month\".",
    "2026-06-24",
    "2026-06-24",
-   43,
-   21
+   47,
+   15
   ],
   [
    "S",
@@ -936,7 +1027,7 @@
    "Right to Vote Act",
    "2026-06-24",
    "2026-06-24",
-   44,
+   48,
    9
   ],
   [
@@ -945,8 +1036,8 @@
    "Save Our Shrimpers Act",
    "2026-06-23",
    "2026-06-23",
-   22,
-   16
+   27,
+   20
   ],
   [
    "S",
@@ -954,7 +1045,7 @@
    "CHILE Act of 2026",
    "2026-06-23",
    "2026-06-23",
-   19,
+   20,
    11
   ],
   [
@@ -972,7 +1063,7 @@
    "HELP Copays Act",
    "2026-06-23",
    "2026-03-19",
-   15,
+   16,
    4
   ],
   [
@@ -981,7 +1072,7 @@
    "Veterans Outdoor Rehabilitation Act",
    "2026-06-22",
    "2026-04-29",
-   45,
+   49,
    10
   ],
   [
@@ -990,8 +1081,8 @@
    "Protect Our Polls Act",
    "2026-06-18",
    "2026-06-18",
-   16,
-   15
+   19,
+   12
   ],
   [
    "SRES",
@@ -999,7 +1090,7 @@
    "A resolution reaffirming the importance of the United States promoting the safety, health, and well-being of refugees and displaced persons in the United States and around the world.",
    "2026-06-17",
    "2026-06-17",
-   46,
+   50,
    6
   ],
   [
@@ -1008,7 +1099,7 @@
    "A bill to require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
    "2026-06-17",
    "2026-06-17",
-   16,
+   19,
    6
   ],
   [
@@ -1026,7 +1117,7 @@
    "Iran Human Rights, Internet Freedom, and Accountability Act of 2026",
    "2026-06-10",
    "2026-07-27",
-   47,
+   51,
    6
   ],
   [
@@ -1035,7 +1126,7 @@
    "A resolution designating June 11, 2026, as \"National Seersucker Day\", designating every subsequent Thursday through the last Thursday in August 2026 as \"Seersucker Thursday\", and designating June 2026 as \"Seersucker Appreciation Month\".",
    "2026-06-08",
    "2026-06-08",
-   48,
+   52,
    8
   ],
   [
@@ -1044,7 +1135,7 @@
    "Encouraging Public Offerings Act of 2026",
    "2026-06-04",
    "2026-06-04",
-   14,
+   15,
    7
   ],
   [
@@ -1053,7 +1144,7 @@
    "Protecting American Consumers Act",
    "2026-06-04",
    "2026-06-04",
-   14,
+   15,
    7
   ],
   [
@@ -1071,8 +1162,8 @@
    "A resolution honoring the life of the Honorable Donald W. Riegle, Jr., former Senator for the State of Michigan.",
    "2026-06-01",
    "2026-06-01",
-   49,
-   12
+   53,
+   17
   ],
   [
    "S",
@@ -1080,7 +1171,7 @@
    "NOPAIN for Veterans Act",
    "2026-06-01",
    "2025-11-19",
-   50,
+   54,
    10
   ],
   [
@@ -1089,8 +1180,8 @@
    "Federal Death Penalty Prohibition Act",
    "2026-05-20",
    "2026-05-20",
-   51,
-   15
+   55,
+   12
   ],
   [
    "SRES",
@@ -1098,7 +1189,7 @@
    "A resolution honoring the life and legacy of John Seymour, the late Senator for the State of California.",
    "2026-05-19",
    "2026-05-19",
-   52,
+   56,
    9
   ],
   [
@@ -1107,8 +1198,8 @@
    "A resolution recognizing the significance of Jewish American Heritage Month and calling on elected officials and civil society leaders to counter antisemitism.",
    "2026-05-19",
    "2026-05-19",
-   53,
-   21
+   57,
+   15
   ],
   [
    "SRES",
@@ -1116,7 +1207,7 @@
    "A resolution expressing the sense of the Senate that over 25 years of real-world evidence and hundreds of peer-reviewed studies proving that mifepristone is safe and effective should be respected, and law and policy governing access to lifesaving, time-sensitive medication abortion care in the United States should be equitable, transparent, and based on the best available peer-reviewed evidence-based science.",
    "2026-05-14",
    "2026-05-14",
-   54,
+   58,
    4
   ],
   [
@@ -1134,7 +1225,7 @@
    "Rural Depositories Revitalization Study Act",
    "2026-05-13",
    "2026-05-13",
-   14,
+   15,
    7
   ],
   [
@@ -1152,8 +1243,8 @@
    "A resolution honoring the life of Dirk Arthur Kempthorne, former United States Senator for the State of Idaho.",
    "2026-05-11",
    "2026-05-11",
-   55,
-   12
+   59,
+   17
   ],
   [
    "SRES",
@@ -1161,8 +1252,8 @@
    "A resolution recognizing the significance of Asian American, Native Hawaiian, and Pacific Islander Heritage Month as an important time to celebrate the significant contributions of Asian Americans, Native Hawaiians, and Pacific Islanders to the history of the United States.",
    "2026-04-30",
    "2026-04-30",
-   56,
-   22
+   60,
+   24
   ],
   [
    "S",
@@ -1179,8 +1270,8 @@
    "A resolution expressing support for the designation of the week of May 3, 2026, through May 9, 2026, as \"National Small Business Week\" to celebrate the contributions of small businesses and entrepreneurs in every community in the United States.",
    "2026-04-29",
    "2026-04-29",
-   57,
-   18
+   61,
+   21
   ],
   [
    "S",
@@ -1197,7 +1288,7 @@
    "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"William D. Ford Federal Direct Loan (Direct Loan) Program\".",
    "2026-04-28",
    "2026-05-20",
-   58,
+   62,
    1
   ],
   [
@@ -1205,8 +1296,8 @@
    "4395",
    "Terrorism Risk Insurance Program Reauthorization Act of 2026",
    "2026-04-27",
-   "2026-10-05",
-   33,
+   "2026-12-30",
+   17,
    7
   ],
   [
@@ -1215,7 +1306,7 @@
    "National Fallen Firefighters Memorial Coin Act",
    "2026-04-27",
    "2026-03-11",
-   59,
+   63,
    7
   ],
   [
@@ -1233,8 +1324,8 @@
    "Safe Cloud Storage Act",
    "2026-03-26",
    "2026-05-21",
-   33,
-   15
+   8,
+   12
   ],
   [
    "S",
@@ -1242,7 +1333,7 @@
    "INSULIN Act of 2026",
    "2026-03-25",
    "2026-08-07",
-   60,
+   64,
    4
   ],
   [
@@ -1251,7 +1342,7 @@
    "TRUST Act of 2026",
    "2026-03-25",
    "2026-02-11",
-   14,
+   15,
    7
   ],
   [
@@ -1269,8 +1360,8 @@
    "Informing Consumers about Smart Devices Act",
    "2026-03-23",
    "2025-04-28",
-   61,
-   18
+   65,
+   21
   ],
   [
    "SRES",
@@ -1278,7 +1369,7 @@
    "A resolution designating March 21, 2026, as \"National Women in Agriculture Day\".",
    "2026-03-19",
    "2026-03-19",
-   62,
+   66,
    11
   ],
   [
@@ -1287,8 +1378,8 @@
    "A resolution commemorating the 250th anniversary of the passage of the resolution of March 16, 1776, which declared May 17 as a day of humiliation, fasting, and prayer.",
    "2026-03-18",
    "2026-03-18",
-   63,
-   21
+   67,
+   15
   ],
   [
    "S",
@@ -1296,7 +1387,7 @@
    "Transportation Security Administration Pay Act of 2026",
    "2026-03-18",
    "2026-03-18",
-   64,
+   68,
    0
   ],
   [
@@ -1305,7 +1396,7 @@
    "Transportation Security Administration Pay Act of 2026",
    "2026-03-18",
    "2026-03-12",
-   65,
+   69,
    0
   ],
   [
@@ -1314,7 +1405,7 @@
    "Insurance Fraud Accountability Act",
    "2026-03-17",
    "2025-11-06",
-   66,
+   70,
    4
   ],
   [
@@ -1332,7 +1423,7 @@
    "Land Grant Research Prioritization Act of 2026",
    "2026-03-11",
    "2026-03-11",
-   19,
+   20,
    11
   ],
   [
@@ -1341,7 +1432,7 @@
    "Failed Bank Executives Clawback Act",
    "2026-03-11",
    "2026-03-11",
-   14,
+   15,
    7
   ],
   [
@@ -1351,7 +1442,7 @@
    "2026-03-11",
    "2026-03-11",
    3,
-   16
+   20
   ],
   [
    "SRES",
@@ -1359,8 +1450,8 @@
    "A resolution honoring the life and legacy of Reverend Jesse Louis Jackson, Sr., and commending him for his significant leadership during the Civil Rights Movement and his decades of advocacy in pursuit of justice, equality, and human rights.",
    "2026-03-09",
    "2026-03-16",
-   67,
-   21
+   71,
+   15
   ],
   [
    "S",
@@ -1377,8 +1468,8 @@
    "A resolution designating March 5, 2026, as \"National Slam the Scam Day\" to raise awareness about pervasive scams and to prevent government imposter scams and other types of scams by promoting education about such scams.",
    "2026-03-05",
    "2026-04-15",
-   68,
-   18
+   72,
+   21
   ],
   [
    "S",
@@ -1386,8 +1477,8 @@
    "Disaster Recovery Improvement Act",
    "2026-03-05",
    "2026-03-05",
-   69,
-   23
+   21,
+   14
   ],
   [
    "S",
@@ -1395,7 +1486,7 @@
    "West Bank Violence Prevention Act of 2025",
    "2026-03-05",
    "2025-08-01",
-   22,
+   27,
    6
   ],
   [
@@ -1404,7 +1495,7 @@
    "America the Beautiful Act",
    "2026-03-05",
    "2026-06-17",
-   70,
+   73,
    2
   ],
   [
@@ -1413,7 +1504,7 @@
    "She DRIVES Act",
    "2026-03-05",
    "2025-07-31",
-   71,
+   74,
    0
   ],
   [
@@ -1422,7 +1513,7 @@
    "DISCLOSE Act of 2026",
    "2026-03-04",
    "2026-03-04",
-   44,
+   48,
    9
   ],
   [
@@ -1431,7 +1522,7 @@
    "Puerto Rico Nutrition Assistance Fairness Act",
    "2026-03-02",
    "2026-03-02",
-   19,
+   20,
    11
   ],
   [
@@ -1440,7 +1531,7 @@
    "A resolution expressing support for the designation of February 21 through February 28, 2026, as \"National FFA Week\", recognizing the important role of the National FFA Organization in developing the next generation of globally conscious leaders who will change the world, and celebrating the 50th anniversary of the chartering of the State of Alaska as a State FFA  Association.",
    "2026-02-26",
    "2026-02-26",
-   72,
+   75,
    11
   ],
   [
@@ -1449,8 +1540,8 @@
    "A resolution celebrating Black History Month.",
    "2026-02-25",
    "2026-02-25",
-   73,
-   21
+   76,
+   15
   ],
   [
    "S",
@@ -1459,7 +1550,7 @@
    "2026-02-24",
    "2026-02-24",
    3,
-   16
+   20
   ],
   [
    "S",
@@ -1467,25 +1558,25 @@
    "Investing in Tomorrow's Workforce Act of 2026",
    "2026-02-12",
    "2026-02-12",
-   74,
-   20
+   77,
+   23
   ],
   [
    "S",
    "2666",
    "Foreign Robocall Elimination Act",
    "2026-02-12",
-   "2026-08-10",
-   33,
-   24
+   "2026-12-30",
+   17,
+   25
   ],
   [
    "S",
    "3257",
    "John A. Hauser Mental Health in Aviation Act",
    "2026-02-09",
-   "2026-10-01",
-   33,
+   "2026-12-30",
+   17,
    0
   ],
   [
@@ -1494,7 +1585,7 @@
    "Predatory Lending Elimination Act",
    "2026-02-05",
    "2026-02-05",
-   75,
+   78,
    7
   ],
   [
@@ -1503,7 +1594,7 @@
    "A resolution honoring the victims of the 2025 Potomac River mid-air collision.",
    "2026-01-29",
    "2026-01-29",
-   76,
+   79,
    0
   ],
   [
@@ -1512,7 +1603,7 @@
    "A resolution supporting the designation of 2026 as the \"International Year of the Woman Farmer\" to recognize and honor the critical role of women in agriculture.",
    "2026-01-29",
    "2026-01-29",
-   77,
+   80,
    11
   ],
   [
@@ -1521,8 +1612,8 @@
    "A resolution honoring the life, achievements, and legacy of Ben Nighthorse Campbell.",
    "2026-01-15",
    "2026-01-15",
-   78,
-   12
+   81,
+   17
   ],
   [
    "S",
@@ -1539,7 +1630,7 @@
    "A bill to require the Secretary of Agriculture to make cost-share grants for retrofitting agricultural tractors with rollover protection structures, and for other purposes.",
    "2026-01-05",
    "2026-01-05",
-   19,
+   20,
    11
   ],
   [
@@ -1548,7 +1639,7 @@
    "A resolution remembering the December 6, 2019, terrorist attack at Naval Air Station Pensacola and commemorating those who lost their lives, and those who were injured, in the line of duty.",
    "2025-12-18",
    "2025-12-18",
-   79,
+   82,
    10
   ],
   [
@@ -1566,7 +1657,7 @@
    "Bring Our Heroes Home Act",
    "2025-12-18",
    "2026-11-09",
-   80,
+   83,
    9
   ],
   [
@@ -1576,7 +1667,7 @@
    "2025-12-18",
    "2025-05-07",
    3,
-   25
+   26
   ],
   [
    "S",
@@ -1585,7 +1676,7 @@
    "2025-12-18",
    "2025-04-29",
    3,
-   25
+   26
   ],
   [
    "S",
@@ -1593,7 +1684,7 @@
    "Countering Wrongful Detention Act of 2025",
    "2025-12-18",
    "2025-06-18",
-   81,
+   84,
    6
   ],
   [
@@ -1601,8 +1692,8 @@
    "900",
    "Make American Flags in America Act of 2025",
    "2025-12-18",
-   "2025-03-06",
-   69,
+   "2026-12-08",
+   8,
    9
   ],
   [
@@ -1611,7 +1702,7 @@
    "Pharmacy Benefit Manager Transparency Act of 2025",
    "2025-12-18",
    "2025-02-11",
-   36,
+   40,
    4
   ],
   [
@@ -1629,8 +1720,8 @@
    "Older Americans Act Reauthorization Act of 2025",
    "2025-12-17",
    "2026-07-15",
-   33,
-   25
+   8,
+   26
   ],
   [
    "S",
@@ -1647,8 +1738,8 @@
    "HUD-USDA-VA Interagency Coordination Act",
    "2025-12-17",
    "2025-05-08",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
@@ -1656,7 +1747,7 @@
    "Farmers’ Market Expansion Act of 2025",
    "2025-12-17",
    "2025-03-26",
-   19,
+   20,
    11
   ],
   [
@@ -1664,8 +1755,8 @@
    "921",
    "Tyler’s Law",
    "2025-12-17",
-   "2026-03-24",
-   33,
+   "2026-12-30",
+   17,
    4
   ],
   [
@@ -1683,7 +1774,7 @@
    "Voluntary Public Access Improvement Act of 2025",
    "2025-12-17",
    "2025-02-25",
-   19,
+   20,
    11
   ],
   [
@@ -1692,8 +1783,8 @@
    "Simplifying Subcontracting Act",
    "2025-12-17",
    "2025-02-13",
-   32,
-   18
+   37,
+   21
   ],
   [
    "S",
@@ -1701,16 +1792,16 @@
    "SBA Disaster Transparency Act",
    "2025-12-17",
    "2025-03-04",
-   82,
-   18
+   85,
+   21
   ],
   [
    "S",
    "1924",
    "Improving Mental Health Access for Students Act",
    "2025-12-16",
-   "2025-06-02",
-   7,
+   "2026-12-21",
+   8,
    1
   ],
   [
@@ -1728,7 +1819,7 @@
    "FRIDGE Act of 2025",
    "2025-12-16",
    "2025-03-25",
-   19,
+   20,
    11
   ],
   [
@@ -1746,7 +1837,7 @@
    "Credit Union Board Modernization Act",
    "2025-12-16",
    "2025-02-11",
-   14,
+   15,
    7
   ],
   [
@@ -1755,8 +1846,8 @@
    "Rural Broadband Protection Act of 2025",
    "2025-12-16",
    "2026-05-11",
-   83,
-   24
+   86,
+   25
   ],
   [
    "S",
@@ -1764,8 +1855,8 @@
    "HUD Transparency Act of 2025",
    "2025-12-15",
    "2025-10-28",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
@@ -1773,7 +1864,7 @@
    "Combating Trafficking in Transportation Act",
    "2025-12-15",
    "2025-10-14",
-   84,
+   87,
    0
   ],
   [
@@ -1782,8 +1873,8 @@
    "GUARD Act",
    "2025-12-11",
    "2026-02-09",
-   85,
-   15
+   88,
+   12
   ],
   [
    "S",
@@ -1791,16 +1882,16 @@
    "Housing Supply Expansion Act of 2025",
    "2025-12-11",
    "2025-07-23",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
    "494",
    "National Plan for Epilepsy Act",
    "2025-12-11",
-   "2026-08-10",
-   33,
+   "2026-12-30",
+   17,
    4
   ],
   [
@@ -1809,7 +1900,7 @@
    "SAVE Girls Act",
    "2025-12-11",
    "2025-01-09",
-   16,
+   19,
    6
   ],
   [
@@ -1827,8 +1918,8 @@
    "Enduring Justice for Victims of Trafficking Act",
    "2025-12-10",
    "2025-12-11",
-   33,
-   15
+   8,
+   12
   ],
   [
    "S",
@@ -1836,7 +1927,7 @@
    "Promoting Access to Diabetic Shoes Act",
    "2025-12-10",
    "2025-05-19",
-   86,
+   89,
    4
   ],
   [
@@ -1854,7 +1945,7 @@
    "A resolution condemning the Government of Iran's state-sponsored persecution of the Baha'i minority and its continued violation of the International Covenants on Human Rights.",
    "2025-12-09",
    "2025-12-03",
-   87,
+   90,
    6
   ],
   [
@@ -1863,8 +1954,8 @@
    "Pathways to Prosperity Act",
    "2025-12-09",
    "2026-03-19",
-   15,
-   20
+   16,
+   23
   ],
   [
    "S",
@@ -1881,16 +1972,16 @@
    "Holocaust Expropriated Art Recovery Act of 2025",
    "2025-12-09",
    "2026-04-13",
-   88,
-   17
+   91,
+   16
   ],
   [
    "S",
    "1744",
    "PORCUPINE Act",
    "2025-12-09",
-   "2025-12-15",
-   33,
+   "2026-12-30",
+   17,
    6
   ],
   [
@@ -1899,8 +1990,8 @@
    "A resolution condemning white supremacy, hate, and antisemitism, and efforts to give a platform to these dangerous ideologies.",
    "2025-12-08",
    "2025-12-08",
-   89,
-   21
+   92,
+   15
   ],
   [
    "S",
@@ -1926,7 +2017,7 @@
    "Developing and Empowering our Aspiring Leaders Act of 2025",
    "2025-12-04",
    "2025-12-04",
-   14,
+   15,
    7
   ],
   [
@@ -1944,8 +2035,8 @@
    "Romance Scam Prevention Act",
    "2025-12-04",
    "2025-09-02",
-   90,
-   18
+   93,
+   21
   ],
   [
    "S",
@@ -1962,7 +2053,7 @@
    "Streamline Transit Projects Act",
    "2025-12-01",
    "2025-12-01",
-   14,
+   15,
    0
   ],
   [
@@ -1971,7 +2062,7 @@
    "Restoring Food Security for American Families and Farmers Act of 2025",
    "2025-11-20",
    "2025-11-20",
-   19,
+   20,
    11
   ],
   [
@@ -1989,7 +2080,7 @@
    "ROTOR Act",
    "2025-11-20",
    "2026-02-24",
-   91,
+   94,
    0
   ],
   [
@@ -1998,7 +2089,7 @@
    "A resolution designating November 20, 2025, as \"National Rural Health Day\".",
    "2025-11-19",
    "2025-11-19",
-   92,
+   95,
    4
   ],
   [
@@ -2007,8 +2098,8 @@
    "Background Check Expansion Act",
    "2025-11-19",
    "2025-11-19",
-   16,
-   15
+   19,
+   12
   ],
   [
    "S",
@@ -2016,7 +2107,7 @@
    "988 Lifeline Location Improvement Act of 2026",
    "2025-11-19",
    "2026-05-12",
-   33,
+   8,
    4
   ],
   [
@@ -2025,8 +2116,8 @@
    "Rural Hospital Cybersecurity Enhancement Act",
    "2025-11-19",
    "2026-01-28",
-   93,
-   24
+   96,
+   25
   ],
   [
    "S",
@@ -2043,7 +2134,7 @@
    "A resolution expressing support for the designation of November 8, 2025, as \"National First-Generation College Celebration Day\".",
    "2025-11-10",
    "2025-11-10",
-   94,
+   97,
    1
   ],
   [
@@ -2052,7 +2143,7 @@
    "Keep Head Start Funded Act of 2025",
    "2025-11-06",
    "2025-11-06",
-   65,
+   69,
    1
   ],
   [
@@ -2061,7 +2152,7 @@
    "Keep America Flying Act of 2026",
    "2025-11-05",
    "2025-10-22",
-   95,
+   98,
    0
   ],
   [
@@ -2070,7 +2161,7 @@
    "A resolution expressing the sense of the Senate that the United States Department of Agriculture should use its contingency funds and interchange authority to finance the supplemental nutrition assistance program.",
    "2025-11-03",
    "2025-11-03",
-   96,
+   99,
    11
   ],
   [
@@ -2079,8 +2170,8 @@
    "No Argentina Bailout Act",
    "2025-10-30",
    "2025-10-01",
-   14,
-   16
+   15,
+   20
   ],
   [
    "S",
@@ -2088,7 +2179,7 @@
    "Keep SNAP and WIC Funded Act of 2025",
    "2025-10-29",
    "2025-10-29",
-   65,
+   69,
    11
   ],
   [
@@ -2097,7 +2188,7 @@
    "Keep SNAP Funded Act of 2025",
    "2025-10-29",
    "2025-10-21",
-   65,
+   69,
    11
   ],
   [
@@ -2106,8 +2197,8 @@
    "Innovation Fund Act",
    "2025-10-28",
    "2025-10-28",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
@@ -2124,7 +2215,7 @@
    "A resolution designating October 26, 2025, as the \"Day of the Deployed\".",
    "2025-10-27",
    "2025-10-27",
-   97,
+   100,
    10
   ],
   [
@@ -2133,7 +2224,7 @@
    "Defense Technology Hubs Act of 2025",
    "2025-10-27",
    "2025-06-05",
-   13,
+   14,
    10
   ],
   [
@@ -2142,7 +2233,7 @@
    "Military and Federal Employee Protection Act",
    "2025-10-23",
    "2025-10-23",
-   65,
+   69,
    9
   ],
   [
@@ -2151,7 +2242,7 @@
    "True Shutdown Fairness Act",
    "2025-10-23",
    "2025-10-23",
-   69,
+   21,
    9
   ],
   [
@@ -2160,7 +2251,7 @@
    "United States Foreign Service Commemorative Coin Act",
    "2025-10-22",
    "2025-07-09",
-   14,
+   15,
    7
   ],
   [
@@ -2169,7 +2260,7 @@
    "Veterans’ Compensation Cost-of-Living Adjustment Act of 2025",
    "2025-10-15",
    "2025-11-25",
-   98,
+   101,
    10
   ],
   [
@@ -2178,8 +2269,8 @@
    "A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
    "2025-10-09",
    "2025-10-08",
-   99,
-   21
+   102,
+   15
   ],
   [
    "SRES",
@@ -2187,7 +2278,7 @@
    "A resolution expressing support for the designation of October 5 through October 11, 2025, as \"National 4-H Week\".",
    "2025-10-06",
    "2025-10-06",
-   100,
+   103,
    11
   ],
   [
@@ -2196,7 +2287,7 @@
    "A resolution recognizing Hispanic Heritage Month and celebrating the heritage and culture of Latinos in the United States and the immense contributions of Latinos to the United States.",
    "2025-09-30",
    "2025-09-30",
-   101,
+   104,
    8
   ],
   [
@@ -2205,7 +2296,7 @@
    "A resolution recognizing the seriousness of polycystic ovary syndrome (PCOS) and expressing support for the designation of September 2025 as \"PCOS Awareness Month\".",
    "2025-09-30",
    "2025-10-06",
-   102,
+   105,
    4
   ],
   [
@@ -2214,7 +2305,7 @@
    "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services relating to \"Patient Protection and Affordable Care Act; Marketplace Integrity and Affordability\".",
    "2025-09-30",
    "2026-01-13",
-   103,
+   106,
    4
   ],
   [
@@ -2223,7 +2314,7 @@
    "A resolution expressing support for the designation of September 2025 as \"Sickle Cell Disease Awareness Month\" in order to educate communities across the United States about sickle cell disease and the need for research, early detection methods, effective treatments, and preventative care programs with respect to complications from sickle cell disease and conditions related to sickle cell disease.",
    "2025-09-19",
    "2025-09-19",
-   104,
+   107,
    4
   ],
   [
@@ -2232,7 +2323,7 @@
    "A resolution designating the week of September 21 through September 27, 2025, as \"Gold Star Families Remembrance Week\".",
    "2025-09-19",
    "2025-09-19",
-   105,
+   108,
    10
   ],
   [
@@ -2241,7 +2332,7 @@
    "Veterans Mental Health and Addiction Therapy Quality of Care Act",
    "2025-09-19",
    "2025-12-09",
-   106,
+   109,
    10
   ],
   [
@@ -2250,7 +2341,7 @@
    "Safe Step Act",
    "2025-09-18",
    "2026-03-19",
-   15,
+   16,
    4
   ],
   [
@@ -2259,7 +2350,7 @@
    "Redistricting Reform Act of 2025",
    "2025-09-18",
    "2025-09-18",
-   16,
+   19,
    9
   ],
   [
@@ -2269,7 +2360,7 @@
    "2025-09-18",
    "2025-09-18",
    3,
-   16
+   20
   ],
   [
    "S",
@@ -2286,8 +2377,8 @@
    "Protect America’s Workforce Act",
    "2025-09-17",
    "2025-09-17",
-   69,
-   20
+   21,
+   23
   ],
   [
    "SRES",
@@ -2295,7 +2386,7 @@
    "A resolution expressing support for the designation of November 16, 2025, as \"National Warrior Call Day\" and recognizing the importance of connecting members of the Armed Forces and veterans in the United States to support structures necessary to transition from the battlefield, especially peer-to-peer connection.",
    "2025-09-16",
    "2025-09-16",
-   107,
+   110,
    10
   ],
   [
@@ -2305,7 +2396,7 @@
    "2025-09-16",
    "2025-09-16",
    3,
-   20
+   23
   ],
   [
    "S",
@@ -2313,7 +2404,7 @@
    "Fed Integrity and Independence Act of 2025",
    "2025-09-16",
    "2025-09-16",
-   14,
+   15,
    7
   ],
   [
@@ -2322,7 +2413,7 @@
    "Fertilizer Research Act of 2025",
    "2025-09-16",
    "2025-09-16",
-   19,
+   20,
    11
   ],
   [
@@ -2332,7 +2423,7 @@
    "2025-09-16",
    "2025-09-10",
    3,
-   25
+   26
   ],
   [
    "S",
@@ -2340,7 +2431,7 @@
    "DRIVE Act of 2025",
    "2025-09-16",
    "2025-05-21",
-   108,
+   111,
    10
   ],
   [
@@ -2349,8 +2440,8 @@
    "Forced Arbitration Injustice Repeal Act",
    "2025-09-15",
    "2025-09-15",
-   16,
-   17
+   19,
+   16
   ],
   [
    "S",
@@ -2367,7 +2458,7 @@
    "Ensuring Lasting Smiles Act",
    "2025-09-09",
    "2026-03-19",
-   15,
+   16,
    4
   ],
   [
@@ -2376,7 +2467,7 @@
    "A resolution expressing the sense of the Senate that Secretary of Health and Human Services Robert Fitzgerald Kennedy Jr. does not have the confidence of the Senate or of the American people to faithfully carry out the duties of his office and should be removed from his position.",
    "2025-09-04",
    "2025-09-04",
-   109,
+   112,
    4
   ],
   [
@@ -2385,7 +2476,7 @@
    "CDFI Fund Transparency Act",
    "2025-09-04",
    "2025-09-04",
-   14,
+   15,
    7
   ],
   [
@@ -2395,7 +2486,7 @@
    "2025-09-02",
    "2025-07-15",
    7,
-   19
+   22
   ],
   [
    "SRES",
@@ -2403,7 +2494,7 @@
    "A resolution designating August 16, 2025, \"National Airborne Day\".",
    "2025-07-31",
    "2025-07-31",
-   110,
+   113,
    10
   ],
   [
@@ -2412,7 +2503,7 @@
    "Taxpayer Notification and Privacy Act of 2025",
    "2025-07-31",
    "2025-07-31",
-   111,
+   114,
    3
   ],
   [
@@ -2430,7 +2521,7 @@
    "Forest Bioeconomy Act",
    "2025-07-31",
    "2025-07-31",
-   19,
+   20,
    2
   ],
   [
@@ -2439,7 +2530,7 @@
    "Protecting Health Care and Lowering Costs Act",
    "2025-07-30",
    "2025-07-30",
-   112,
+   115,
    3
   ],
   [
@@ -2457,7 +2548,7 @@
    "A resolution observing the 20th anniversary of the date on which Hurricane Katrina devastated the Gulf Coast and recognizing the progress of efforts to rebuild the affected Gulf Coast region.",
    "2025-07-29",
    "2025-07-29",
-   113,
+   116,
    9
   ],
   [
@@ -2466,7 +2557,7 @@
    "A resolution designating July 30, 2025, as \"National Whistleblower Appreciation Day\".",
    "2025-07-29",
    "2025-08-01",
-   114,
+   117,
    9
   ],
   [
@@ -2475,7 +2566,7 @@
    "John R. Lewis Voting Rights Advancement Act of 2025",
    "2025-07-29",
    "2025-07-29",
-   115,
+   118,
    9
   ],
   [
@@ -2484,7 +2575,7 @@
    "Medical Debt Relief Act of 2025",
    "2025-07-29",
    "2025-07-29",
-   14,
+   15,
    7
   ],
   [
@@ -2492,8 +2583,8 @@
    "2511",
    "College Transparency Act",
    "2025-07-29",
-   "2026-08-04",
-   116,
+   "2026-12-16",
+   8,
    1
   ],
   [
@@ -2511,8 +2602,8 @@
    "Reauthorizing Support and Treatment for Officers in Crisis Act of 2025",
    "2025-07-28",
    "2025-05-20",
-   117,
-   15
+   119,
+   12
   ],
   [
    "SRES",
@@ -2520,7 +2611,7 @@
    "A resolution recognizing the importance of independent living and economic self-sufficiency for individuals with disabilities made possible by the Americans with Disabilities Act of 1990 and calling for further action to strengthen and expand health care for individuals with disabilities to work and live in the community.",
    "2025-07-24",
    "2025-07-24",
-   118,
+   120,
    4
   ],
   [
@@ -2529,7 +2620,7 @@
    "Community Investment and Prosperity Act",
    "2025-07-24",
    "2025-07-24",
-   14,
+   15,
    7
   ],
   [
@@ -2556,7 +2647,7 @@
    "Stop the Scammers Act",
    "2025-07-24",
    "2025-07-24",
-   14,
+   15,
    7
   ],
   [
@@ -2565,8 +2656,8 @@
    "Countering Threats and Attacks on Our Judges Act",
    "2025-07-24",
    "2025-11-20",
-   33,
-   17
+   8,
+   16
   ],
   [
    "S",
@@ -2574,8 +2665,8 @@
    "Identifying Regulatory Barriers to Housing Supply Act",
    "2025-07-23",
    "2025-07-23",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
@@ -2600,8 +2691,8 @@
    "645",
    "North Platte Canteen Congressional Gold Medal Act",
    "2025-07-16",
-   "2026-06-09",
-   33,
+   "2026-12-30",
+   17,
    10
   ],
   [
@@ -2610,7 +2701,7 @@
    "A resolution expressing support for the designation of the month of June 2025 as \"National Post-Traumatic Stress Awareness Month\" and June 27, 2025, as \"National Post-Traumatic Stress Awareness Day\".",
    "2025-07-15",
    "2025-07-15",
-   119,
+   121,
    10
   ],
   [
@@ -2619,7 +2710,7 @@
    "A resolution calling for the return of abducted Ukrainian children before finalizing any peace agreement to end the war against Ukraine.",
    "2025-07-14",
    "2025-05-20",
-   120,
+   122,
    6
   ],
   [
@@ -2637,7 +2728,7 @@
    "A bill to direct the Secretary of Veterans Affairs to ensure veterans may obtain a physical copy of a form for reimbursement of certain travel expenses by mail or at medical facilities of the Department of Veterans Affairs, and for other purposes.",
    "2025-07-14",
    "2025-03-03",
-   50,
+   54,
    10
   ],
   [
@@ -2646,8 +2737,8 @@
    "A concurrent resolution recognizing the significance of equal pay and the disparity in wages paid to men and to Black women.",
    "2025-07-10",
    "2025-07-10",
-   121,
-   20
+   123,
+   23
   ],
   [
    "S",
@@ -2673,7 +2764,7 @@
    "Improving Disclosure for Investors Act of 2025",
    "2025-07-09",
    "2025-05-22",
-   14,
+   15,
    7
   ],
   [
@@ -2681,9 +2772,9 @@
    "527",
    "Prescription Pricing for the People Act of 2025",
    "2025-07-09",
-   "2025-04-10",
-   122,
-   18
+   "2026-12-21",
+   8,
+   21
   ],
   [
    "S",
@@ -2691,8 +2782,8 @@
    "Words Matter for the District of Columbia Courts Act",
    "2025-07-09",
    "2025-02-05",
-   69,
-   17
+   21,
+   16
   ],
   [
    "S",
@@ -2709,8 +2800,8 @@
    "A resolution recognizing June 2025, as \"LGBTQ Pride Month\".",
    "2025-06-30",
    "2025-07-09",
-   41,
-   21
+   45,
+   15
   ],
   [
    "S",
@@ -2727,7 +2818,7 @@
    "Justice for ALS Veterans Act of 2025",
    "2025-06-27",
    "2026-04-29",
-   45,
+   49,
    10
   ],
   [
@@ -2736,8 +2827,8 @@
    "A resolution affirming that diversity, equity, inclusion, and accessibility are fundamental values of the United States and emphasizing the ongoing need to address discrimination and inequality in the workplace, pre-K through 12th grade and higher education systems, government programs, the military, and our society.",
    "2025-06-26",
    "2025-05-21",
-   123,
-   21
+   124,
+   15
   ],
   [
    "S",
@@ -2745,7 +2836,7 @@
    "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
    "2025-06-26",
    "2026-06-22",
-   124,
+   125,
    4
   ],
   [
@@ -2754,8 +2845,8 @@
    "Protecting First Responders from Secondary Exposure Act of 2025",
    "2025-06-26",
    "2025-05-20",
-   125,
-   15
+   126,
+   12
   ],
   [
    "S",
@@ -2763,7 +2854,7 @@
    "Fallen Servicemembers Religious Heritage Restoration Act",
    "2025-06-25",
    "2026-06-05",
-   126,
+   127,
    10
   ],
   [
@@ -2772,7 +2863,7 @@
    "Women’s Health Protection Act of 2025",
    "2025-06-24",
    "2025-06-24",
-   16,
+   19,
    4
   ],
   [
@@ -2781,8 +2872,8 @@
    "A resolution commemorating June 19, 2025, as \"Juneteenth National Independence Day\" in recognition of June 19, 1865, the date on which news of the end of slavery reached the slaves in the Southwestern States.",
    "2025-06-18",
    "2025-06-25",
-   127,
-   21
+   128,
+   15
   ],
   [
    "S",
@@ -2790,7 +2881,7 @@
    "Preventing Deep Fake Scams Act",
    "2025-06-18",
    "2025-06-18",
-   14,
+   15,
    7
   ],
   [
@@ -2799,8 +2890,8 @@
    "SECURE Act",
    "2025-06-18",
    "2025-06-18",
-   16,
-   27
+   19,
+   28
   ],
   [
    "S",
@@ -2817,7 +2908,7 @@
    "A resolution designating July 16, 2025, as \"Glioblastoma Awareness Day\".",
    "2025-06-17",
    "2025-06-17",
-   128,
+   129,
    4
   ],
   [
@@ -2826,7 +2917,7 @@
    "Ralph David Abernathy, Sr., National Historic Site Act",
    "2025-06-17",
    "2026-07-23",
-   129,
+   130,
    2
   ],
   [
@@ -2853,8 +2944,8 @@
    "NO BAN Act",
    "2025-06-11",
    "2025-02-04",
-   16,
-   27
+   19,
+   28
   ],
   [
    "SRES",
@@ -2862,7 +2953,7 @@
    "A resolution designating June 6, 2025, as National Naloxone Awareness Day.",
    "2025-06-10",
    "2025-06-10",
-   130,
+   131,
    4
   ],
   [
@@ -2870,8 +2961,8 @@
    "2019",
    "TRAPS Act",
    "2025-06-10",
-   "2025-06-10",
-   14,
+   "2026-12-21",
+   8,
    7
   ],
   [
@@ -2880,8 +2971,8 @@
    "Runaway and Homeless Youth and Trafficking Prevention Act of 2025",
    "2025-06-10",
    "2025-06-10",
-   131,
-   19
+   132,
+   22
   ],
   [
    "S",
@@ -2889,7 +2980,7 @@
    "Safe Operations of Shared Airspace Act of 2025",
    "2025-06-05",
    "2025-06-05",
-   36,
+   40,
    0
   ],
   [
@@ -2917,7 +3008,7 @@
    "2025-06-03",
    "2025-04-01",
    7,
-   20
+   23
   ],
   [
    "SRES",
@@ -2925,8 +3016,8 @@
    "A resolution honoring the life, achievements, and legacy of former United States Senator Christopher \"Kit\" Bond of Missouri.",
    "2025-05-22",
    "2025-05-22",
-   132,
-   12
+   133,
+   17
   ],
   [
    "SRES",
@@ -2934,7 +3025,7 @@
    "A resolution designating June 12, 2025, as \"National Seersucker Day\", designating every Thursday after National Seersucker Day through the last Thursday in August 2025 as \"Seersucker Thursday\", and designating June 2025 as \"Seersucker Appreciation Month\".",
    "2025-05-22",
    "2025-05-22",
-   133,
+   134,
    8
   ],
   [
@@ -2943,8 +3034,8 @@
    "A resolution designating May 2025 as \"Older Americans Month\".",
    "2025-05-22",
    "2025-05-22",
-   134,
-   25
+   135,
+   26
   ],
   [
    "SRES",
@@ -2952,7 +3043,7 @@
    "A resolution recognizing the significance of Jewish American Heritage Month and calling on elected officials and civil society leaders to counter antisemitism.",
    "2025-05-22",
    "2025-05-22",
-   135,
+   136,
    9
   ],
   [
@@ -2961,8 +3052,8 @@
    "Ban Congressional Stock Trading Act",
    "2025-05-22",
    "2025-05-22",
-   69,
-   12
+   21,
+   17
   ],
   [
    "SRES",
@@ -2970,7 +3061,7 @@
    "A resolution requesting information on El Salvador's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.",
    "2025-05-15",
    "2025-05-15",
-   136,
+   137,
    6
   ],
   [
@@ -2979,7 +3070,7 @@
    "End Crypto Corruption Act of 2025",
    "2025-05-15",
    "2025-05-08",
-   137,
+   138,
    9
   ],
   [
@@ -2988,7 +3079,7 @@
    "A resolution calling for the urgent delivery of humanitarian aid to address the needs of civilians in Gaza.",
    "2025-05-13",
    "2025-05-13",
-   138,
+   139,
    6
   ],
   [
@@ -2997,8 +3088,8 @@
    "A resolution designating the week of May 11 through May 17, 2025, as \"National Police Week\".",
    "2025-05-13",
    "2025-05-13",
-   139,
-   15
+   140,
+   12
   ],
   [
    "S",
@@ -3006,7 +3097,7 @@
    "Healthy Dog Importation Act",
    "2025-05-13",
    "2025-05-13",
-   19,
+   20,
    11
   ],
   [
@@ -3015,8 +3106,8 @@
    "FEMA Independence Act of 2025",
    "2025-05-13",
    "2025-04-02",
-   69,
-   23
+   21,
+   14
   ],
   [
    "SRES",
@@ -3024,8 +3115,8 @@
    "A resolution recognizing the significance of Asian American, Native Hawaiian, and Pacific Islander Heritage Month as an important time to celebrate the significant contributions of Asian Americans, Native Hawaiians, and Pacific Islanders to the history of the United States.",
    "2025-05-08",
    "2025-05-22",
-   140,
-   22
+   141,
+   24
   ],
   [
    "SRES",
@@ -3033,7 +3124,7 @@
    "A resolution honoring and commending the 80th anniversary of the Blinded Veterans Association.",
    "2025-05-08",
    "2025-05-08",
-   141,
+   142,
    10
   ],
   [
@@ -3042,8 +3133,8 @@
    "SECURE Notarization Act of 2025",
    "2025-05-08",
    "2025-05-01",
-   16,
-   17
+   19,
+   16
   ],
   [
    "S",
@@ -3051,7 +3142,7 @@
    "Precision Agriculture Loan Act of 2025",
    "2025-05-06",
    "2025-05-06",
-   19,
+   20,
    11
   ],
   [
@@ -3060,8 +3151,8 @@
    "A resolution expressing support for the designation of the week of May 4, 2025, through May 10, 2025, as \"National Small Business Week\" to celebrate the contributions of small businesses and entrepreneurs in every community in the United States.",
    "2025-05-05",
    "2025-05-05",
-   142,
-   18
+   143,
+   21
   ],
   [
    "S",
@@ -3078,7 +3169,7 @@
    "Air Traffic Control Workforce Development Act of 2025",
    "2025-05-05",
    "2025-02-24",
-   36,
+   40,
    0
   ],
   [
@@ -3086,8 +3177,8 @@
    "1552",
    "Living Donor Protection Act of 2025",
    "2025-05-01",
-   "2026-03-11",
-   143,
+   "2026-12-03",
+   8,
    4
   ],
   [
@@ -3105,8 +3196,8 @@
    "Assault Weapons Ban of 2025",
    "2025-04-30",
    "2025-04-30",
-   16,
-   15
+   19,
+   12
   ],
   [
    "SRES",
@@ -3132,8 +3223,8 @@
    "Equality Act",
    "2025-04-29",
    "2025-04-29",
-   16,
-   21
+   19,
+   15
   ],
   [
    "S",
@@ -3141,7 +3232,7 @@
    "MEDAL Act of 2025",
    "2025-04-28",
    "2025-05-21",
-   108,
+   111,
    10
   ],
   [
@@ -3177,7 +3268,7 @@
    "Sanctioning Russia Act of 2025",
    "2025-04-10",
    "2025-04-01",
-   14,
+   15,
    6
   ],
   [
@@ -3186,8 +3277,8 @@
    "Whole-Home Repairs Act of 2025",
    "2025-04-10",
    "2025-01-16",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
@@ -3241,7 +3332,7 @@
    "2025-04-08",
    "2025-04-08",
    7,
-   20
+   23
   ],
   [
    "SRES",
@@ -3250,7 +3341,7 @@
    "2025-04-07",
    "2025-04-07",
    148,
-   12
+   17
   ],
   [
    "SRES",
@@ -3294,8 +3385,8 @@
    "Rural Housing Service Reform Act of 2025",
    "2025-04-02",
    "2025-04-02",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
@@ -3321,7 +3412,7 @@
    "Feral Swine Eradication Act",
    "2025-03-31",
    "2025-03-31",
-   19,
+   20,
    11
   ],
   [
@@ -3331,7 +3422,7 @@
    "2025-03-27",
    "2025-03-31",
    152,
-   12
+   17
   ],
   [
    "SRES",
@@ -3348,7 +3439,7 @@
    "A joint resolution proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
    "2025-03-27",
    "2025-03-27",
-   16,
+   19,
    9
   ],
   [
@@ -3357,7 +3448,7 @@
    "SEC Whistleblower Reform Act of 2025",
    "2025-03-26",
    "2025-03-26",
-   14,
+   15,
    7
   ],
   [
@@ -3385,7 +3476,7 @@
    "2025-03-25",
    "2025-03-25",
    7,
-   20
+   23
   ],
   [
    "S",
@@ -3393,8 +3484,8 @@
    "BEST Facilitation Act",
    "2025-03-25",
    "2025-02-13",
-   69,
-   27
+   21,
+   28
   ],
   [
    "SRES",
@@ -3411,7 +3502,7 @@
    "Master Sergeant Roddie Edmonds Congressional Gold Medal Act",
    "2025-03-24",
    "2025-01-27",
-   14,
+   15,
    10
   ],
   [
@@ -3420,7 +3511,7 @@
    "Major Richard Star Act",
    "2025-03-13",
    "2025-03-13",
-   13,
+   14,
    10
   ],
   [
@@ -3439,7 +3530,7 @@
    "2025-03-12",
    "2026-06-26",
    157,
-   24
+   25
   ],
   [
    "S",
@@ -3447,7 +3538,7 @@
    "HELPER Act of 2025",
    "2025-03-12",
    "2025-03-12",
-   14,
+   15,
    7
   ],
   [
@@ -3465,8 +3556,8 @@
    "Choice in Affordable Housing Act of 2025",
    "2025-03-06",
    "2025-03-06",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
@@ -3484,7 +3575,7 @@
    "2025-03-05",
    "2025-03-05",
    158,
-   17
+   16
   ],
   [
    "S",
@@ -3493,7 +3584,7 @@
    "2025-03-05",
    "2025-03-05",
    7,
-   20
+   23
   ],
   [
    "S",
@@ -3501,8 +3592,8 @@
    "Stopping Political Discrimination in Disaster Assistance Act",
    "2025-03-05",
    "2025-02-03",
-   69,
-   23
+   21,
+   14
   ],
   [
    "SRES",
@@ -3519,8 +3610,8 @@
    "Fighting Post-Traumatic Stress Disorder Act of 2025",
    "2025-03-04",
    "2026-06-15",
-   33,
-   15
+   8,
+   12
   ],
   [
    "S",
@@ -3528,7 +3619,7 @@
    "Guarding Readiness Resources Act",
    "2025-02-27",
    "2025-02-27",
-   13,
+   14,
    10
   ],
   [
@@ -3537,7 +3628,7 @@
    "Combating International Islamophobia Act",
    "2025-02-27",
    "2025-02-27",
-   22,
+   27,
    6
   ],
   [
@@ -3546,8 +3637,8 @@
    "Invest to Protect Act of 2025",
    "2025-02-27",
    "2025-02-27",
-   16,
-   15
+   19,
+   12
   ],
   [
    "S",
@@ -3555,7 +3646,7 @@
    "First Rhode Island Regiment Congressional Gold Medal Act",
    "2025-02-27",
    "2026-06-15",
-   33,
+   8,
    10
   ],
   [
@@ -3565,7 +3656,7 @@
    "2025-02-26",
    "2025-02-26",
    160,
-   21
+   15
   ],
   [
    "S",
@@ -3592,7 +3683,7 @@
    "2025-02-26",
    "2025-02-26",
    3,
-   16
+   20
   ],
   [
    "S",
@@ -3600,8 +3691,8 @@
    "Ethan's Law",
    "2025-02-25",
    "2025-02-25",
-   16,
-   15
+   19,
+   12
   ],
   [
    "S",
@@ -3609,7 +3700,7 @@
    "Forest Data Modernization Act of 2025",
    "2025-02-25",
    "2025-02-11",
-   19,
+   20,
    2
   ],
   [
@@ -3618,7 +3709,7 @@
    "PSA Screening for HIM Act",
    "2025-02-25",
    "2026-03-19",
-   15,
+   16,
    4
   ],
   [
@@ -3681,7 +3772,7 @@
    "Expanding Access to Capital for Rural Job Creators Act",
    "2025-02-13",
    "2025-02-13",
-   14,
+   15,
    7
   ],
   [
@@ -3735,8 +3826,8 @@
    "Protecting Sensitive Locations Act",
    "2025-02-06",
    "2025-02-06",
-   16,
-   27
+   19,
+   28
   ],
   [
    "S",
@@ -3753,7 +3844,7 @@
    "Retirement Fairness for Charities and Educational Institutions Act of 2025",
    "2025-02-05",
    "2025-02-05",
-   14,
+   15,
    7
   ],
   [
@@ -3799,7 +3890,7 @@
    "2025-01-28",
    "2025-01-28",
    169,
-   15
+   12
   ],
   [
    "S",
@@ -3807,7 +3898,7 @@
    "Global Health, Empowerment and Rights Act",
    "2025-01-28",
    "2025-01-28",
-   22,
+   27,
    6
   ],
   [
@@ -3817,7 +3908,7 @@
    "2025-01-27",
    "2025-06-02",
    170,
-   24
+   25
   ],
   [
    "SRES",
@@ -3835,7 +3926,7 @@
    "2025-01-16",
    "2025-05-19",
    172,
-   24
+   25
   ],
   [
    "S",
@@ -3861,8 +3952,8 @@
    "VA Home Loan Awareness Act of 2025",
    "2025-01-16",
    "2025-01-16",
-   14,
-   26
+   15,
+   27
   ],
   [
    "S",
@@ -3870,7 +3961,7 @@
    "Washington, D.C. Admission Act",
    "2025-01-09",
    "2025-01-09",
-   69,
+   21,
    9
   ],
   [
@@ -3888,8 +3979,8 @@
    "Commission to Study and Develop Reparation Proposals for African Americans Act",
    "2025-01-09",
    "2025-01-09",
-   16,
-   21
+   19,
+   15
   ]
  ]
 }

@@ -1,18 +1,732 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-25T20:45:25.825448+00:00",
+  "generatedAt": "2027-01-01T12:03:55.333798+00:00",
   "source": "Congress.gov API, filtered to Georgia from votega.org current-members.json",
-  "sourceGeneratedAt": "2026-11-25T17:15:40.764138+00:00",
+  "sourceGeneratedAt": "2027-01-01T12:02:48.848307+00:00",
   "count": 16,
   "congress": 119,
   "schemaVersion": "1.0.0",
   "freeze": {
-   "kind": "provisional",
-   "frozenAt": "2026-11-25T20:45:25.825448+00:00",
+   "kind": "final",
+   "frozenAt": "2027-01-01T12:03:55.333798+00:00",
    "slug": "119th"
   }
  },
  "members": [
+  {
+   "bioguideId": "F000485",
+   "depiction": {
+    "attribution": "Image courtesy of the Member",
+    "imageUrl": "https://www.congress.gov/img/member/69eb95e5277642362f6112c5_200.jpg"
+   },
+   "district": 14,
+   "name": "Fuller, Clay",
+   "partyName": "Republican",
+   "state": "Georgia",
+   "terms": {
+    "item": [
+     {
+      "chamber": "House of Representatives",
+      "startYear": 2026
+     }
+    ]
+   },
+   "updateDate": "2026-12-29T08:40:24Z",
+   "url": "https://api.congress.gov/v3/member/F000485?format=json",
+   "leadership": [],
+   "contactInfo": {
+    "city": "Washington",
+    "district": "DC",
+    "officeAddress": "2201 Rayburn House Office Building",
+    "phoneNumber": "(202) 225-5211",
+    "zipCode": "20515"
+   },
+   "officialWebsiteUrl": "https://fuller.house.gov/",
+   "birthYear": 1981,
+   "currentMember": true,
+   "honorificName": "Mr.",
+   "firstName": "Clay",
+   "lastName": "Fuller",
+   "sponsoredLegislation": {
+    "count": 16,
+    "url": "https://api.congress.gov/v3/member/F000485/sponsored-legislation"
+   },
+   "cosponsoredLegislation": {
+    "count": 113,
+    "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
+   },
+   "dataUpdatedAt": "2026-12-29T14:41:14.033407+00:00",
+   "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11017",
+     "title": "Veterans Claims Timeliness, Accountability, and Care Act",
+     "introducedDate": "2026-11-12",
+     "latestAction": {
+      "actionDate": "2026-11-12",
+      "text": "Referred to the House Committee on Veterans' Affairs."
+     },
+     "policyArea": "Armed Forces and National Security",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11017"
+    },
+    {
+     "type": "HR",
+     "number": "10868",
+     "title": "Protecting Students from Sexually Explicit Materials Act",
+     "introducedDate": "2026-10-22",
+     "latestAction": {
+      "actionDate": "2026-10-22",
+      "text": "Referred to the House Committee on Education and Workforce."
+     },
+     "policyArea": "Education",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10868"
+    },
+    {
+     "type": "HR",
+     "number": "10266",
+     "title": "No Elite Athletes Using X-pro status to ensure Prioritizing Recruitment Of Student-athletes (NEAUX PROS) Act",
+     "introducedDate": "2026-09-03",
+     "latestAction": {
+      "actionDate": "2026-09-03",
+      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+     },
+     "policyArea": "Sports and Recreation",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10266"
+    },
+    {
+     "type": "HR",
+     "number": "10265",
+     "title": "White House Fellows Program Authorization Act",
+     "introducedDate": "2026-09-03",
+     "latestAction": {
+      "actionDate": "2026-09-03",
+      "text": "Referred to the House Committee on Oversight and Government Reform."
+     },
+     "policyArea": "Government Operations and Politics",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10265"
+    },
+    {
+     "type": "HR",
+     "number": "10264",
+     "title": "American Made Federal Uniforms and Apparel Act of 2026",
+     "introducedDate": "2026-09-03",
+     "latestAction": {
+      "actionDate": "2026-09-03",
+      "text": "Referred to the House Committee on Oversight and Government Reform."
+     },
+     "policyArea": "Government Operations and Politics",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10264"
+    },
+    {
+     "type": "HJRES",
+     "number": "204",
+     "title": "Proposing an amendment to the Constitution of the United States to require that certain individuals are natural born citizens.",
+     "introducedDate": "2026-07-21",
+     "latestAction": {
+      "actionDate": "2026-07-21",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Law",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/204"
+    },
+    {
+     "type": "HRES",
+     "number": "1434",
+     "title": "Supporting the efforts of the Trump Administration to obtain a rehearing of the decision of the Supreme Court of the United States in Trump v. Barbara, and for other purposes.",
+     "introducedDate": "2026-07-15",
+     "latestAction": {
+      "actionDate": "2026-07-15",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Immigration",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1434"
+    },
+    {
+     "type": "HRES",
+     "number": "1433",
+     "title": "Honoring the life and military and public service of Colonel Lindsey O. Graham, United States Air Force Reserve (Retired), late Senator from South Carolina, and expressing the sense of the House of Representatives that the Judge Advocate General's School of the United States Air Force should be renamed in his honor.",
+     "introducedDate": "2026-07-15",
+     "latestAction": {
+      "actionDate": "2026-07-15",
+      "text": "Referred to the House Committee on House Administration."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1433"
+    },
+    {
+     "type": "HR",
+     "number": "9667",
+     "title": "Securing Healthcare and Income Entitlements for Lawfully Domiciled Citizens (SHIELD Citizens) Act",
+     "introducedDate": "2026-07-14",
+     "latestAction": {
+      "actionDate": "2026-07-14",
+      "text": "Referred to the Committee on Ways and Means, and in addition to the Committees on Energy and Commerce, Financial Services, Education and Workforce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+     },
+     "policyArea": "Social Welfare",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9667"
+    },
+    {
+     "type": "HR",
+     "number": "9577",
+     "title": "COCOA-VIP Act",
+     "introducedDate": "2026-07-02",
+     "latestAction": {
+      "actionDate": "2026-07-02",
+      "text": "Referred to the House Committee on House Administration."
+     },
+     "policyArea": "Government Operations and Politics",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9577"
+    },
+    {
+     "type": "HR",
+     "number": "9545",
+     "title": "HONEST Act of 2026",
+     "introducedDate": "2026-06-30",
+     "latestAction": {
+      "actionDate": "2026-06-30",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Crime and Law Enforcement",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9545"
+    },
+    {
+     "type": "HRES",
+     "number": "1346",
+     "title": "Impeaching Eleanor L. Ross, Judge of the United States District Court for the Northern District of Georgia, for high crimes and misdemeanors.",
+     "introducedDate": "2026-06-08",
+     "latestAction": {
+      "actionDate": "2026-06-08",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Law",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1346"
+    },
+    {
+     "type": "HR",
+     "number": "9146",
+     "title": "Millstone Act",
+     "introducedDate": "2026-06-04",
+     "latestAction": {
+      "actionDate": "2026-06-04",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Crime and Law Enforcement",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9146"
+    },
+    {
+     "type": "HJRES",
+     "number": "172",
+     "title": "Proposing an amendment to the Constitution of the United States to protect United States citizenship.",
+     "introducedDate": "2026-05-04",
+     "latestAction": {
+      "actionDate": "2026-05-04",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Immigration",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/172"
+    },
+    {
+     "type": "HR",
+     "number": "8594",
+     "title": "Congressional Gold Medal For Inspiring Great Heroism and Tenacity (FIGHT) Act",
+     "introducedDate": "2026-04-30",
+     "latestAction": {
+      "actionDate": "2026-04-30",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": "Crime and Law Enforcement",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8594"
+    },
+    {
+     "type": "HRES",
+     "number": "1182",
+     "title": "Expressing support for rural communities across the United States as stewards of the environment, major suppliers of United States energy resources, critical providers of food production and manufacturing capacity, and drivers of national economic stability, and recognizing the work of the House of Representatives in the 119th Congress in support of those vital communities.",
+     "introducedDate": "2026-04-16",
+     "latestAction": {
+      "actionDate": "2026-04-22",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": "Commerce",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1182"
+    }
+   ],
+   "sponsorship": {
+    "congress": 119,
+    "sponsored": 16,
+    "cosponsored": 113
+   },
+   "committees": [
+    "House Committee on Transportation and Infrastructure",
+    "House Committee on Small Business"
+   ],
+   "birthday": "1981-04-09",
+   "gender": "M",
+   "externalLinks": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Clay_Fuller"
+    },
+    {
+     "label": "Ballotpedia",
+     "url": "https://ballotpedia.org/Clayton_Fuller"
+    },
+    {
+     "label": "GovTrack",
+     "url": "https://www.govtrack.us/congress/members/457041"
+    }
+   ],
+   "socialLinks": [
+    {
+     "label": "X (Twitter)",
+     "url": "https://x.com/RepClayFuller"
+    },
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/61570681866170"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/repclayfuller"
+    }
+   ],
+   "chamber": "House of Representatives"
+  },
+  {
+   "bioguideId": "B001328",
+   "depiction": {
+    "attribution": "Image courtesy of the Member",
+    "imageUrl": "https://www.congress.gov/img/member/6a9869d92a68122e10181e62_200.jpg"
+   },
+   "district": 13,
+   "name": "Blair, Everton",
+   "partyName": "Democratic",
+   "state": "Georgia",
+   "terms": {
+    "item": [
+     {
+      "chamber": "House of Representatives",
+      "startYear": 2026
+     }
+    ]
+   },
+   "updateDate": "2026-12-29T08:35:20Z",
+   "url": "https://api.congress.gov/v3/member/B001328?format=json",
+   "leadership": [],
+   "contactInfo": {
+    "city": "Washington",
+    "district": "DC",
+    "officeAddress": "468 Cannon House Office Building",
+    "phoneNumber": "(202) 225-2939",
+    "zipCode": "20515"
+   },
+   "officialWebsiteUrl": "https://blair.house.gov/",
+   "birthYear": 1992,
+   "currentMember": true,
+   "honorificName": "Mr.",
+   "firstName": "Everton",
+   "lastName": "Blair",
+   "sponsoredLegislation": {
+    "count": 11,
+    "url": "https://api.congress.gov/v3/member/B001328/sponsored-legislation"
+   },
+   "cosponsoredLegislation": {
+    "count": 67,
+    "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
+   },
+   "dataUpdatedAt": "2026-12-29T14:42:37.482997+00:00",
+   "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11537",
+     "title": "Preventing AI Weapons in Policing Act of 2026",
+     "introducedDate": "2026-12-17",
+     "latestAction": {
+      "actionDate": "2026-12-17",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11537"
+    },
+    {
+     "type": "HR",
+     "number": "11330",
+     "title": "Flood Risk Information and Transparency Act",
+     "introducedDate": "2026-12-10",
+     "latestAction": {
+      "actionDate": "2026-12-10",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": "Finance and Financial Sector",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11330"
+    },
+    {
+     "type": "HR",
+     "number": "11202",
+     "title": "End Flock Abuse Act",
+     "introducedDate": "2026-12-03",
+     "latestAction": {
+      "actionDate": "2026-12-03",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Crime and Law Enforcement",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11202"
+    },
+    {
+     "type": "HR",
+     "number": "11088",
+     "title": "No Lead in Toys Act",
+     "introducedDate": "2026-11-19",
+     "latestAction": {
+      "actionDate": "2026-11-19",
+      "text": "Referred to the House Committee on Energy and Commerce."
+     },
+     "policyArea": "Commerce",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11088"
+    },
+    {
+     "type": "HR",
+     "number": "11010",
+     "title": "POSSIBLE Act",
+     "introducedDate": "2026-11-12",
+     "latestAction": {
+      "actionDate": "2026-11-12",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": "Education",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11010"
+    },
+    {
+     "type": "HRES",
+     "number": "1648",
+     "title": "Congress at Work Resolution",
+     "introducedDate": "2026-11-05",
+     "latestAction": {
+      "actionDate": "2026-11-05",
+      "text": "Referred to the House Committee on House Administration."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1648"
+    },
+    {
+     "type": "HRES",
+     "number": "1636",
+     "title": "Constituent Casework Continuity Resolution",
+     "introducedDate": "2026-10-22",
+     "latestAction": {
+      "actionDate": "2026-10-22",
+      "text": "Referred to the House Committee on House Administration."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1636"
+    },
+    {
+     "type": "HR",
+     "number": "10811",
+     "title": "PARTNER Act",
+     "introducedDate": "2026-10-15",
+     "latestAction": {
+      "actionDate": "2026-10-15",
+      "text": "Referred to the House Committee on Transportation and Infrastructure."
+     },
+     "policyArea": "Transportation and Public Works",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10811"
+    },
+    {
+     "type": "HR",
+     "number": "10769",
+     "title": "SUN Act",
+     "introducedDate": "2026-10-09",
+     "latestAction": {
+      "actionDate": "2026-10-09",
+      "text": "Referred to the House Committee on Transportation and Infrastructure."
+     },
+     "policyArea": "Transportation and Public Works",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10769"
+    },
+    {
+     "type": "HR",
+     "number": "10720",
+     "title": "For the relief of Godfrey Oliver Wade.",
+     "introducedDate": "2026-10-01",
+     "latestAction": {
+      "actionDate": "2026-10-01",
+      "text": "Referred to the House Committee on the Judiciary."
+     },
+     "policyArea": null,
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10720"
+    },
+    {
+     "type": "HR",
+     "number": "10533",
+     "title": "Newton County Water Infrastructure Improvement Act",
+     "introducedDate": "2026-09-24",
+     "latestAction": {
+      "actionDate": "2026-09-24",
+      "text": "Referred to the House Committee on Transportation and Infrastructure."
+     },
+     "policyArea": "Water Resources Development",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10533"
+    }
+   ],
+   "sponsorship": {
+    "congress": 119,
+    "sponsored": 11,
+    "cosponsored": 67
+   },
+   "committees": [
+    "House Committee on Financial Services"
+   ],
+   "birthday": "1992-04-23",
+   "gender": "M",
+   "externalLinks": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Everton_Blair"
+    },
+    {
+     "label": "Ballotpedia",
+     "url": "https://ballotpedia.org/Everton_Blair_Jr."
+    },
+    {
+     "label": "GovTrack",
+     "url": "https://www.govtrack.us/congress/members/457045"
+    }
+   ],
+   "socialLinks": [
+    {
+     "label": "X (Twitter)",
+     "url": "https://x.com/repevertonblair"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/congressmanblair"
+    }
+   ],
+   "chamber": "House of Representatives"
+  },
+  {
+   "bioguideId": "J000311",
+   "depiction": {
+    "attribution": "Image courtesy of the Member",
+    "imageUrl": "https://www.congress.gov/img/member/67742e330b34857ecc9090ef_200.jpg"
+   },
+   "district": 3,
+   "name": "Jack, Brian",
+   "partyName": "Republican",
+   "state": "Georgia",
+   "terms": {
+    "item": [
+     {
+      "chamber": "House of Representatives",
+      "startYear": 2025
+     }
+    ]
+   },
+   "updateDate": "2026-12-29T08:35:20Z",
+   "url": "https://api.congress.gov/v3/member/J000311?format=json",
+   "leadership": [],
+   "contactInfo": {
+    "city": "Washington",
+    "district": "DC",
+    "officeAddress": "1320 Longworth House Office Building",
+    "phoneNumber": "(202) 225-5901",
+    "zipCode": "20515"
+   },
+   "officialWebsiteUrl": "https://jack.house.gov/",
+   "birthYear": 1988,
+   "currentMember": true,
+   "honorificName": "Mr.",
+   "firstName": "Brian",
+   "lastName": "Jack",
+   "sponsoredLegislation": {
+    "count": 11,
+    "url": "https://api.congress.gov/v3/member/J000311/sponsored-legislation"
+   },
+   "cosponsoredLegislation": {
+    "count": 128,
+    "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
+   },
+   "dataUpdatedAt": "2026-12-29T14:42:49.420523+00:00",
+   "recentSponsored": [
+    {
+     "type": "HRES",
+     "number": "1698",
+     "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "introducedDate": "2026-12-14",
+     "latestAction": {
+      "actionDate": "2026-12-15",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
+    },
+    {
+     "type": "HRES",
+     "number": "1692",
+     "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-10",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1692"
+    },
+    {
+     "type": "HRES",
+     "number": "1377",
+     "title": "Providing for consideration of the bill (H.R. 1181) to prohibit payment card networks and covered entities from requiring the use of or assigning merchant category codes that distinguish a firearms retailer from general-merchandise retailer or sporting-goods retailer, and for other purposes; providing for consideration of the bill (H.R. 9022) making appropriations for energy and water development and related agencies for the fiscal year ending September 30, 2027, and for other purposes; providing for consideration of the bill (H.R. 8595) making appropriations for national security, Department of State, and related programs for the fiscal year ending September 30, 2027, and for other purposes; and providing for consideration of the bill (H.R. 9237) to amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs.",
+     "introducedDate": "2026-06-23",
+     "latestAction": {
+      "actionDate": "2026-07-13",
+      "text": "UNANIMOUS CONSENT REQUEST - Mr. Steil asked unanimous consent that H. Res. 1377 be laid on the table. Agreed to without objection."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1377"
+    },
+    {
+     "type": "HRES",
+     "number": "1300",
+     "title": "Providing for consideration of the bill (H.R. 1041) to amend title 38, United States Code, to prohibit the Secretary of Veterans Affairs from transmitting certain information to the Department of Justice for use by the national instant criminal background check system; providing for consideration of the bill (H.R. 6047) to amend title 38, United States Code, to direct the Secretary of Veterans Affairs to increase the dollar amounts for the payment of certain disability compensation and dependency and indemnity compensation under the laws administered by the Secretary; providing for consideration of the bill (H.R. 1329) to permit the Smithsonian American Women’s History Museum to be located within the Reserve of the National Mall, and for other purposes; and waiving a requirement of clause 6(a) of rule XIII with respect to consideration of certain resolutions reported from the Committee on Rules.",
+     "introducedDate": "2026-05-19",
+     "latestAction": {
+      "actionDate": "2026-05-20",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1300"
+    },
+    {
+     "type": "HRES",
+     "number": "1095",
+     "title": "Providing for consideration of the bill (H.R. 7744) making appropriations for the Department of Homeland Security for the fiscal year ending September 30, 2026, and for other purposes.",
+     "introducedDate": "2026-03-03",
+     "latestAction": {
+      "actionDate": "2026-03-04",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1095"
+    },
+    {
+     "type": "HRES",
+     "number": "1032",
+     "title": "Providing for consideration of the Senate amendments to the bill (H.R. 7148) making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes; providing for consideration of the joint resolution (H.J. Res. 142) disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025; and providing for consideration of the bill (H.R. 4090) to codify certain provisions of certain Executive Orders relating to domestic mining and hardrock mineral resources, and for other purposes.",
+     "introducedDate": "2026-02-03",
+     "latestAction": {
+      "actionDate": "2026-02-03",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1032"
+    },
+    {
+     "type": "HR",
+     "number": "6330",
+     "title": "Federal Relocation Payment Improvement Act",
+     "introducedDate": "2025-12-01",
+     "latestAction": {
+      "actionDate": "2026-07-21",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
+     },
+     "policyArea": "Government Operations and Politics",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6330"
+    },
+    {
+     "type": "HRES",
+     "number": "668",
+     "title": "Directing the Committee on Oversight and Government Reform to continue its ongoing investigation into the possible mismanagement of the Federal government’s investigation of Mr. Jeffrey Epstein and Ms. Ghislaine Maxwell, and for other purposes.",
+     "introducedDate": "2025-09-02",
+     "latestAction": {
+      "actionDate": "2025-09-03",
+      "text": "Pursuant to the provisions of H. Res. 672, H. Res. 668 is considered passed House. (consideration: CR H3780; text: CR H3780)"
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/668"
+    },
+    {
+     "type": "HR",
+     "number": "4624",
+     "title": "Muhammad Ali American Boxing Revival Act of 2026",
+     "introducedDate": "2025-07-23",
+     "latestAction": {
+      "actionDate": "2026-12-10",
+      "text": "Became Public Law No: 119-162."
+     },
+     "policyArea": "Sports and Recreation",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
+    },
+    {
+     "type": "HRES",
+     "number": "580",
+     "title": "Providing for consideration of the bill (H.R. 4016) making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes; providing for consideration of the bill (H.R. 3633) to provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes; providing for consideration of the bill (H.R. 1919) to amend the Federal Reserve Act to prohibit the Federal reserve banks from offering certain products or services directly to an individual, to prohibit the use of central bank digital currency for monetary policy, and for other purposes; providing for consideration of the bill (S. 1582) to provide for the regulation of payment stablecoins, and for other purposes; and waiving a requirement of clause 6(a) of rule XIII with respect to consideration of certain resolutions reported from the Committee on Rules.",
+     "introducedDate": "2025-07-15",
+     "latestAction": {
+      "actionDate": "2025-07-16",
+      "text": "On agreeing to the resolution Agreed to by recorded vote: 217 - 212 (Roll no. 198)."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/580"
+    },
+    {
+     "type": "HR",
+     "number": "3148",
+     "title": "SALUTE Act",
+     "introducedDate": "2025-05-01",
+     "latestAction": {
+      "actionDate": "2025-05-01",
+      "text": "Referred to the House Committee on Armed Services."
+     },
+     "policyArea": "Armed Forces and National Security",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3148"
+    }
+   ],
+   "sponsorship": {
+    "congress": 119,
+    "sponsored": 11,
+    "cosponsored": 128
+   },
+   "committees": [
+    "House Committee on Oversight and Government Reform",
+    "House Committee on Small Business",
+    "House Committee on Rules"
+   ],
+   "birthday": "1988-02-17",
+   "gender": "M",
+   "externalLinks": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Brian_Jack"
+    },
+    {
+     "label": "Ballotpedia",
+     "url": "https://ballotpedia.org/Brian_Jack"
+    },
+    {
+     "label": "OpenSecrets",
+     "url": "https://www.opensecrets.org/members-of-congress/summary?cid=N00055118"
+    },
+    {
+     "label": "GovTrack",
+     "url": "https://www.govtrack.us/congress/members/456987"
+    }
+   ],
+   "socialLinks": [
+    {
+     "label": "X (Twitter)",
+     "url": "https://x.com/RepBrianJack"
+    },
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/RepBrianJack"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/repbrianjack"
+    }
+   ],
+   "chamber": "House of Representatives"
+  },
   {
    "bioguideId": "M001218",
    "depiction": {
@@ -31,7 +745,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-19T08:40:39Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/M001218?format=json",
    "leadership": [],
    "contactInfo": {
@@ -52,10 +766,10 @@
     "url": "https://api.congress.gov/v3/member/M001218/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 579,
+    "count": 583,
     "url": "https://api.congress.gov/v3/member/M001218/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:54:49.485717+00:00",
+   "dataUpdatedAt": "2026-12-29T14:43:11.816517+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -78,7 +792,7 @@
       "actionDate": "2026-10-09",
       "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
      },
-     "policyArea": null,
+     "policyArea": "Taxation",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10784"
     },
     {
@@ -301,7 +1015,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 24,
-    "cosponsored": 322
+    "cosponsored": 326
    },
    "committees": [
     "House Committee on Science, Space, and Technology",
@@ -345,660 +1059,6 @@
    "chamber": "House of Representatives"
   },
   {
-   "bioguideId": "B001328",
-   "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "https://www.congress.gov/img/member/6a9869d92a68122e10181e62_200.jpg"
-   },
-   "district": 13,
-   "name": "Blair, Everton",
-   "partyName": "Democratic",
-   "state": "Georgia",
-   "terms": {
-    "item": [
-     {
-      "chamber": "House of Representatives",
-      "startYear": 2026
-     }
-    ]
-   },
-   "updateDate": "2026-11-05T08:36:07Z",
-   "url": "https://api.congress.gov/v3/member/B001328?format=json",
-   "leadership": [],
-   "contactInfo": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "468 Cannon House Office Building",
-    "phoneNumber": "(202) 225-2939",
-    "zipCode": "20515"
-   },
-   "officialWebsiteUrl": "https://blair.house.gov/",
-   "birthYear": 1992,
-   "currentMember": true,
-   "honorificName": "Mr.",
-   "firstName": "Everton",
-   "lastName": "Blair",
-   "sponsoredLegislation": {
-    "count": 8,
-    "url": "https://api.congress.gov/v3/member/B001328/sponsored-legislation"
-   },
-   "cosponsoredLegislation": {
-    "count": 64,
-    "url": "https://api.congress.gov/v3/member/B001328/cosponsored-legislation"
-   },
-   "dataUpdatedAt": "2026-11-25T16:55:40.087913+00:00",
-   "recentSponsored": [
-    {
-     "type": "HR",
-     "number": "11088",
-     "title": "No Lead in Toys Act",
-     "introducedDate": "2026-11-19",
-     "latestAction": {
-      "actionDate": "2026-11-19",
-      "text": "Referred to the House Committee on Energy and Commerce."
-     },
-     "policyArea": null,
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11088"
-    },
-    {
-     "type": "HR",
-     "number": "11010",
-     "title": "POSSIBLE Act",
-     "introducedDate": "2026-11-12",
-     "latestAction": {
-      "actionDate": "2026-11-12",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": null,
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11010"
-    },
-    {
-     "type": "HRES",
-     "number": "1648",
-     "title": "Congress at Work Resolution",
-     "introducedDate": "2026-11-05",
-     "latestAction": {
-      "actionDate": "2026-11-05",
-      "text": "Referred to the House Committee on House Administration."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1648"
-    },
-    {
-     "type": "HRES",
-     "number": "1636",
-     "title": "Constituent Casework Continuity Resolution",
-     "introducedDate": "2026-10-22",
-     "latestAction": {
-      "actionDate": "2026-10-22",
-      "text": "Referred to the House Committee on House Administration."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1636"
-    },
-    {
-     "type": "HR",
-     "number": "10811",
-     "title": "PARTNER Act",
-     "introducedDate": "2026-10-15",
-     "latestAction": {
-      "actionDate": "2026-10-15",
-      "text": "Referred to the House Committee on Transportation and Infrastructure."
-     },
-     "policyArea": "Transportation and Public Works",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10811"
-    },
-    {
-     "type": "HR",
-     "number": "10769",
-     "title": "SUN Act",
-     "introducedDate": "2026-10-09",
-     "latestAction": {
-      "actionDate": "2026-10-09",
-      "text": "Referred to the House Committee on Transportation and Infrastructure."
-     },
-     "policyArea": "Transportation and Public Works",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10769"
-    },
-    {
-     "type": "HR",
-     "number": "10720",
-     "title": "For the relief of Godfrey Oliver Wade.",
-     "introducedDate": "2026-10-01",
-     "latestAction": {
-      "actionDate": "2026-10-01",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": null,
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10720"
-    },
-    {
-     "type": "HR",
-     "number": "10533",
-     "title": "Newton County Water Infrastructure Improvement Act",
-     "introducedDate": "2026-09-24",
-     "latestAction": {
-      "actionDate": "2026-09-24",
-      "text": "Referred to the House Committee on Transportation and Infrastructure."
-     },
-     "policyArea": "Water Resources Development",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10533"
-    }
-   ],
-   "sponsorship": {
-    "congress": 119,
-    "sponsored": 8,
-    "cosponsored": 64
-   },
-   "committees": [
-    "House Committee on Financial Services"
-   ],
-   "birthday": "1992-04-23",
-   "gender": "M",
-   "externalLinks": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Everton_Blair"
-    },
-    {
-     "label": "Ballotpedia",
-     "url": "https://ballotpedia.org/Everton_Blair_Jr."
-    },
-    {
-     "label": "GovTrack",
-     "url": "https://www.govtrack.us/congress/members/457045"
-    }
-   ],
-   "socialLinks": [
-    {
-     "label": "X (Twitter)",
-     "url": "https://x.com/repevertonblair"
-    },
-    {
-     "label": "Instagram",
-     "url": "https://www.instagram.com/congressmanblair"
-    }
-   ],
-   "chamber": "House of Representatives"
-  },
-  {
-   "bioguideId": "F000485",
-   "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "https://www.congress.gov/img/member/69eb95e5277642362f6112c5_200.jpg"
-   },
-   "district": 14,
-   "name": "Fuller, Clay",
-   "partyName": "Republican",
-   "state": "Georgia",
-   "terms": {
-    "item": [
-     {
-      "chamber": "House of Representatives",
-      "startYear": 2026
-     }
-    ]
-   },
-   "updateDate": "2026-11-05T08:36:07Z",
-   "url": "https://api.congress.gov/v3/member/F000485?format=json",
-   "leadership": [],
-   "contactInfo": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "2201 Rayburn House Office Building",
-    "phoneNumber": "(202) 225-5211",
-    "zipCode": "20515"
-   },
-   "officialWebsiteUrl": "https://fuller.house.gov/",
-   "birthYear": 1981,
-   "currentMember": true,
-   "honorificName": "Mr.",
-   "firstName": "Clay",
-   "lastName": "Fuller",
-   "sponsoredLegislation": {
-    "count": 16,
-    "url": "https://api.congress.gov/v3/member/F000485/sponsored-legislation"
-   },
-   "cosponsoredLegislation": {
-    "count": 102,
-    "url": "https://api.congress.gov/v3/member/F000485/cosponsored-legislation"
-   },
-   "dataUpdatedAt": "2026-11-25T16:55:41.013916+00:00",
-   "recentSponsored": [
-    {
-     "type": "HR",
-     "number": "11017",
-     "title": "Veterans Claims Timeliness, Accountability, and Care Act",
-     "introducedDate": "2026-11-12",
-     "latestAction": {
-      "actionDate": "2026-11-12",
-      "text": "Referred to the House Committee on Veterans' Affairs."
-     },
-     "policyArea": "Armed Forces and National Security",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11017"
-    },
-    {
-     "type": "HR",
-     "number": "10868",
-     "title": "Protecting Students from Sexually Explicit Materials Act",
-     "introducedDate": "2026-10-22",
-     "latestAction": {
-      "actionDate": "2026-10-22",
-      "text": "Referred to the House Committee on Education and Workforce."
-     },
-     "policyArea": "Education",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10868"
-    },
-    {
-     "type": "HR",
-     "number": "10266",
-     "title": "No Elite Athletes Using X-pro status to ensure Prioritizing Recruitment Of Student-athletes (NEAUX PROS) Act",
-     "introducedDate": "2026-09-03",
-     "latestAction": {
-      "actionDate": "2026-09-03",
-      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-     },
-     "policyArea": "Sports and Recreation",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10266"
-    },
-    {
-     "type": "HR",
-     "number": "10265",
-     "title": "White House Fellows Program Authorization Act",
-     "introducedDate": "2026-09-03",
-     "latestAction": {
-      "actionDate": "2026-09-03",
-      "text": "Referred to the House Committee on Oversight and Government Reform."
-     },
-     "policyArea": "Government Operations and Politics",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10265"
-    },
-    {
-     "type": "HR",
-     "number": "10264",
-     "title": "American Made Federal Uniforms and Apparel Act of 2026",
-     "introducedDate": "2026-09-03",
-     "latestAction": {
-      "actionDate": "2026-09-03",
-      "text": "Referred to the House Committee on Oversight and Government Reform."
-     },
-     "policyArea": "Government Operations and Politics",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10264"
-    },
-    {
-     "type": "HJRES",
-     "number": "204",
-     "title": "Proposing an amendment to the Constitution of the United States to require that certain individuals are natural born citizens.",
-     "introducedDate": "2026-07-21",
-     "latestAction": {
-      "actionDate": "2026-07-21",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": "Law",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/204"
-    },
-    {
-     "type": "HRES",
-     "number": "1434",
-     "title": "Supporting the efforts of the Trump Administration to obtain a rehearing of the decision of the Supreme Court of the United States in Trump v. Barbara, and for other purposes.",
-     "introducedDate": "2026-07-15",
-     "latestAction": {
-      "actionDate": "2026-07-15",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": "Immigration",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1434"
-    },
-    {
-     "type": "HRES",
-     "number": "1433",
-     "title": "Honoring the life and military and public service of Colonel Lindsey O. Graham, United States Air Force Reserve (Retired), late Senator from South Carolina, and expressing the sense of the House of Representatives that the Judge Advocate General's School of the United States Air Force should be renamed in his honor.",
-     "introducedDate": "2026-07-15",
-     "latestAction": {
-      "actionDate": "2026-07-15",
-      "text": "Referred to the House Committee on House Administration."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1433"
-    },
-    {
-     "type": "HR",
-     "number": "9667",
-     "title": "Securing Healthcare and Income Entitlements for Lawfully Domiciled Citizens (SHIELD Citizens) Act",
-     "introducedDate": "2026-07-14",
-     "latestAction": {
-      "actionDate": "2026-07-14",
-      "text": "Referred to the Committee on Ways and Means, and in addition to the Committees on Energy and Commerce, Financial Services, Education and Workforce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-     },
-     "policyArea": "Social Welfare",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9667"
-    },
-    {
-     "type": "HR",
-     "number": "9577",
-     "title": "COCOA-VIP Act",
-     "introducedDate": "2026-07-02",
-     "latestAction": {
-      "actionDate": "2026-07-02",
-      "text": "Referred to the House Committee on House Administration."
-     },
-     "policyArea": "Government Operations and Politics",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9577"
-    },
-    {
-     "type": "HR",
-     "number": "9545",
-     "title": "HONEST Act of 2026",
-     "introducedDate": "2026-06-30",
-     "latestAction": {
-      "actionDate": "2026-06-30",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": "Crime and Law Enforcement",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9545"
-    },
-    {
-     "type": "HRES",
-     "number": "1346",
-     "title": "Impeaching Eleanor L. Ross, Judge of the United States District Court for the Northern District of Georgia, for high crimes and misdemeanors.",
-     "introducedDate": "2026-06-08",
-     "latestAction": {
-      "actionDate": "2026-06-08",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": "Law",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1346"
-    },
-    {
-     "type": "HR",
-     "number": "9146",
-     "title": "Millstone Act",
-     "introducedDate": "2026-06-04",
-     "latestAction": {
-      "actionDate": "2026-06-04",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": "Crime and Law Enforcement",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9146"
-    },
-    {
-     "type": "HJRES",
-     "number": "172",
-     "title": "Proposing an amendment to the Constitution of the United States to protect United States citizenship.",
-     "introducedDate": "2026-05-04",
-     "latestAction": {
-      "actionDate": "2026-05-04",
-      "text": "Referred to the House Committee on the Judiciary."
-     },
-     "policyArea": "Immigration",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/172"
-    },
-    {
-     "type": "HR",
-     "number": "8594",
-     "title": "Congressional Gold Medal For Inspiring Great Heroism and Tenacity (FIGHT) Act",
-     "introducedDate": "2026-04-30",
-     "latestAction": {
-      "actionDate": "2026-04-30",
-      "text": "Referred to the House Committee on Financial Services."
-     },
-     "policyArea": "Crime and Law Enforcement",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8594"
-    },
-    {
-     "type": "HRES",
-     "number": "1182",
-     "title": "Expressing support for rural communities across the United States as stewards of the environment, major suppliers of United States energy resources, critical providers of food production and manufacturing capacity, and drivers of national economic stability, and recognizing the work of the House of Representatives in the 119th Congress in support of those vital communities.",
-     "introducedDate": "2026-04-16",
-     "latestAction": {
-      "actionDate": "2026-04-22",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
-     },
-     "policyArea": "Commerce",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1182"
-    }
-   ],
-   "sponsorship": {
-    "congress": 119,
-    "sponsored": 16,
-    "cosponsored": 102
-   },
-   "committees": [
-    "House Committee on Transportation and Infrastructure",
-    "House Committee on Small Business"
-   ],
-   "birthday": "1981-04-09",
-   "gender": "M",
-   "externalLinks": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Clay_Fuller"
-    },
-    {
-     "label": "Ballotpedia",
-     "url": "https://ballotpedia.org/Clayton_Fuller"
-    },
-    {
-     "label": "GovTrack",
-     "url": "https://www.govtrack.us/congress/members/457041"
-    }
-   ],
-   "socialLinks": [
-    {
-     "label": "X (Twitter)",
-     "url": "https://x.com/RepClayFuller"
-    },
-    {
-     "label": "Facebook",
-     "url": "https://www.facebook.com/61570681866170"
-    },
-    {
-     "label": "Instagram",
-     "url": "https://www.instagram.com/repclayfuller"
-    }
-   ],
-   "chamber": "House of Representatives"
-  },
-  {
-   "bioguideId": "J000311",
-   "depiction": {
-    "attribution": "Image courtesy of the Member",
-    "imageUrl": "https://www.congress.gov/img/member/67742e330b34857ecc9090ef_200.jpg"
-   },
-   "district": 3,
-   "name": "Jack, Brian",
-   "partyName": "Republican",
-   "state": "Georgia",
-   "terms": {
-    "item": [
-     {
-      "chamber": "House of Representatives",
-      "startYear": 2025
-     }
-    ]
-   },
-   "updateDate": "2026-11-05T08:36:07Z",
-   "url": "https://api.congress.gov/v3/member/J000311?format=json",
-   "leadership": [],
-   "contactInfo": {
-    "city": "Washington",
-    "district": "DC",
-    "officeAddress": "1320 Longworth House Office Building",
-    "phoneNumber": "(202) 225-5901",
-    "zipCode": "20515"
-   },
-   "officialWebsiteUrl": "https://jack.house.gov/",
-   "birthYear": 1988,
-   "currentMember": true,
-   "honorificName": "Mr.",
-   "firstName": "Brian",
-   "lastName": "Jack",
-   "sponsoredLegislation": {
-    "count": 9,
-    "url": "https://api.congress.gov/v3/member/J000311/sponsored-legislation"
-   },
-   "cosponsoredLegislation": {
-    "count": 126,
-    "url": "https://api.congress.gov/v3/member/J000311/cosponsored-legislation"
-   },
-   "dataUpdatedAt": "2026-11-25T16:55:42.124146+00:00",
-   "recentSponsored": [
-    {
-     "type": "HRES",
-     "number": "1377",
-     "title": "Providing for consideration of the bill (H.R. 1181) to prohibit payment card networks and covered entities from requiring the use of or assigning merchant category codes that distinguish a firearms retailer from general-merchandise retailer or sporting-goods retailer, and for other purposes; providing for consideration of the bill (H.R. 9022) making appropriations for energy and water development and related agencies for the fiscal year ending September 30, 2027, and for other purposes; providing for consideration of the bill (H.R. 8595) making appropriations for national security, Department of State, and related programs for the fiscal year ending September 30, 2027, and for other purposes; and providing for consideration of the bill (H.R. 9237) to amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs.",
-     "introducedDate": "2026-06-23",
-     "latestAction": {
-      "actionDate": "2026-07-13",
-      "text": "UNANIMOUS CONSENT REQUEST - Mr. Steil asked unanimous consent that H. Res. 1377 be laid on the table. Agreed to without objection."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1377"
-    },
-    {
-     "type": "HRES",
-     "number": "1300",
-     "title": "Providing for consideration of the bill (H.R. 1041) to amend title 38, United States Code, to prohibit the Secretary of Veterans Affairs from transmitting certain information to the Department of Justice for use by the national instant criminal background check system; providing for consideration of the bill (H.R. 6047) to amend title 38, United States Code, to direct the Secretary of Veterans Affairs to increase the dollar amounts for the payment of certain disability compensation and dependency and indemnity compensation under the laws administered by the Secretary; providing for consideration of the bill (H.R. 1329) to permit the Smithsonian American Women’s History Museum to be located within the Reserve of the National Mall, and for other purposes; and waiving a requirement of clause 6(a) of rule XIII with respect to consideration of certain resolutions reported from the Committee on Rules.",
-     "introducedDate": "2026-05-19",
-     "latestAction": {
-      "actionDate": "2026-05-20",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1300"
-    },
-    {
-     "type": "HRES",
-     "number": "1095",
-     "title": "Providing for consideration of the bill (H.R. 7744) making appropriations for the Department of Homeland Security for the fiscal year ending September 30, 2026, and for other purposes.",
-     "introducedDate": "2026-03-03",
-     "latestAction": {
-      "actionDate": "2026-03-04",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1095"
-    },
-    {
-     "type": "HRES",
-     "number": "1032",
-     "title": "Providing for consideration of the Senate amendments to the bill (H.R. 7148) making further consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes; providing for consideration of the joint resolution (H.J. Res. 142) disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025; and providing for consideration of the bill (H.R. 4090) to codify certain provisions of certain Executive Orders relating to domestic mining and hardrock mineral resources, and for other purposes.",
-     "introducedDate": "2026-02-03",
-     "latestAction": {
-      "actionDate": "2026-02-03",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1032"
-    },
-    {
-     "type": "HR",
-     "number": "6330",
-     "title": "Federal Relocation Payment Improvement Act",
-     "introducedDate": "2025-12-01",
-     "latestAction": {
-      "actionDate": "2026-07-21",
-      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
-     },
-     "policyArea": "Government Operations and Politics",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/6330"
-    },
-    {
-     "type": "HRES",
-     "number": "668",
-     "title": "Directing the Committee on Oversight and Government Reform to continue its ongoing investigation into the possible mismanagement of the Federal government’s investigation of Mr. Jeffrey Epstein and Ms. Ghislaine Maxwell, and for other purposes.",
-     "introducedDate": "2025-09-02",
-     "latestAction": {
-      "actionDate": "2025-09-03",
-      "text": "Pursuant to the provisions of H. Res. 672, H. Res. 668 is considered passed House. (consideration: CR H3780; text: CR H3780)"
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/668"
-    },
-    {
-     "type": "HR",
-     "number": "4624",
-     "title": "Muhammad Ali American Boxing Revival Act of 2026",
-     "introducedDate": "2025-07-23",
-     "latestAction": {
-      "actionDate": "2026-11-20",
-      "text": "Message on Senate action sent to the House."
-     },
-     "policyArea": "Sports and Recreation",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
-    },
-    {
-     "type": "HRES",
-     "number": "580",
-     "title": "Providing for consideration of the bill (H.R. 4016) making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes; providing for consideration of the bill (H.R. 3633) to provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes; providing for consideration of the bill (H.R. 1919) to amend the Federal Reserve Act to prohibit the Federal reserve banks from offering certain products or services directly to an individual, to prohibit the use of central bank digital currency for monetary policy, and for other purposes; providing for consideration of the bill (S. 1582) to provide for the regulation of payment stablecoins, and for other purposes; and waiving a requirement of clause 6(a) of rule XIII with respect to consideration of certain resolutions reported from the Committee on Rules.",
-     "introducedDate": "2025-07-15",
-     "latestAction": {
-      "actionDate": "2025-07-16",
-      "text": "On agreeing to the resolution Agreed to by recorded vote: 217 - 212 (Roll no. 198)."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/580"
-    },
-    {
-     "type": "HR",
-     "number": "3148",
-     "title": "SALUTE Act",
-     "introducedDate": "2025-05-01",
-     "latestAction": {
-      "actionDate": "2025-05-01",
-      "text": "Referred to the House Committee on Armed Services."
-     },
-     "policyArea": "Armed Forces and National Security",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3148"
-    }
-   ],
-   "sponsorship": {
-    "congress": 119,
-    "sponsored": 9,
-    "cosponsored": 126
-   },
-   "committees": [
-    "House Committee on Oversight and Government Reform",
-    "House Committee on Small Business",
-    "House Committee on Rules"
-   ],
-   "birthday": "1988-02-17",
-   "gender": "M",
-   "externalLinks": [
-    {
-     "label": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Brian_Jack"
-    },
-    {
-     "label": "Ballotpedia",
-     "url": "https://ballotpedia.org/Brian_Jack"
-    },
-    {
-     "label": "OpenSecrets",
-     "url": "https://www.opensecrets.org/members-of-congress/summary?cid=N00055118"
-    },
-    {
-     "label": "GovTrack",
-     "url": "https://www.govtrack.us/congress/members/456987"
-    }
-   ],
-   "socialLinks": [
-    {
-     "label": "X (Twitter)",
-     "url": "https://x.com/RepBrianJack"
-    },
-    {
-     "label": "Facebook",
-     "url": "https://www.facebook.com/RepBrianJack"
-    },
-    {
-     "label": "Instagram",
-     "url": "https://www.instagram.com/repbrianjack"
-    }
-   ],
-   "chamber": "House of Representatives"
-  },
-  {
    "bioguideId": "C001129",
    "depiction": {
     "attribution": "Image courtesy of the Member",
@@ -1016,7 +1076,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/C001129?format=json",
    "leadership": [],
    "contactInfo": {
@@ -1037,10 +1097,10 @@
     "url": "https://api.congress.gov/v3/member/C001129/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 396,
+    "count": 397,
     "url": "https://api.congress.gov/v3/member/C001129/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:55:44.458149+00:00",
+   "dataUpdatedAt": "2026-12-29T14:43:33.870460+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1238,7 +1298,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 16,
-    "cosponsored": 234
+    "cosponsored": 235
    },
    "committees": [
     "House Committee on Natural Resources",
@@ -1299,7 +1359,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/W000788?format=json",
    "leadership": [],
    "contactInfo": {
@@ -1316,15 +1376,75 @@
    "firstName": "Nikema",
    "lastName": "Williams",
    "sponsoredLegislation": {
-    "count": 165,
+    "count": 170,
     "url": "https://api.congress.gov/v3/member/W000788/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 2058,
+    "count": 2079,
     "url": "https://api.congress.gov/v3/member/W000788/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:55:57.361507+00:00",
+   "dataUpdatedAt": "2026-12-29T14:43:54.971528+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11290",
+     "title": "EXIM Temporary Board Improvements Act",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": "Foreign Trade and International Finance",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11290"
+    },
+    {
+     "type": "HR",
+     "number": "11289",
+     "title": "No Burma in EXIM Act",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": "Foreign Trade and International Finance",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11289"
+    },
+    {
+     "type": "HR",
+     "number": "11288",
+     "title": "EXIM Fraud Risk Management Act",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": "Foreign Trade and International Finance",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11288"
+    },
+    {
+     "type": "HR",
+     "number": "11283",
+     "title": "EXIM Support For Small Business Act",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": "Foreign Trade and International Finance",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11283"
+    },
+    {
+     "type": "HR",
+     "number": "11268",
+     "title": "Sunlight in Workplace Harassment Act",
+     "introducedDate": "2026-12-08",
+     "latestAction": {
+      "actionDate": "2026-12-08",
+      "text": "Referred to the House Committee on Financial Services."
+     },
+     "policyArea": "Finance and Financial Sector",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11268"
+    },
     {
      "type": "HR",
      "number": "11054",
@@ -1334,7 +1454,7 @@
       "actionDate": "2026-11-17",
       "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
      },
-     "policyArea": "Health",
+     "policyArea": "Education",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11054"
     },
     {
@@ -1504,72 +1624,12 @@
      },
      "policyArea": "Health",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8716"
-    },
-    {
-     "type": "HJRES",
-     "number": "171",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Consumer Financial Protection relating to the withdrawal of the rule relating to \"Bulletin 2022-06: Unfair Returned Deposited Item Fee Assessment Practices\".",
-     "introducedDate": "2026-04-30",
-     "latestAction": {
-      "actionDate": "2026-04-30",
-      "text": "Referred to the House Committee on Financial Services."
-     },
-     "policyArea": "Finance and Financial Sector",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/171"
-    },
-    {
-     "type": "HR",
-     "number": "8459",
-     "title": "WISE Act",
-     "introducedDate": "2026-04-22",
-     "latestAction": {
-      "actionDate": "2026-04-22",
-      "text": "Referred to the House Committee on Transportation and Infrastructure."
-     },
-     "policyArea": "Environmental Protection",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8459"
-    },
-    {
-     "type": "HR",
-     "number": "8361",
-     "title": "Clean Slate through Rehabilitation Act",
-     "introducedDate": "2026-04-16",
-     "latestAction": {
-      "actionDate": "2026-04-16",
-      "text": "Referred to the House Committee on Education and Workforce."
-     },
-     "policyArea": "Education",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8361"
-    },
-    {
-     "type": "HR",
-     "number": "8317",
-     "title": "Tech to Save Moms Act",
-     "introducedDate": "2026-04-15",
-     "latestAction": {
-      "actionDate": "2026-04-15",
-      "text": "Referred to the House Committee on Energy and Commerce."
-     },
-     "policyArea": "Health",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8317"
-    },
-    {
-     "type": "HRES",
-     "number": "1163",
-     "title": "Supporting the recognition of a \"Day of Remembrance and Commitment to Maternal Health Equity\", honoring the life of Kira Johnson, and commending 4Kira4Moms for its unwavering dedication to improving maternal health in Atlanta, throughout Georgia, and across the United States, and for other purposes.",
-     "introducedDate": "2026-04-09",
-     "latestAction": {
-      "actionDate": "2026-04-09",
-      "text": "Referred to the House Committee on Energy and Commerce."
-     },
-     "policyArea": "Health",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1163"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 61,
-    "cosponsored": 522
+    "sponsored": 66,
+    "cosponsored": 543
    },
    "committees": [
     "House Committee on Financial Services"
@@ -1628,7 +1688,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/C001116?format=json",
    "leadership": [],
    "contactInfo": {
@@ -1649,10 +1709,10 @@
     "url": "https://api.congress.gov/v3/member/C001116/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 563,
+    "count": 565,
     "url": "https://api.congress.gov/v3/member/C001116/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:56:03.575540+00:00",
+   "dataUpdatedAt": "2026-12-29T14:45:42.279209+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -1898,7 +1958,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 33,
-    "cosponsored": 176
+    "cosponsored": 178
    },
    "committees": [
     "House Committee on Appropriations",
@@ -1962,7 +2022,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/M001208?format=json",
    "leadership": [],
    "contactInfo": {
@@ -1983,10 +2043,10 @@
     "url": "https://api.congress.gov/v3/member/M001208/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1391,
+    "count": 1396,
     "url": "https://api.congress.gov/v3/member/M001208/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:56:26.251204+00:00",
+   "dataUpdatedAt": "2026-12-29T14:46:21.604380+00:00",
    "recentSponsored": [
     {
      "type": "HR",
@@ -2232,7 +2292,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 23,
-    "cosponsored": 336
+    "cosponsored": 341
    },
    "committees": [
     "House Committee on the Judiciary",
@@ -2292,7 +2352,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/A000372?format=json",
    "leadership": [],
    "contactInfo": {
@@ -2316,7 +2376,7 @@
     "count": 1390,
     "url": "https://api.congress.gov/v3/member/A000372/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:57:02.525303+00:00",
+   "dataUpdatedAt": "2026-12-29T14:48:11.120937+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2444,8 +2504,8 @@
      "title": "Health Care for Energy Workers Act of 2025",
      "introducedDate": "2025-06-25",
      "latestAction": {
-      "actionDate": "2026-06-25",
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 32 - 0."
+      "actionDate": "2026-12-16",
+      "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-938, Part I."
      },
      "policyArea": "Labor and Employment",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4122"
@@ -2626,7 +2686,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/L000583?format=json",
    "leadership": [],
    "contactInfo": {
@@ -2650,7 +2710,7 @@
     "count": 1070,
     "url": "https://api.congress.gov/v3/member/L000583/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:57:41.502400+00:00",
+   "dataUpdatedAt": "2027-01-01T11:59:00.592247+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -2694,8 +2754,8 @@
      "title": "FCRA Liability Harmonization Act",
      "introducedDate": "2025-10-17",
      "latestAction": {
-      "actionDate": "2026-06-30",
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 27 - 23."
+      "actionDate": "2026-12-31",
+      "text": "Placed on the Union Calendar, Calendar No. 864."
      },
      "policyArea": "Finance and Financial Sector",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5775"
@@ -2730,8 +2790,8 @@
      "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
      "introducedDate": "2025-09-15",
      "latestAction": {
-      "actionDate": "2026-07-21",
-      "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs."
+      "actionDate": "2026-12-30",
+      "text": "Signed by President."
      },
      "policyArea": "Armed Forces and National Security",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5362"
@@ -2925,7 +2985,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/C001103?format=json",
    "leadership": [],
    "contactInfo": {
@@ -2946,10 +3006,10 @@
     "url": "https://api.congress.gov/v3/member/C001103/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1962,
+    "count": 1965,
     "url": "https://api.congress.gov/v3/member/C001103/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:58:20.906480+00:00",
+   "dataUpdatedAt": "2026-12-29T14:50:12.606152+00:00",
    "recentSponsored": [
     {
      "type": "HRES",
@@ -3195,7 +3255,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 64,
-    "cosponsored": 421
+    "cosponsored": 424
    },
    "committees": [
     "House Committee on Energy and Commerce",
@@ -3259,7 +3319,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/S001189?format=json",
    "leadership": [],
    "contactInfo": {
@@ -3276,15 +3336,51 @@
    "firstName": "Austin",
    "lastName": "Scott",
    "sponsoredLegislation": {
-    "count": 89,
+    "count": 92,
     "url": "https://api.congress.gov/v3/member/S001189/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1660,
+    "count": 1662,
     "url": "https://api.congress.gov/v3/member/S001189/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T16:59:13.354530+00:00",
+   "dataUpdatedAt": "2026-12-31T14:09:07.910445+00:00",
    "recentSponsored": [
+    {
+     "type": "HRES",
+     "number": "1700",
+     "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "introducedDate": "2026-12-14",
+     "latestAction": {
+      "actionDate": "2026-12-14",
+      "text": "Placed on the House Calendar, Calendar No. 106."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1700"
+    },
+    {
+     "type": "HRES",
+     "number": "1699",
+     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+     "introducedDate": "2026-12-14",
+     "latestAction": {
+      "actionDate": "2026-12-15",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
+    },
+    {
+     "type": "HRES",
+     "number": "1691",
+     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-10",
+      "text": "Motion to reconsider laid on the table Agreed to without objection."
+     },
+     "policyArea": "Congress",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/1691"
+    },
     {
      "type": "HR",
      "number": "9933",
@@ -3315,8 +3411,8 @@
      "title": "Ocmulgee Mounds National Park Redesignation Act",
      "introducedDate": "2026-06-24",
      "latestAction": {
-      "actionDate": "2026-11-18",
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent."
+      "actionDate": "2026-12-30",
+      "text": "Signed by President."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
@@ -3488,48 +3584,12 @@
      },
      "policyArea": "Congress",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/598"
-    },
-    {
-     "type": "HRES",
-     "number": "530",
-     "title": "Providing for consideration of the bill (H.R. 3944) making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2026, and for other purposes; providing for consideration of the bill (H.R. 275) to require the Secretary of Homeland Security to publish on a monthly basis the number of special interest aliens encountered attempting to unlawfully enter the United States, and for other purposes; providing for consideration of the bill (H.R. 875) to amend the Immigration and Nationality Act to provide that aliens who have been convicted of or who have committed an offense for driving while intoxicated or impaired are inadmissible and deportable; and providing for consideration of the resolution (H. Res. 516) condemning the violent June 2025 riots in Los Angeles, California.",
-     "introducedDate": "2025-06-23",
-     "latestAction": {
-      "actionDate": "2025-06-24",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/530"
-    },
-    {
-     "type": "HRES",
-     "number": "377",
-     "title": "Providing for consideration of the bill (H.R. 276) to rename the Gulf of Mexico as the ‘‘Gulf of America”, and providing for consideration of the bill (H.R. 881) to establish Department of Homeland Security funding restrictions on institutions of higher education that have a relationship with Confucius Institutes, and for other purposes.",
-     "introducedDate": "2025-05-05",
-     "latestAction": {
-      "actionDate": "2025-05-06",
-      "text": "Motion to reconsider laid on the table Agreed to without objection."
-     },
-     "policyArea": "Congress",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/377"
-    },
-    {
-     "type": "HR",
-     "number": "2345",
-     "title": "Ocmulgee Mounds National Park and Preserve Establishment Act",
-     "introducedDate": "2025-03-25",
-     "latestAction": {
-      "actionDate": "2025-03-25",
-      "text": "Referred to the House Committee on Natural Resources."
-     },
-     "policyArea": "Public Lands and Natural Resources",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2345"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 22,
-    "cosponsored": 153
+    "sponsored": 25,
+    "cosponsored": 155
    },
    "committees": [
     "House Committee on Agriculture",
@@ -3591,7 +3651,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/J000288?format=json",
    "leadership": [],
    "contactInfo": {
@@ -3608,15 +3668,27 @@
    "firstName": "Henry",
    "lastName": "Johnson",
    "sponsoredLegislation": {
-    "count": 261,
+    "count": 262,
     "url": "https://api.congress.gov/v3/member/J000288/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6126,
+    "count": 6140,
     "url": "https://api.congress.gov/v3/member/J000288/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T17:00:58.498100+00:00",
+   "dataUpdatedAt": "2027-01-01T11:59:07.777778+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11602",
+     "title": "Gun Violence Prevention and Community Safety Act of 2026",
+     "introducedDate": "2026-12-21",
+     "latestAction": {
+      "actionDate": "2026-12-21",
+      "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+     },
+     "policyArea": "Crime and Law Enforcement",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11602"
+    },
     {
      "type": "HRES",
      "number": "1632",
@@ -3844,24 +3916,12 @@
      },
      "policyArea": "Law",
      "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3150"
-    },
-    {
-     "type": "HRES",
-     "number": "362",
-     "title": "Expressing support for the designation of April 30, 2025, as \"National Adult Hepatitis B Vaccination Awareness Day\".",
-     "introducedDate": "2025-04-30",
-     "latestAction": {
-      "actionDate": "2025-04-30",
-      "text": "Referred to the House Committee on Energy and Commerce."
-     },
-     "policyArea": "Health",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/house-resolution/362"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 23,
-    "cosponsored": 923
+    "sponsored": 24,
+    "cosponsored": 937
    },
    "committees": [
     "House Committee on Transportation and Infrastructure",
@@ -3925,7 +3985,7 @@
      }
     ]
    },
-   "updateDate": "2026-11-05T08:36:07Z",
+   "updateDate": "2026-12-29T08:35:20Z",
    "url": "https://api.congress.gov/v3/member/B000490?format=json",
    "leadership": [],
    "contactInfo": {
@@ -3942,15 +4002,27 @@
    "firstName": "Sanford",
    "lastName": "Bishop",
    "sponsoredLegislation": {
-    "count": 145,
+    "count": 146,
     "url": "https://api.congress.gov/v3/member/B000490/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 6381,
+    "count": 6382,
     "url": "https://api.congress.gov/v3/member/B000490/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T17:06:31.029771+00:00",
+   "dataUpdatedAt": "2026-12-29T14:57:33.552117+00:00",
    "recentSponsored": [
+    {
+     "type": "HR",
+     "number": "11297",
+     "title": "E–Rate Program Protection Act",
+     "introducedDate": "2026-12-09",
+     "latestAction": {
+      "actionDate": "2026-12-09",
+      "text": "Referred to the House Committee on Energy and Commerce."
+     },
+     "policyArea": "Science, Technology, Communications",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11297"
+    },
     {
      "type": "HRES",
      "number": "1546",
@@ -4050,8 +4122,8 @@
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 8,
-    "cosponsored": 410
+    "sponsored": 9,
+    "cosponsored": 411
    },
    "committees": [
     "House Committee on Appropriations"
@@ -4130,10 +4202,10 @@
     "url": "https://api.congress.gov/v3/member/W000790/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 1323,
+    "count": 1336,
     "url": "https://api.congress.gov/v3/member/W000790/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T17:11:54.211840+00:00",
+   "dataUpdatedAt": "2026-12-21T14:54:15.879244+00:00",
    "recentSponsored": [
     {
      "type": "SRES",
@@ -4141,8 +4213,8 @@
      "title": "A resolution designating November 29, 2026, as \"Drive Safer Sunday\".",
      "introducedDate": "2026-11-20",
      "latestAction": {
-      "actionDate": "2026-11-20",
-      "text": "Referred to the Committee on the Judiciary. (text: CR S5846)"
+      "actionDate": "2026-11-30",
+      "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)"
      },
      "policyArea": "Transportation and Public Works",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/974"
@@ -4165,8 +4237,8 @@
      "title": "Renewing the Dream Act",
      "introducedDate": "2026-10-15",
      "latestAction": {
-      "actionDate": "2026-10-15",
-      "text": "Read twice and referred to the Committee on Energy and Natural Resources under authority of the order of the Senate of 09/30/2026."
+      "actionDate": "2026-12-09",
+      "text": "Committee on Energy and Natural Resources. Hearings held."
      },
      "policyArea": "Public Lands and Natural Resources",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5690"
@@ -4237,8 +4309,8 @@
      "title": "HBCU Research Capacity Act",
      "introducedDate": "2026-03-24",
      "latestAction": {
-      "actionDate": "2026-03-24",
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+      "actionDate": "2026-12-11",
+      "text": "Held at the desk."
      },
      "policyArea": "Education",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4167"
@@ -4379,7 +4451,7 @@
    "sponsorship": {
     "congress": 119,
     "sponsored": 31,
-    "cosponsored": 378
+    "cosponsored": 388
    },
    "committees": [
     "Senate Committee on Agriculture, Nutrition, and Forestry",
@@ -4421,6 +4493,7 @@
      "url": "https://www.youtube.com/user/senatorwarnock"
     }
    ],
+   "district": null,
    "chamber": "Senate"
   },
   {
@@ -4457,15 +4530,27 @@
    "firstName": "Jon",
    "lastName": "Ossoff",
    "sponsoredLegislation": {
-    "count": 229,
+    "count": 230,
     "url": "https://api.congress.gov/v3/member/O000174/sponsored-legislation"
    },
    "cosponsoredLegislation": {
-    "count": 843,
+    "count": 856,
     "url": "https://api.congress.gov/v3/member/O000174/cosponsored-legislation"
    },
-   "dataUpdatedAt": "2026-11-25T17:12:36.133033+00:00",
+   "dataUpdatedAt": "2026-12-23T13:49:27.144641+00:00",
    "recentSponsored": [
+    {
+     "type": "S",
+     "number": "5857",
+     "title": "Post-Disaster Protection Act",
+     "introducedDate": "2026-12-03",
+     "latestAction": {
+      "actionDate": "2026-12-03",
+      "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
+     },
+     "policyArea": "Emergency Management",
+     "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5857"
+    },
     {
      "type": "S",
      "number": "5727",
@@ -4475,7 +4560,7 @@
       "actionDate": "2026-11-17",
       "text": "Read twice and referred to the Committee on Finance."
      },
-     "policyArea": null,
+     "policyArea": "Taxation",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5727"
     },
     {
@@ -4693,24 +4778,12 @@
      },
      "policyArea": "Crime and Law Enforcement",
      "billUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/1049"
-    },
-    {
-     "type": "SRES",
-     "number": "125",
-     "title": "A resolution commemorating the centennial of Delta Air Lines.",
-     "introducedDate": "2025-03-12",
-     "latestAction": {
-      "actionDate": "2025-03-12",
-      "text": "Referred to the Committee on the Judiciary. (text: CR S1716)"
-     },
-     "policyArea": "Transportation and Public Works",
-     "billUrl": "https://www.congress.gov/bill/119th-congress/senate-resolution/125"
     }
    ],
    "sponsorship": {
     "congress": 119,
-    "sponsored": 24,
-    "cosponsored": 244
+    "sponsored": 25,
+    "cosponsored": 257
    },
    "committees": [
     "Senate Committee on Appropriations",
@@ -4751,6 +4824,7 @@
      "url": "https://www.instagram.com/jonossoff"
     }
    ],
+   "district": null,
    "chamber": "Senate"
   }
  ]
